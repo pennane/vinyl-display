@@ -27,10 +27,6 @@ a {
     position: relative;
 }
 
-.vinyl-container.show {
-    z-index: 10;
-}
-
 .album-vinyl-container {
     margin: auto;
     padding: 2em;
@@ -38,7 +34,6 @@ a {
 
 .vinyl {
     position: relative;
-    /* z-index: 1; */
     transform-style: preserve-3d;
     will-change: transform;
     transition: transform 0.3s ease-out;
@@ -52,7 +47,6 @@ a {
 }
 
 .vinyl.show {
-    z-index: 3;
     transition: transform 0.3s ease-out;
 }
 
@@ -121,7 +115,6 @@ main {
 .vinyl-hover {
     color: #000;
     position: absolute;
-    z-index: 20;
     background: white;
     width: 100%;
     left: auto;
