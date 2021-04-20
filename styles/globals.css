@@ -108,6 +108,7 @@ main {
     grid-template-columns: repeat(auto-fill, 200px);
     justify-content: center;
     margin: auto;
+    margin: 1em;
     margin-top: 3em;
 }
 
@@ -126,6 +127,7 @@ main {
     display: grid;
     grid-auto-columns: 3fr 1fr;
     grid-auto-flow: column;
+    z-index: 100;
 }
 
 .vinyl-hover h2 {
@@ -157,6 +159,16 @@ main {
 button.link {
     margin: 0.8em;
     cursor: pointer;
+    border-radius: 3px;
+    border: 1px solid black;
+    margin: 0.6em;
+    padding: 0.25em 0.55em;
+    background: white;
+    color: black;
+}
+
+img {
+    background: #191d24;
 }
 
 @media screen and (max-width: 690px) {
@@ -170,5 +182,24 @@ button.link {
     .album-vinyl-container {
         padding-top: 0.7em;
         padding-bottom: 1.4em;
+    }
+}
+
+@media screen and (max-width: 540px) {
+    .vinyl,
+    .vinyl-container {
+        width: 140px;
+        height: 140px;
+    }
+    .albums {
+        grid-template-columns: repeat(auto-fill, 140px);
+        gap: 2em;
+    }
+}
+@media screen and (max-width: 400px) {
+    .albums {
+        gap: 1.2em;
+        margin: 0.5em;
+        margin-top: 1.5em;
     }
 }
