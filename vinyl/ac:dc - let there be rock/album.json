@@ -1,1 +1,30 @@
-{"name":"let there be rock","artist":"ac:dc","tracks":[]}
+{
+    "name": "let there be rock",
+    "artist": "ac:dc",
+    "tracks": [
+        {
+            "name": "Go Down"
+        },
+        {
+            "name": "Dog Eat Dog"
+        },
+        {
+            "name": "Let There Be Rock"
+        },
+        {
+            "name": "Bad Boy Boogie"
+        },
+        {
+            "name": "Overdose"
+        },
+        {
+            "name": "Crabsody In Blue"
+        },
+        {
+            "name": "Hell Ain't A Bad Place To Be"
+        },
+        {
+            "name": "Whole Lotta Rosie"
+        }
+    ]
+}

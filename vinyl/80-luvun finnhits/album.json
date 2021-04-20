@@ -1,1 +1,70 @@
-{"name":"80-luvun finnhits","artist":null,"tracks":[]}
+{
+    "name": "80-luvun finnhits",
+    "artist": null,
+    "tracks": [
+        {
+            "name": "Linda Linda",
+            "artist": "Frederik"
+        },
+        {
+            "name": "Katson Autiota Hiekkarantaa",
+            "artist": "Katri Helena"
+        },
+        {
+            "name": "Tarantella Joe",
+            "artist": "ELF"
+        },
+        {
+            "name": "Tyykikylään Takaisin",
+            "artist": "Mika Ja Turkka Mali"
+        },
+        {
+            "name": "Pakoon",
+            "artist": "Päivi"
+        },
+        {
+            "name": "Volga (Moskau)",
+            "artist": "Kari Tapio"
+        },
+        {
+            "name": "Ollaan Kahden Lällällää",
+            "artist": "Kake Singers"
+        },
+        {
+            "name": "Elegia",
+            "artist": "Purema"
+        },
+        {
+            "name": "Vesilasi, Vessanavain, Heiniä Paali",
+            "artist": "Mikko Alatalo"
+        },
+        {
+            "name": "Napoleon",
+            "artist": "Marion"
+        },
+        {
+            "name": "Cuba",
+            "artist": "Pentti Oskari Kankaan 7 Seinähullua Veljestä"
+        },
+        {
+            "name": "Jos Sinäkin Tahdot (Tu Sei L'unica Donna Per Me)",
+            "artist": "Danny & Armi"
+        },
+        {
+            "name": "Soita Kelloain (Ring My Bell)",
+            "artist": "Vicky"
+        },
+        {
+            "name": "Yksinäinen",
+            "artist": "Eino Grön"
+        },
+        {
+            "name": "Varpunen (Gorrion)",
+            "artist": "Kai Hyttinen"
+        },
+        {
+            "name": "En Päivääkään Vaihtaisi Pois",
+            "artist": "Tapio Rautavaara"
+        }
+    ]
+}

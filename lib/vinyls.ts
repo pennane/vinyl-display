@@ -1,13 +1,19 @@
 import fs from 'fs/promises'
+import fsSync from 'fs'
+
+type Track = {
+    name: string
+    artist?: string
+}
 
 export type Album = {
     name: string
     artist: string | null
-    tracks: string[]
+    tracks: Track[]
     year: number | undefined
 }
 
-export async function getVinylData() {
+export async function getVinyls() {
     const allPaths = await fs.readdir('./vinyl')
     const albumFolders = await allPaths.filter(async (name) => {
         let stats = await fs.lstat('./vinyl/' + name)
@@ -26,5 +32,31 @@ export async function getVinylData() {
             albums = albums.concat(album)
         })
     )
+
+    albums = albums.sort((a, b) => (a.artist || a.name).localeCompare(b.artist || b.name))
+
     return albums
+}
+
+export function getAllVinylIds() {
+    const allPaths = fsSync.readdirSync('./vinyl')
+    const albumFolders = allPaths.filter((name) => {
+        let stats = fsSync.lstatSync('./vinyl/' + name)
+        if (!stats) throw new Error('no stats for ' + name)
+        return stats.isDirectory() && name !== '.DS_Store'
+    })
+    return albumFolders.map((fileName) => {
+        return {
+            params: {
+                id: fileName.toString()
+            }
+        }
+    })
+}
+
+export async function getVinylById(id: string): Promise<Album | null> {
+    const rawData = await fs.readFile(`./vinyl/${id}/album.json`, 'utf8')
+    if (!rawData) return null
+    const album: Album = JSON.parse(rawData)
+    return album
 }

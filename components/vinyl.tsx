@@ -1,10 +1,21 @@
-import { useRef, useState } from 'react'
+import React, { useRef } from 'react'
 import useMousePosition from '../lib/mouseposition'
 import { Album } from '../lib/vinyls'
 import Image from 'next/image'
+import Link from 'next/link'
 
-const Vinyl = ({ album }: { album: Album }) => {
-    const [showBackside, setShowBackside] = useState(false)
+const Vinyl = ({
+    album,
+    index,
+    openIndex,
+    setOpenIndex
+}: {
+    album: Album
+    index: number
+    openIndex: number | null
+    setOpenIndex: any
+}) => {
+    const showBackside = index === openIndex
 
     const ref = useRef(null)
     const { x, y } = useMousePosition(ref)
@@ -22,7 +33,7 @@ const Vinyl = ({ album }: { album: Album }) => {
                           }
                 }
                 className={showBackside ? 'vinyl show' : 'vinyl'}
-                onClick={() => setShowBackside((value) => !value)}
+                onClick={() => setOpenIndex(showBackside ? null : index)}
             >
                 {album.artist && (
                     <>
@@ -45,6 +56,28 @@ const Vinyl = ({ album }: { album: Album }) => {
                     </>
                 )}
             </div>
+            {showBackside && (
+                <div className="vinyl-hover">
+                    <div>
+                        {' '}
+                        <h2>{album.name}</h2>
+                        {album.artist && <h3>{album.artist}</h3>}
+                    </div>
+                    <div>
+                        <button className="link">
+                            <Link
+                                href={
+                                    album.artist
+                                        ? '/album/' + album.artist + ' - ' + album.name
+                                        : '/album/' + album.name
+                                }
+                            >
+                                Avaa
+                            </Link>
+                        </button>
+                    </div>
+                </div>
+            )}
         </div>
     )
 }
