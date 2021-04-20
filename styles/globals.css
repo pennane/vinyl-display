@@ -8,6 +8,12 @@ body {
     color: white;
 }
 
+h1,
+h2,
+h3 {
+    text-transform: capitalize;
+}
+
 a {
     color: inherit;
     text-decoration: none;
@@ -178,6 +184,7 @@ img {
     }
     .album .info {
         margin: 0 auto;
+        padding: 0 1.6em;
     }
     .album-vinyl-container {
         padding-top: 0.7em;
