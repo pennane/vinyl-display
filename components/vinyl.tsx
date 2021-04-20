@@ -26,24 +26,22 @@ const Vinyl = ({ album }: { album: Album }) => {
             >
                 {album.artist && (
                     <>
-                        <Image
-                            className="front face"
-                            src={`/vinyl/${album.artist}_${album.name}_0.jpg`}
-                            width="200"
-                            height="200"
-                        />
-                        <Image
-                            className="back face"
-                            src={`/vinyl/${album.artist}_${album.name}_1.jpg`}
-                            width="200"
-                            height="200"
-                        />
+                        <div className="front face">
+                            <Image src={`/vinyl/${album.artist}_${album.name}_0.jpg`} width="200" height="200" />
+                        </div>
+                        <div className="back face">
+                            <Image src={`/vinyl/${album.artist}_${album.name}_1.jpg`} width="200" height="200" />
+                        </div>
                     </>
                 )}
                 {!album.artist && (
                     <>
-                        <img className="front face" src={`/vinyl/${album.name}_0.jpg`} width="200" height="200" />
-                        <img className="back face" src={`/vinyl/${album.name}_1.jpg`} width="200" height="200" />
+                        <div className="front face">
+                            <Image src={`/vinyl/${album.name}_0.jpg`} width="200" height="200" />
+                        </div>
+                        <div className="back face">
+                            <Image src={`/vinyl/${album.name}_1.jpg`} width="200" height="200" />
+                        </div>
                     </>
                 )}
             </div>
