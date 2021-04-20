@@ -26,6 +26,7 @@ export default function SeparatedPost({ album }: { album: Album }) {
                                 <>
                                     <div className="front face">
                                         <Image
+                                            alt={"Cover image for album '" + album.name + '"'}
                                             src={`/vinyl/${album.artist}_${album.name}_0.jpg`}
                                             width="200"
                                             height="200"
@@ -33,6 +34,7 @@ export default function SeparatedPost({ album }: { album: Album }) {
                                     </div>
                                     <div className="back face">
                                         <Image
+                                            alt={"Back cover for album '" + album.name + '"'}
                                             src={`/vinyl/${album.artist}_${album.name}_1.jpg`}
                                             width="200"
                                             height="200"
@@ -43,10 +45,20 @@ export default function SeparatedPost({ album }: { album: Album }) {
                             {!album.artist && (
                                 <>
                                     <div className="front face">
-                                        <Image src={`/vinyl/${album.name}_0.jpg`} width="200" height="200" />
+                                        <Image
+                                            alt={"Cover image for album '" + album.name + '"'}
+                                            src={`/vinyl/${album.name}_0.jpg`}
+                                            width="200"
+                                            height="200"
+                                        />
                                     </div>
                                     <div className="back face">
-                                        <Image src={`/vinyl/${album.name}_1.jpg`} width="200" height="200" />
+                                        <Image
+                                            alt={"Back cover for album '" + album.name + '"'}
+                                            src={`/vinyl/${album.name}_1.jpg`}
+                                            width="200"
+                                            height="200"
+                                        />
                                     </div>
                                 </>
                             )}
