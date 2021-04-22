@@ -4,67 +4,83 @@
     "tracks": [
         {
             "name": "Linda Linda",
-            "artist": "Frederik"
+            "artist": "Frederik",
+            "duration": "207"
         },
         {
             "name": "Katson Autiota Hiekkarantaa",
-            "artist": "Katri Helena"
+            "artist": "Katri Helena",
+            "duration": "229"
         },
         {
             "name": "Tarantella Joe",
-            "artist": "ELF"
+            "artist": "ELF",
+            "duration": "214"
         },
         {
             "name": "Tyykikylään Takaisin",
-            "artist": "Mika Ja Turkka Mali"
+            "artist": "Mika Ja Turkka Mali",
+            "duration": "207"
         },
         {
             "name": "Pakoon",
-            "artist": "Päivi"
+            "artist": "Päivi",
+            "duration": "196"
         },
         {
             "name": "Volga (Moskau)",
-            "artist": "Kari Tapio"
+            "artist": "Kari Tapio",
+            "duration": "273"
         },
         {
             "name": "Ollaan Kahden Lällällää",
-            "artist": "Kake Singers"
+            "artist": "Kake Singers",
+            "duration": "169"
         },
         {
             "name": "Elegia",
-            "artist": "Purema"
+            "artist": "Purema",
+            "duration": "138"
         },
         {
             "name": "Vesilasi, Vessanavain, Heiniä Paali",
-            "artist": "Mikko Alatalo"
+            "artist": "Mikko Alatalo",
+            "duration": "172"
         },
         {
             "name": "Napoleon",
-            "artist": "Marion"
+            "artist": "Marion",
+            "duration": "188"
         },
         {
             "name": "Cuba",
-            "artist": "Pentti Oskari Kankaan 7 Seinähullua Veljestä"
+            "artist": "Pentti Oskari Kankaan 7 Seinähullua Veljestä",
+            "duration": "221"
         },
         {
             "name": "Jos Sinäkin Tahdot (Tu Sei L'unica Donna Per Me)",
-            "artist": "Danny & Armi"
+            "artist": "Danny & Armi",
+            "duration": "219"
         },
         {
             "name": "Soita Kelloain (Ring My Bell)",
-            "artist": "Vicky"
+            "artist": "Vicky",
+            "duration": "204"
         },
         {
             "name": "Yksinäinen",
-            "artist": "Eino Grön"
+            "artist": "Eino Grön",
+            "duration": "213"
         },
         {
             "name": "Varpunen (Gorrion)",
-            "artist": "Kai Hyttinen"
+            "artist": "Kai Hyttinen",
+            "duration": "223"
         },
         {
             "name": "En Päivääkään Vaihtaisi Pois",
-            "artist": "Tapio Rautavaara"
+            "artist": "Tapio Rautavaara",
+            "duration": "198"
         }
     ]
 }

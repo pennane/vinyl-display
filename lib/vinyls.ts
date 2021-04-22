@@ -4,6 +4,7 @@ import fsSync from 'fs'
 type Track = {
     name: string
     artist?: string
+    duration?: string
 }
 
 export type Album = {

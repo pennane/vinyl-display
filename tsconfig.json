@@ -22,7 +22,7 @@
     "next-env.d.ts",
     "**/*.ts",
     "**/*.tsx"
-, "lib/clickoutside.tsx"  ],
+, "lib/clickoutside.tsx", "tracklist.js"  ],
   "exclude": [
     "node_modules"
   ]

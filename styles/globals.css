@@ -2,8 +2,8 @@ html,
 body {
     padding: 0;
     margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans,
-        Helvetica Neue, sans-serif;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans,
+        Droid Sans, Helvetica Neue, sans-serif;
     background-color: #0d0f13;
     color: white;
 }
@@ -12,6 +12,14 @@ h1,
 h2,
 h3 {
     text-transform: capitalize;
+    letter-spacing: -0.035em;
+    font-weight: 700;
+    line-height: 1;
+    margin: 0.1em 0;
+}
+
+h3 {
+    margin: revert;
 }
 
 a {
@@ -63,11 +71,12 @@ a {
 }
 
 .vinyl .face.front {
-    z-index: 2;
+    z-index: 5;
 }
 
 .vinyl .face.back {
     transform: rotateY(180deg);
+    z-index: 3;
 }
 
 .shadow {
@@ -153,6 +162,7 @@ main {
     grid-auto-flow: column;
     grid-auto-columns: 1fr 3fr;
     gap: 3em;
+    padding-top: 1em;
 }
 
 button.link {
@@ -166,8 +176,40 @@ button.link {
     color: black;
 }
 
+button.back-link {
+    all: unset;
+    background-color: #3636bb;
+    padding: 0.72em 0.89em;
+    border-radius: 0 0 6px 0;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+    font-size: 0.95em;
+    color: white;
+    display: block;
+}
+
 img {
     background: #191d24;
+}
+
+.track {
+    font-weight: 300;
+    margin-bottom: 0.55em;
+    font-size: 0.95em;
+    display: grid;
+    grid-template-columns: 1em 2fr 1fr;
+    gap: 0.4em;
+}
+
+.order {
+    font-weight: 100;
+    width: 1.1em;
+    display: inline-block;
+}
+
+.duration {
+    color: #98f6ba;
 }
 
 @media screen and (max-width: 690px) {

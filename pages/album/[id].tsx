@@ -7,9 +7,15 @@ import { useRouter } from 'next/router'
 
 export default function SeparatedPost({ album }: { album: Album }) {
     const router = useRouter()
+    const durationToReadable = (duration: string) => {
+        let time = parseInt(duration)
+        let minutes = Math.floor(time / 60)
+        let seconds = Math.floor(time - minutes * 60)
+        return `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`
+    }
     return (
         <div className="album-container">
-            <button className="link" onClick={() => router.back()}>
+            <button className="back-link" onClick={() => router.back()}>
                 Takaisin{' '}
             </button>{' '}
             <div className="album">
@@ -71,10 +77,14 @@ export default function SeparatedPost({ album }: { album: Album }) {
                     <h3>Kappaleet</h3>
                     {album.tracks.length !== 0 &&
                         album.tracks.map((track, i) => (
-                            <div key={i}>
-                                <span>
-                                    {i}. {track.name} {track.artist && <>- {track.artist}</>}
+                            <div key={i} className="track">
+                                <span className="order">{i + 1}. </span>
+                                <span className="naming">
+                                    {track.name} {!album.artist && track.artist && <>- {track.artist}</>}
                                 </span>
+                                {track.duration && (
+                                    <span className="duration">{durationToReadable(track.duration)}</span>
+                                )}
                             </div>
                         ))}
                     {album.tracks.length === 0 && <span>Tälle albumille ei ole vielä päivitetty kappaleita.</span>}

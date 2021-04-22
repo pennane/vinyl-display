@@ -1,6 +1,7 @@
 import '../styles/globals.css'
 import { AppProps } from 'next/app'
 import Head from 'next/head'
+import { GoogleFonts } from 'next-google-fonts'
 
 const title = 'Radio'
 const description = 'Vinyyliradio wip'
@@ -8,10 +9,13 @@ const description = 'Vinyyliradio wip'
 export default function App({ Component, pageProps }: AppProps) {
     return (
         <>
+            <GoogleFonts href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;700&display=swap" />
             <Head>
                 <meta name="theme-color" content="#ffdd00" />
                 <meta name="apple-mobile-web-app-status-bar" content="#ffdd00" />
                 <meta name="og:title" content={title} />
+                <meta httpEquiv="x-ua-compatible" content="ie=edge" />
+                <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
                 <link rel="icon" href="/icon.jpg" />
 
