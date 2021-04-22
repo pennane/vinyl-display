@@ -1,1 +1,30 @@
-{"name":"rainbow concert","artist":"eric clapton","tracks":[]}
+{
+    "name": "rainbow concert",
+    "artist": "eric clapton",
+    "tracks": [
+        {
+            "name": "Badge",
+            "duration": "411"
+        },
+        {
+            "name": "Roll It Over",
+            "duration": "413"
+        },
+        {
+            "name": "Presence Of The Lord",
+            "duration": "365"
+        },
+        {
+            "name": "Pearly Queen",
+            "duration": "418"
+        },
+        {
+            "name": "After Midnight",
+            "duration": "312"
+        },
+        {
+            "name": "Little Wing",
+            "duration": "418"
+        }
+    ]
+}
