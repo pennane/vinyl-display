@@ -1,1 +1,61 @@
-{"name":"blackholes and revelations","artist":"muse","tracks":[{"name":"Take a Bow","duration":"275"},{"name":"Starlight","duration":"239"},{"name":"Supermassive Black Hole","duration":"209"},{"name":"Map of the Problematique","duration":"258"},{"name":"Soldier's Poem","duration":"124"},{"name":"Invincible","duration":"300"},{"name":"Assassin","duration":"211"},{"name":"Exo-Politics","duration":"233"},{"name":"City of Delusion","duration":"288"},{"name":"Hoodoo","duration":"223"},{"name":"Knights of Cydonia","duration":"366"}]}
+{
+    "name": "blackholes and revelations",
+    "artist": "muse",
+    "tracks": [
+        {
+            "name": "Take a Bow",
+            "duration": "275",
+            "artist": "Muse"
+        },
+        {
+            "name": "Starlight",
+            "duration": "239",
+            "artist": "Muse"
+        },
+        {
+            "name": "Supermassive Black Hole",
+            "duration": "209",
+            "artist": "Muse"
+        },
+        {
+            "name": "Map of the Problematique",
+            "duration": "258",
+            "artist": "Muse"
+        },
+        {
+            "name": "Soldier's Poem",
+            "duration": "124",
+            "artist": "Muse"
+        },
+        {
+            "name": "Invincible",
+            "duration": "300",
+            "artist": "Muse"
+        },
+        {
+            "name": "Assassin",
+            "duration": "211",
+            "artist": "Muse"
+        },
+        {
+            "name": "Exo-Politics",
+            "duration": "233",
+            "artist": "Muse"
+        },
+        {
+            "name": "City of Delusion",
+            "duration": "288",
+            "artist": "Muse"
+        },
+        {
+            "name": "Hoodoo",
+            "duration": "223",
+            "artist": "Muse"
+        },
+        {
+            "name": "Knights of Cydonia",
+            "duration": "366",
+            "artist": "Muse"
+        }
+    ]
+}

@@ -1,1 +1,51 @@
-{"name":"this is happening","artist":"lcd soundsystem","tracks":[{"name":"Dance Yrself Clean","duration":"536"},{"name":"Drunk Girls","duration":"222"},{"name":"One Touch","duration":"465"},{"name":"All I Want [Explicit]","duration":"0"},{"name":"I Can Change","duration":"383"},{"name":"You Wanted a Hit","duration":"546"},{"name":"Pow Pow [Explicit]","duration":"0"},{"name":"Somebody's Calling Me","duration":"413"},{"name":"Home","duration":"473"}]}
+{
+    "name": "this is happening",
+    "artist": "lcd soundsystem",
+    "tracks": [
+        {
+            "name": "Dance Yrself Clean",
+            "duration": "536",
+            "artist": "LCD Soundsystem"
+        },
+        {
+            "name": "Drunk Girls",
+            "duration": "222",
+            "artist": "LCD Soundsystem"
+        },
+        {
+            "name": "One Touch",
+            "duration": "465",
+            "artist": "LCD Soundsystem"
+        },
+        {
+            "name": "All I Want [Explicit]",
+            "duration": "0",
+            "artist": "LCD Soundsystem"
+        },
+        {
+            "name": "I Can Change",
+            "duration": "383",
+            "artist": "LCD Soundsystem"
+        },
+        {
+            "name": "You Wanted a Hit",
+            "duration": "546",
+            "artist": "LCD Soundsystem"
+        },
+        {
+            "name": "Pow Pow [Explicit]",
+            "duration": "0",
+            "artist": "LCD Soundsystem"
+        },
+        {
+            "name": "Somebody's Calling Me",
+            "duration": "413",
+            "artist": "LCD Soundsystem"
+        },
+        {
+            "name": "Home",
+            "duration": "473",
+            "artist": "LCD Soundsystem"
+        }
+    ]
+}

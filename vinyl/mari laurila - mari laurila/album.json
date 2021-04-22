@@ -1,1 +1,91 @@
-{"name":"mari laurila","artist":"mari laurila","tracks":[{"name":"Vanha Krokotiili","duration":"172"},{"name":"Harakanpesä","duration":"61"},{"name":"Rouva Hulda huoleton","duration":"85"},{"name":"Iloinen maamies","duration":"159"},{"name":"Reipas soittokunta","duration":"123"},{"name":"Viisas hiiri","duration":"87"},{"name":"Kunkku Kenkkunen","duration":"116"},{"name":"Jänön jäljet","duration":"101"},{"name":"Körö, körö kirkkoon","duration":"62"},{"name":"Hyvää yötä Vekara-Veikko","duration":"108"},{"name":"Peppi Pitkätossu","duration":"135"},{"name":"Pikkuoravat Peruskoulussa","duration":"265"},{"name":"Sasu Sammakko","duration":"135"},{"name":"Reikelit ja reikäpeikot","duration":"191"},{"name":"Kun tohvelista tuli koti - satu","duration":"305"},{"name":"Kanan hattu - satu","duration":"100"},{"name":"Pelko pois (Pikkuoravat hammaslääkärissä)","duration":"151"}]}
+{
+    "name": "mari laurila",
+    "artist": "mari laurila",
+    "tracks": [
+        {
+            "name": "Vanha Krokotiili",
+            "duration": "172",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Harakanpesä",
+            "duration": "61",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Rouva Hulda huoleton",
+            "duration": "85",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Iloinen maamies",
+            "duration": "159",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Reipas soittokunta",
+            "duration": "123",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Viisas hiiri",
+            "duration": "87",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Kunkku Kenkkunen",
+            "duration": "116",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Jänön jäljet",
+            "duration": "101",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Körö, körö kirkkoon",
+            "duration": "62",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Hyvää yötä Vekara-Veikko",
+            "duration": "108",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Peppi Pitkätossu",
+            "duration": "135",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Pikkuoravat Peruskoulussa",
+            "duration": "265",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Sasu Sammakko",
+            "duration": "135",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Reikelit ja reikäpeikot",
+            "duration": "191",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Kun tohvelista tuli koti - satu",
+            "duration": "305",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Kanan hattu - satu",
+            "duration": "100",
+            "artist": "Mari Laurila"
+        },
+        {
+            "name": "Pelko pois (Pikkuoravat hammaslääkärissä)",
+            "duration": "151",
+            "artist": "Mari Laurila"
+        }
+    ]
+}

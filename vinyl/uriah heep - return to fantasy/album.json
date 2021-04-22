@@ -1,1 +1,51 @@
-{"name":"return to fantasy","artist":"uriah heep","tracks":[{"name":"Return to Fantasy","duration":"352"},{"name":"Shady Lady","duration":"286"},{"name":"Devil's Daughter","duration":"288"},{"name":"Beautiful Dream","duration":"292"},{"name":"Prima Donna","duration":"191"},{"name":"Your Turn to Remember","duration":"262"},{"name":"Showdown","duration":"257"},{"name":"Why Did You Go","duration":"233"},{"name":"A Year or a Day","duration":"262"}]}
+{
+    "name": "return to fantasy",
+    "artist": "uriah heep",
+    "tracks": [
+        {
+            "name": "Return to Fantasy",
+            "duration": "352",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Shady Lady",
+            "duration": "286",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Devil's Daughter",
+            "duration": "288",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Beautiful Dream",
+            "duration": "292",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Prima Donna",
+            "duration": "191",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Your Turn to Remember",
+            "duration": "262",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Showdown",
+            "duration": "257",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Why Did You Go",
+            "duration": "233",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "A Year or a Day",
+            "duration": "262",
+            "artist": "Uriah Heep"
+        }
+    ]
+}

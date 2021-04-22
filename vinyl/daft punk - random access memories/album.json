@@ -1,1 +1,71 @@
-{"name":"random access memories","artist":"daft punk","tracks":[{"name":"Give Life Back to Music","duration":"275"},{"name":"The Game of Love","duration":"322"},{"name":"Giorgio by Moroder","duration":"544"},{"name":"Within","duration":"228"},{"name":"Instant Crush (feat. Julian Casablancas)","duration":"337"},{"name":"Lose Yourself to Dance (feat. Pharrell Williams)","duration":"353"},{"name":"Touch (feat. Paul Williams)","duration":"498"},{"name":"Get Lucky (feat. Pharrell Williams)","duration":"369"},{"name":"Beyond","duration":"290"},{"name":"Motherboard","duration":"341"},{"name":"Fragments of Time (feat. Todd Edwards)","duration":"279"},{"name":"Doin' It Right (feat. Panda Bear)","duration":"251"},{"name":"Contact","duration":"381"}]}
+{
+    "name": "random access memories",
+    "artist": "daft punk",
+    "tracks": [
+        {
+            "name": "Give Life Back to Music",
+            "duration": "275",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "The Game of Love",
+            "duration": "322",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Giorgio by Moroder",
+            "duration": "544",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Within",
+            "duration": "228",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Instant Crush (feat. Julian Casablancas)",
+            "duration": "337",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Lose Yourself to Dance (feat. Pharrell Williams)",
+            "duration": "353",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Touch (feat. Paul Williams)",
+            "duration": "498",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Get Lucky (feat. Pharrell Williams)",
+            "duration": "369",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Beyond",
+            "duration": "290",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Motherboard",
+            "duration": "341",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Fragments of Time (feat. Todd Edwards)",
+            "duration": "279",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Doin' It Right (feat. Panda Bear)",
+            "duration": "251",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Contact",
+            "duration": "381",
+            "artist": "Daft Punk"
+        }
+    ]
+}

@@ -1,1 +1,96 @@
-{"name":"exile on main street","artist":"rolling stones","tracks":[{"name":"Rocks Off","duration":"273"},{"name":"Rip This Joint","duration":"144"},{"name":"Shake Your Hips","duration":"178"},{"name":"Casino Boogie","duration":"210"},{"name":"Tumbling Dice","duration":"210"},{"name":"Sweet Virginia","duration":"265"},{"name":"Torn and Frayed","duration":"220"},{"name":"Sweet Black Angel","duration":"185"},{"name":"Loving Cup","duration":"262"},{"name":"Happy","duration":"174"},{"name":"Turd on the Run","duration":"153"},{"name":"Ventilator Blues","duration":"200"},{"name":"I Just Want to See His Face","duration":"195"},{"name":"Let It Loose","duration":"317"},{"name":"All Down the Line","duration":"230"},{"name":"Stop Breaking Down","duration":"274"},{"name":"Shine a Light","duration":"255"},{"name":"Soul Survivor","duration":"230"}]}
+{
+    "name": "exile on main street",
+    "artist": "rolling stones",
+    "tracks": [
+        {
+            "name": "Rocks Off",
+            "duration": "273",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Rip This Joint",
+            "duration": "144",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Shake Your Hips",
+            "duration": "178",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Casino Boogie",
+            "duration": "210",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Tumbling Dice",
+            "duration": "210",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Sweet Virginia",
+            "duration": "265",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Torn and Frayed",
+            "duration": "220",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Sweet Black Angel",
+            "duration": "185",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Loving Cup",
+            "duration": "262",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Happy",
+            "duration": "174",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Turd on the Run",
+            "duration": "153",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Ventilator Blues",
+            "duration": "200",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "I Just Want to See His Face",
+            "duration": "195",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Let It Loose",
+            "duration": "317",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "All Down the Line",
+            "duration": "230",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Stop Breaking Down",
+            "duration": "274",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Shine a Light",
+            "duration": "255",
+            "artist": "The Rolling Stones"
+        },
+        {
+            "name": "Soul Survivor",
+            "duration": "230",
+            "artist": "The Rolling Stones"
+        }
+    ]
+}

@@ -1,1 +1,26 @@
-{"name":"head hunters","artist":"herbie hancock","tracks":[{"name":"Chameleon","duration":"941"},{"name":"Watermelon Man","duration":"389"},{"name":"Sly","duration":"618"},{"name":"Vein Melter","duration":"550"}]}
+{
+    "name": "head hunters",
+    "artist": "herbie hancock",
+    "tracks": [
+        {
+            "name": "Chameleon",
+            "duration": "941",
+            "artist": "Herbie Hancock"
+        },
+        {
+            "name": "Watermelon Man",
+            "duration": "389",
+            "artist": "Herbie Hancock"
+        },
+        {
+            "name": "Sly",
+            "duration": "618",
+            "artist": "Herbie Hancock"
+        },
+        {
+            "name": "Vein Melter",
+            "duration": "550",
+            "artist": "Herbie Hancock"
+        }
+    ]
+}

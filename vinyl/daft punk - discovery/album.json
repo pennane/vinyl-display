@@ -1,1 +1,76 @@
-{"name":"discovery","artist":"daft punk","tracks":[{"name":"One More Time","duration":"203"},{"name":"Aerodynamic","duration":"207"},{"name":"Digital Love","duration":"298"},{"name":"Harder, Better, Faster, Stronger","duration":"223"},{"name":"Crescendolls","duration":"208"},{"name":"Nightvision","duration":"103"},{"name":"Superheroes","duration":"237"},{"name":"High Life","duration":"193"},{"name":"Something About Us","duration":"230"},{"name":"Voyager","duration":"226"},{"name":"Veridis Quo","duration":"344"},{"name":"Short Circuit","duration":"204"},{"name":"Face to Face","duration":"237"},{"name":"Too Long","duration":"600"}]}
+{
+    "name": "discovery",
+    "artist": "daft punk",
+    "tracks": [
+        {
+            "name": "One More Time",
+            "duration": "203",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Aerodynamic",
+            "duration": "207",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Digital Love",
+            "duration": "298",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Harder, Better, Faster, Stronger",
+            "duration": "223",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Crescendolls",
+            "duration": "208",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Nightvision",
+            "duration": "103",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Superheroes",
+            "duration": "237",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "High Life",
+            "duration": "193",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Something About Us",
+            "duration": "230",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Voyager",
+            "duration": "226",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Veridis Quo",
+            "duration": "344",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Short Circuit",
+            "duration": "204",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Face to Face",
+            "duration": "237",
+            "artist": "Daft Punk"
+        },
+        {
+            "name": "Too Long",
+            "duration": "600",
+            "artist": "Daft Punk"
+        }
+    ]
+}

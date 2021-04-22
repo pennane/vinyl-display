@@ -1,1 +1,66 @@
-{"name":"april moon","artist":"sam brown","tracks":[{"name":"April Moon","duration":"239"},{"name":"With a Little Love","duration":"226"},{"name":"Mindworks","duration":"247"},{"name":"Kissing Gate","duration":"201"},{"name":"Where You Are","duration":"287"},{"name":"Contradictions","duration":"278"},{"name":"Once in Your Life","duration":"254"},{"name":"Hypnotised","duration":"267"},{"name":"As One","duration":"166"},{"name":"Eye for an Eye","duration":"270"},{"name":"Troubled Soul","duration":"387"},{"name":"S'envoler","duration":"177"}]}
+{
+    "name": "april moon",
+    "artist": "sam brown",
+    "tracks": [
+        {
+            "name": "April Moon",
+            "duration": "239",
+            "artist": "Sam Brown"
+        },
+        {
+            "name": "With a Little Love",
+            "duration": "226",
+            "artist": "Sam Brown"
+        },
+        {
+            "name": "Mindworks",
+            "duration": "247",
+            "artist": "Sam Brown"
+        },
+        {
+            "name": "Kissing Gate",
+            "duration": "201",
+            "artist": "Sam Brown"
+        },
+        {
+            "name": "Where You Are",
+            "duration": "287",
+            "artist": "Sam Brown"
+        },
+        {
+            "name": "Contradictions",
+            "duration": "278",
+            "artist": "Sam Brown"
+        },
+        {
+            "name": "Once in Your Life",
+            "duration": "254",
+            "artist": "Sam Brown"
+        },
+        {
+            "name": "Hypnotised",
+            "duration": "267",
+            "artist": "Sam Brown"
+        },
+        {
+            "name": "As One",
+            "duration": "166",
+            "artist": "Sam Brown"
+        },
+        {
+            "name": "Eye for an Eye",
+            "duration": "270",
+            "artist": "Sam Brown"
+        },
+        {
+            "name": "Troubled Soul",
+            "duration": "387",
+            "artist": "Sam Brown"
+        },
+        {
+            "name": "S'envoler",
+            "duration": "177",
+            "artist": "Sam Brown"
+        }
+    ]
+}

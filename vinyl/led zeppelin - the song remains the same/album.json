@@ -1,1 +1,51 @@
-{"name":"the song remains the same","artist":"led zeppelin","tracks":[{"name":"Rock and Roll","duration":"220"},{"name":"Celebration Day","duration":"209"},{"name":"The Song Remains the Same","duration":"329"},{"name":"Rain Song","duration":"504"},{"name":"Dazed and Confused","duration":"387"},{"name":"No Quarter","duration":"697"},{"name":"Stairway to Heaven","duration":"657"},{"name":"Moby Dick","duration":"265"},{"name":"Whole Lotta Love","duration":"864"}]}
+{
+    "name": "the song remains the same",
+    "artist": "led zeppelin",
+    "tracks": [
+        {
+            "name": "Rock and Roll",
+            "duration": "220",
+            "artist": "Led Zeppelin"
+        },
+        {
+            "name": "Celebration Day",
+            "duration": "209",
+            "artist": "Led Zeppelin"
+        },
+        {
+            "name": "The Song Remains the Same",
+            "duration": "329",
+            "artist": "Led Zeppelin"
+        },
+        {
+            "name": "Rain Song",
+            "duration": "504",
+            "artist": "Led Zeppelin"
+        },
+        {
+            "name": "Dazed and Confused",
+            "duration": "387",
+            "artist": "Led Zeppelin"
+        },
+        {
+            "name": "No Quarter",
+            "duration": "697",
+            "artist": "Led Zeppelin"
+        },
+        {
+            "name": "Stairway to Heaven",
+            "duration": "657",
+            "artist": "Led Zeppelin"
+        },
+        {
+            "name": "Moby Dick",
+            "duration": "265",
+            "artist": "Led Zeppelin"
+        },
+        {
+            "name": "Whole Lotta Love",
+            "duration": "864",
+            "artist": "Led Zeppelin"
+        }
+    ]
+}

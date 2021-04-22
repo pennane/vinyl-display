@@ -1,1 +1,86 @@
-{"name":"huipulla 6","artist":null,"tracks":[]}
+{
+    "name": "huipulla 6",
+    "artist": null,
+    "tracks": [
+        {
+            "name": "Päivät kuin unta - Le Moribond",
+            "duration": "218",
+            "artist": "Arto Sotavalta"
+        },
+        {
+            "name": "Metsämökin Tonttu",
+            "duration": "154",
+            "artist": "Jussi & The Boys"
+        },
+        {
+            "name": "Taas Anan kita jauhaa - Jim Dandy",
+            "duration": "139",
+            "artist": "Marjo-Riitta & Savannah"
+        },
+        {
+            "name": "Minun tieni - My Way",
+            "duration": "249",
+            "artist": "Tapani Kansa"
+        },
+        {
+            "name": "Paulin Taikakaulin - Maxwell's Silver Hammer",
+            "duration": "186",
+            "artist": "Vesa-Matti Loiri"
+        },
+        {
+            "name": "Pappa rock and roll",
+            "duration": "140",
+            "artist": "Matthews"
+        },
+        {
+            "name": "Arsene Lupin",
+            "duration": "199",
+            "artist": "Heikki Pietiläinen"
+        },
+        {
+            "name": "Supermies - Superman",
+            "duration": "160",
+            "artist": "Pettersson Brass"
+        },
+        {
+            "name": "Anteeksi suo - Pardonne-moi ce caprice d'enfant",
+            "duration": "197",
+            "artist": "Katri-Helena"
+        },
+        {
+            "name": "Maailman kaunein tyttö - The Most Beautiful Girl",
+            "duration": "164",
+            "artist": "Heikki Pietiläinen"
+        },
+        {
+            "name": "Kuin noidat me tanssitaan - Dance Of Love",
+            "duration": "121",
+            "artist": "Tapani Kansa"
+        },
+        {
+            "name": "Minun tieni - se onko oikein",
+            "duration": "247",
+            "artist": "Lasse Mårtenson"
+        },
+        {
+            "name": "C'mon Everybody",
+            "duration": "155",
+            "artist": "Jussi & The Boys"
+        },
+        {
+            "name": "Louie, Louie - Brother Louie",
+            "duration": "238",
+            "artist": "Pettersson Brass"
+        },
+        {
+            "name": "Jokohama humahuta - Sayonara",
+            "duration": "222",
+            "artist": "Markku Karjalainen"
+        },
+        {
+            "name": "Mä jään, sua kutsutaan - Goodbye My Love, Goodbye",
+            "duration": "185",
+            "artist": "Leena Karila"
+        }
+    ]
+}

@@ -1,1 +1,56 @@
-{"name":"hyvaa paivaa","artist":"nelja ruusua","tracks":[{"name":"Anarkiaa","duration":"199"},{"name":"Huonot tavat","duration":"241"},{"name":"Rakkauden Varkaat","duration":"216"},{"name":"Vastaa!","duration":"250"},{"name":"Matkalla","duration":"190"},{"name":"Beibi, sä oot mun","duration":"245"},{"name":"Vaivaistalot","duration":"249"},{"name":"Tuttua ja turvallista","duration":"173"},{"name":"Hyvää päivää","duration":"222"},{"name":"Unikuvia","duration":"330"}]}
+{
+    "name": "hyvaa paivaa",
+    "artist": "nelja ruusua",
+    "tracks": [
+        {
+            "name": "Anarkiaa",
+            "duration": "199",
+            "artist": "Neljä Ruusua"
+        },
+        {
+            "name": "Huonot tavat",
+            "duration": "241",
+            "artist": "Neljä Ruusua"
+        },
+        {
+            "name": "Rakkauden Varkaat",
+            "duration": "216",
+            "artist": "Neljä Ruusua"
+        },
+        {
+            "name": "Vastaa!",
+            "duration": "250",
+            "artist": "Neljä Ruusua"
+        },
+        {
+            "name": "Matkalla",
+            "duration": "190",
+            "artist": "Neljä Ruusua"
+        },
+        {
+            "name": "Beibi, sä oot mun",
+            "duration": "245",
+            "artist": "Neljä Ruusua"
+        },
+        {
+            "name": "Vaivaistalot",
+            "duration": "249",
+            "artist": "Neljä Ruusua"
+        },
+        {
+            "name": "Tuttua ja turvallista",
+            "duration": "173",
+            "artist": "Neljä Ruusua"
+        },
+        {
+            "name": "Hyvää päivää",
+            "duration": "222",
+            "artist": "Neljä Ruusua"
+        },
+        {
+            "name": "Unikuvia",
+            "duration": "330",
+            "artist": "Neljä Ruusua"
+        }
+    ]
+}

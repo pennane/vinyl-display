@@ -1,1 +1,56 @@
-{"name":"spring royals 76","artist":null,"tracks":[]}
+{
+    "name": "spring royals 76",
+    "artist": null,
+    "tracks": [
+        {
+            "name": "High",
+            "duration": "257",
+            "artist": "Royals"
+        },
+        {
+            "name": "Dancing In The Street",
+            "duration": "206",
+            "artist": "Royals"
+        },
+        {
+            "name": "Badge",
+            "duration": "155",
+            "artist": "Royals"
+        },
+        {
+            "name": "Night Funk",
+            "duration": "207",
+            "artist": "Royals"
+        },
+        {
+            "name": "Hoochie Coochie Man",
+            "duration": "415",
+            "artist": "Royals"
+        },
+        {
+            "name": "Everything's Alright",
+            "duration": "232",
+            "artist": "Royals"
+        },
+        {
+            "name": "The real me",
+            "duration": "211",
+            "artist": "Royals"
+        },
+        {
+            "name": "You Can't Go Half Way (You Have To Go All The Way)",
+            "duration": "208",
+            "artist": "Royals"
+        },
+        {
+            "name": "Rock me",
+            "duration": "701",
+            "artist": "Royals"
+        },
+        {
+            "name": "Hgih",
+            "duration": "250",
+            "artist": "Royals"
+        }
+    ]
+}

@@ -1,1 +1,61 @@
-{"name":"stella","artist":"yello","tracks":[{"name":"Desire","duration":"227"},{"name":"Vicious Games","duration":"262"},{"name":"Oh Yeah","duration":"185"},{"name":"Desert Inn","duration":"210"},{"name":"Stalakdrama - Instrumental Version","duration":"185"},{"name":"Koladi-ola","duration":"174"},{"name":"Domingo","duration":"270"},{"name":"Sometimes (Dr. Hirsch)","duration":"210"},{"name":"Let Me Cry","duration":"209"},{"name":"Ciel Ouvert","duration":"326"},{"name":"Angel No","duration":"185"}]}
+{
+    "name": "stella",
+    "artist": "yello",
+    "tracks": [
+        {
+            "name": "Desire",
+            "duration": "227",
+            "artist": "Yello"
+        },
+        {
+            "name": "Vicious Games",
+            "duration": "262",
+            "artist": "Yello"
+        },
+        {
+            "name": "Oh Yeah",
+            "duration": "185",
+            "artist": "Yello"
+        },
+        {
+            "name": "Desert Inn",
+            "duration": "210",
+            "artist": "Yello"
+        },
+        {
+            "name": "Stalakdrama - Instrumental Version",
+            "duration": "185",
+            "artist": "Yello"
+        },
+        {
+            "name": "Koladi-ola",
+            "duration": "174",
+            "artist": "Yello"
+        },
+        {
+            "name": "Domingo",
+            "duration": "270",
+            "artist": "Yello"
+        },
+        {
+            "name": "Sometimes (Dr. Hirsch)",
+            "duration": "210",
+            "artist": "Yello"
+        },
+        {
+            "name": "Let Me Cry",
+            "duration": "209",
+            "artist": "Yello"
+        },
+        {
+            "name": "Ciel Ouvert",
+            "duration": "326",
+            "artist": "Yello"
+        },
+        {
+            "name": "Angel No",
+            "duration": "185",
+            "artist": "Yello"
+        }
+    ]
+}

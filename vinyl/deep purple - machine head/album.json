@@ -1,1 +1,41 @@
-{"name":"machine head","artist":"deep purple","tracks":[{"name":"Highway Star","duration":"365"},{"name":"Maybe I'm a Leo","duration":"291"},{"name":"Pictures of Home","duration":"303"},{"name":"Never Before","duration":"236"},{"name":"Smoke on the Water","duration":"485"},{"name":"Lazy","duration":"439"},{"name":"Space Truckin'","duration":"271"}]}
+{
+    "name": "machine head",
+    "artist": "deep purple",
+    "tracks": [
+        {
+            "name": "Highway Star",
+            "duration": "365",
+            "artist": "Deep Purple"
+        },
+        {
+            "name": "Maybe I'm a Leo",
+            "duration": "291",
+            "artist": "Deep Purple"
+        },
+        {
+            "name": "Pictures of Home",
+            "duration": "303",
+            "artist": "Deep Purple"
+        },
+        {
+            "name": "Never Before",
+            "duration": "236",
+            "artist": "Deep Purple"
+        },
+        {
+            "name": "Smoke on the Water",
+            "duration": "485",
+            "artist": "Deep Purple"
+        },
+        {
+            "name": "Lazy",
+            "duration": "439",
+            "artist": "Deep Purple"
+        },
+        {
+            "name": "Space Truckin'",
+            "duration": "271",
+            "artist": "Deep Purple"
+        }
+    ]
+}

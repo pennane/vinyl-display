@@ -4,39 +4,48 @@
     "tracks": [
         {
             "name": "School's Out",
-            "duration": "209"
+            "duration": "209",
+            "artist": "Alice Cooper"
         },
         {
             "name": "Luney Tune",
-            "duration": "216"
+            "duration": "216",
+            "artist": "Alice Cooper"
         },
         {
             "name": "Gutter Cat Vs. The Jets",
-            "duration": "279"
+            "duration": "279",
+            "artist": "Alice Cooper"
         },
         {
             "name": "Street Fight",
-            "duration": "55"
+            "duration": "55",
+            "artist": "Alice Cooper"
         },
         {
             "name": "Blue Turk",
-            "duration": "329"
+            "duration": "329",
+            "artist": "Alice Cooper"
         },
         {
             "name": "My Stars",
-            "duration": "346"
+            "duration": "346",
+            "artist": "Alice Cooper"
         },
         {
             "name": "Public Animal #9",
-            "duration": "233"
+            "duration": "233",
+            "artist": "Alice Cooper"
         },
         {
             "name": "Alma Mater",
-            "duration": "219"
+            "duration": "219",
+            "artist": "Alice Cooper"
         },
         {
             "name": "Grande Finale",
-            "duration": "276"
+            "duration": "276",
+            "artist": "Alice Cooper"
         }
     ]
 }

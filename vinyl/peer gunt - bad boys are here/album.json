@@ -1,1 +1,206 @@
-{"name":"bad boys are here","artist":"peer gunt","tracks":[{"name":"Don't Wanna Speeding","duration":"201"},{"name":"Animal Lover","duration":"239"},{"name":"Woman on the Radio","duration":"205"},{"name":"I don't wanna be a rock'n'roll star","duration":"224"},{"name":"Bad Girls","duration":"166"},{"name":"Fuck the Jazz","duration":"243"},{"name":"Train Train","duration":"269"},{"name":"Hard Through the Night","duration":"203"},{"name":"Big Tits","duration":"225"},{"name":"Backseat","duration":"257"},{"name":"Bad Boys Are Here","duration":"229"},{"name":"I Take Your Money (And Honey)","duration":"199"},{"name":"Liquor And Drugs","duration":"120"},{"name":"Midnight Train","duration":"203"},{"name":"Years on the Road","duration":"251"},{"name":"Good Girls Don't Drink Whiskey","duration":"187"},{"name":"Boys Get the Rhythm","duration":"152"},{"name":"Boogie Man Keeps Coming","duration":"197"},{"name":"Bartender (Live)","duration":"177"},{"name":"She Was Here For Rock'N'Roll (Live)","duration":"266"},{"name":"Homebound Train","duration":"171"},{"name":"Fat Girls","duration":"212"},{"name":"T-Bone Steak and a Bottle of Beer","duration":"190"},{"name":"Handful of Sand","duration":"251"},{"name":"Ridin' Shotgun","duration":"176"},{"name":"Red Cadillac","duration":"160"},{"name":"When Hell Breaks Loose","duration":"249"},{"name":"You Let a Good Man Go","duration":"270"},{"name":"Southbound Drivin' Man","duration":"297"},{"name":"Redhead","duration":"209"},{"name":"Let the Fools Do the Running","duration":"206"},{"name":"Tube Snake Boogie","duration":"172"},{"name":"Not this time","duration":"187"},{"name":"Shotgun Wedding","duration":"268"},{"name":"Smalltown Maniacs","duration":"236"},{"name":"Wanna Shake Your Boomboom","duration":"173"},{"name":"Comin' Back to You","duration":"246"},{"name":"Backdoor Men","duration":"207"},{"name":"Motorcycle Woman","duration":"202"},{"name":"Alone in the Night I Whisper Your Name","duration":"368"}]}
+{
+    "name": "bad boys are here",
+    "artist": "peer gunt",
+    "tracks": [
+        {
+            "name": "Don't Wanna Speeding",
+            "duration": "201",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Animal Lover",
+            "duration": "239",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Woman on the Radio",
+            "duration": "205",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "I don't wanna be a rock'n'roll star",
+            "duration": "224",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Bad Girls",
+            "duration": "166",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Fuck the Jazz",
+            "duration": "243",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Train Train",
+            "duration": "269",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Hard Through the Night",
+            "duration": "203",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Big Tits",
+            "duration": "225",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Backseat",
+            "duration": "257",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Bad Boys Are Here",
+            "duration": "229",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "I Take Your Money (And Honey)",
+            "duration": "199",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Liquor And Drugs",
+            "duration": "120",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Midnight Train",
+            "duration": "203",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Years on the Road",
+            "duration": "251",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Good Girls Don't Drink Whiskey",
+            "duration": "187",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Boys Get the Rhythm",
+            "duration": "152",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Boogie Man Keeps Coming",
+            "duration": "197",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Bartender (Live)",
+            "duration": "177",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "She Was Here For Rock'N'Roll (Live)",
+            "duration": "266",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Homebound Train",
+            "duration": "171",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Fat Girls",
+            "duration": "212",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "T-Bone Steak and a Bottle of Beer",
+            "duration": "190",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Handful of Sand",
+            "duration": "251",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Ridin' Shotgun",
+            "duration": "176",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Red Cadillac",
+            "duration": "160",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "When Hell Breaks Loose",
+            "duration": "249",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "You Let a Good Man Go",
+            "duration": "270",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Southbound Drivin' Man",
+            "duration": "297",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Redhead",
+            "duration": "209",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Let the Fools Do the Running",
+            "duration": "206",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Tube Snake Boogie",
+            "duration": "172",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Not this time",
+            "duration": "187",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Shotgun Wedding",
+            "duration": "268",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Smalltown Maniacs",
+            "duration": "236",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Wanna Shake Your Boomboom",
+            "duration": "173",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Comin' Back to You",
+            "duration": "246",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Backdoor Men",
+            "duration": "207",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Motorcycle Woman",
+            "duration": "202",
+            "artist": "Peer Günt"
+        },
+        {
+            "name": "Alone in the Night I Whisper Your Name",
+            "duration": "368",
+            "artist": "Peer Günt"
+        }
+    ]
+}

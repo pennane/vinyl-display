@@ -1,1 +1,61 @@
-{"name":"the doors","artist":"the doors","tracks":[{"name":"Break on Through (to the Other Side)","duration":"145"},{"name":"Soul Kitchen","duration":"210"},{"name":"The Crystal Ship","duration":"150"},{"name":"Twentieth Century Fox","duration":"150"},{"name":"Alabama Song (Whisky Bar)","duration":"195"},{"name":"Light My Fire","duration":"410"},{"name":"Back Door Man","duration":"210"},{"name":"I Looked at You","duration":"138"},{"name":"End of the Night","duration":"169"},{"name":"Take It as It Comes","duration":"133"},{"name":"The End","duration":"695"}]}
+{
+    "name": "the doors",
+    "artist": "the doors",
+    "tracks": [
+        {
+            "name": "Break on Through (to the Other Side)",
+            "duration": "145",
+            "artist": "The Doors"
+        },
+        {
+            "name": "Soul Kitchen",
+            "duration": "210",
+            "artist": "The Doors"
+        },
+        {
+            "name": "The Crystal Ship",
+            "duration": "150",
+            "artist": "The Doors"
+        },
+        {
+            "name": "Twentieth Century Fox",
+            "duration": "150",
+            "artist": "The Doors"
+        },
+        {
+            "name": "Alabama Song (Whisky Bar)",
+            "duration": "195",
+            "artist": "The Doors"
+        },
+        {
+            "name": "Light My Fire",
+            "duration": "410",
+            "artist": "The Doors"
+        },
+        {
+            "name": "Back Door Man",
+            "duration": "210",
+            "artist": "The Doors"
+        },
+        {
+            "name": "I Looked at You",
+            "duration": "138",
+            "artist": "The Doors"
+        },
+        {
+            "name": "End of the Night",
+            "duration": "169",
+            "artist": "The Doors"
+        },
+        {
+            "name": "Take It as It Comes",
+            "duration": "133",
+            "artist": "The Doors"
+        },
+        {
+            "name": "The End",
+            "duration": "695",
+            "artist": "The Doors"
+        }
+    ]
+}

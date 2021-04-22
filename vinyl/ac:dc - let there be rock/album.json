@@ -3,28 +3,44 @@
     "artist": "ac:dc",
     "tracks": [
         {
-            "name": "Go Down"
+            "name": "Go Down",
+            "duration": "320",
+            "artist": "AC/DC"
         },
         {
-            "name": "Dog Eat Dog"
+            "name": "Dog Eat Dog",
+            "duration": "210",
+            "artist": "AC/DC"
         },
         {
-            "name": "Let There Be Rock"
+            "name": "Let There Be Rock",
+            "duration": "737",
+            "artist": "AC/DC"
         },
         {
-            "name": "Bad Boy Boogie"
+            "name": "Bad Boy Boogie",
+            "duration": "455",
+            "artist": "AC/DC"
         },
         {
-            "name": "Overdose"
+            "name": "Overdose",
+            "duration": "363",
+            "artist": "AC/DC"
         },
         {
-            "name": "Crabsody In Blue"
+            "name": "Crabsody in Blue",
+            "duration": "279",
+            "artist": "AC/DC"
         },
         {
-            "name": "Hell Ain't A Bad Place To Be"
+            "name": "Hell Ain't a Bad Place to Be",
+            "duration": "271",
+            "artist": "AC/DC"
         },
         {
-            "name": "Whole Lotta Rosie"
+            "name": "Whole Lotta Rosie",
+            "duration": "270",
+            "artist": "AC/DC"
         }
     ]
 }

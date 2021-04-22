@@ -1,1 +1,56 @@
-{"name":"usa union","artist":"john mayal","tracks":[{"name":"Nature's Disappearing","duration":"354"},{"name":"You Must Be Crazy","duration":"235"},{"name":"Night Flyer","duration":"335"},{"name":"Off The Road","duration":"170"},{"name":"Possessive Emotions","duration":"320"},{"name":"Where Did My Legs Go","duration":"225"},{"name":"Took The Car","duration":"245"},{"name":"Crying","duration":"385"},{"name":"My Pretty Girl","duration":"260"},{"name":"Deep Blue Sea","duration":"310"}]}
+{
+    "name": "usa union",
+    "artist": "john mayal",
+    "tracks": [
+        {
+            "name": "Nature's Disappearing",
+            "duration": "354",
+            "artist": "John Mayall"
+        },
+        {
+            "name": "You Must Be Crazy",
+            "duration": "235",
+            "artist": "John Mayall"
+        },
+        {
+            "name": "Night Flyer",
+            "duration": "335",
+            "artist": "John Mayall"
+        },
+        {
+            "name": "Off The Road",
+            "duration": "170",
+            "artist": "John Mayall"
+        },
+        {
+            "name": "Possessive Emotions",
+            "duration": "320",
+            "artist": "John Mayall"
+        },
+        {
+            "name": "Where Did My Legs Go",
+            "duration": "225",
+            "artist": "John Mayall"
+        },
+        {
+            "name": "Took The Car",
+            "duration": "245",
+            "artist": "John Mayall"
+        },
+        {
+            "name": "Crying",
+            "duration": "385",
+            "artist": "John Mayall"
+        },
+        {
+            "name": "My Pretty Girl",
+            "duration": "260",
+            "artist": "John Mayall"
+        },
+        {
+            "name": "Deep Blue Sea",
+            "duration": "310",
+            "artist": "John Mayall"
+        }
+    ]
+}

@@ -1,1 +1,61 @@
-{"name":"the best of the byrds greatest hits volume ii","artist":"the byrds","tracks":[{"name":"Ballad of Easy Rider","duration":"121"},{"name":"Wasn't Born To Follow","duration":"123"},{"name":"Jesus Is Just Alright","duration":"129"},{"name":"He Was a Friend Of Mine","duration":"150"},{"name":"Chestnut Mare","duration":"313"},{"name":"Tiffany Queen","duration":"160"},{"name":"Drug Store Truck Drivin' Man","duration":"233"},{"name":"You Ain't Going Nowhere","duration":"176"},{"name":"Citizen Kane","duration":"155"},{"name":"I Wanna Grow Up to Be a Politician","duration":"122"},{"name":"America's Great National Pastime","duration":"176"}]}
+{
+    "name": "the best of the byrds greatest hits volume ii",
+    "artist": "the byrds",
+    "tracks": [
+        {
+            "name": "Ballad of Easy Rider",
+            "duration": "121",
+            "artist": "The Byrds"
+        },
+        {
+            "name": "Wasn't Born To Follow",
+            "duration": "123",
+            "artist": "The Byrds"
+        },
+        {
+            "name": "Jesus Is Just Alright",
+            "duration": "129",
+            "artist": "The Byrds"
+        },
+        {
+            "name": "He Was a Friend Of Mine",
+            "duration": "150",
+            "artist": "The Byrds"
+        },
+        {
+            "name": "Chestnut Mare",
+            "duration": "313",
+            "artist": "The Byrds"
+        },
+        {
+            "name": "Tiffany Queen",
+            "duration": "160",
+            "artist": "The Byrds"
+        },
+        {
+            "name": "Drug Store Truck Drivin' Man",
+            "duration": "233",
+            "artist": "The Byrds"
+        },
+        {
+            "name": "You Ain't Going Nowhere",
+            "duration": "176",
+            "artist": "The Byrds"
+        },
+        {
+            "name": "Citizen Kane",
+            "duration": "155",
+            "artist": "The Byrds"
+        },
+        {
+            "name": "I Wanna Grow Up to Be a Politician",
+            "duration": "122",
+            "artist": "The Byrds"
+        },
+        {
+            "name": "America's Great National Pastime",
+            "duration": "176",
+            "artist": "The Byrds"
+        }
+    ]
+}

@@ -1,1 +1,101 @@
-{"name":"rain dogs","artist":"tom waits","tracks":[{"name":"Singapore","duration":"166"},{"name":"Clap Hands","duration":"225"},{"name":"Cemetery Polka","duration":"111"},{"name":"Jockey Full of Bourbon","duration":"165"},{"name":"Tango Till They're Sore","duration":"169"},{"name":"Big Black Mariah","duration":"164"},{"name":"Diamonds & Gold","duration":"151"},{"name":"Hang Down Your Head","duration":"152"},{"name":"Time","duration":"235"},{"name":"Rain Dogs","duration":"176"},{"name":"Midtown","duration":"63"},{"name":"9th & Hennepin","duration":"118"},{"name":"Gun Street Girl","duration":"277"},{"name":"Union Square","duration":"144"},{"name":"Blind Love","duration":"258"},{"name":"Walking Spanish","duration":"185"},{"name":"Downtown Train","duration":"233"},{"name":"Bride of Rain Dog","duration":"67"},{"name":"Anywhere I Lay My Head","duration":"168"}]}
+{
+    "name": "rain dogs",
+    "artist": "tom waits",
+    "tracks": [
+        {
+            "name": "Singapore",
+            "duration": "166",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Clap Hands",
+            "duration": "225",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Cemetery Polka",
+            "duration": "111",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Jockey Full of Bourbon",
+            "duration": "165",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Tango Till They're Sore",
+            "duration": "169",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Big Black Mariah",
+            "duration": "164",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Diamonds & Gold",
+            "duration": "151",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Hang Down Your Head",
+            "duration": "152",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Time",
+            "duration": "235",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Rain Dogs",
+            "duration": "176",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Midtown",
+            "duration": "63",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "9th & Hennepin",
+            "duration": "118",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Gun Street Girl",
+            "duration": "277",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Union Square",
+            "duration": "144",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Blind Love",
+            "duration": "258",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Walking Spanish",
+            "duration": "185",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Downtown Train",
+            "duration": "233",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Bride of Rain Dog",
+            "duration": "67",
+            "artist": "Tom Waits"
+        },
+        {
+            "name": "Anywhere I Lay My Head",
+            "duration": "168",
+            "artist": "Tom Waits"
+        }
+    ]
+}

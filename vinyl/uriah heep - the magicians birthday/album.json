@@ -1,1 +1,46 @@
-{"name":"the magicians birthday","artist":"uriah heep","tracks":[{"name":"Sunrise","duration":"244"},{"name":"Spider Woman","duration":"145"},{"name":"Blind Eye","duration":"213"},{"name":"Echoes in the Dark","duration":"288"},{"name":"Rain","duration":"239"},{"name":"Sweet Lorraine","duration":"253"},{"name":"Tales","duration":"249"},{"name":"The Magician's Birthday","duration":"623"}]}
+{
+    "name": "the magicians birthday",
+    "artist": "uriah heep",
+    "tracks": [
+        {
+            "name": "Sunrise",
+            "duration": "244",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Spider Woman",
+            "duration": "145",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Blind Eye",
+            "duration": "213",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Echoes in the Dark",
+            "duration": "288",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Rain",
+            "duration": "239",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Sweet Lorraine",
+            "duration": "253",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Tales",
+            "duration": "249",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "The Magician's Birthday",
+            "duration": "623",
+            "artist": "Uriah Heep"
+        }
+    ]
+}

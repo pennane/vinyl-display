@@ -1,1 +1,61 @@
-{"name":"disraeli gears","artist":"cream","tracks":[{"name":"Strange Brew","duration":"165"},{"name":"Sunshine of Your Love","duration":"248"},{"name":"World of Pain","duration":"182"},{"name":"Dance the Night Away","duration":"214"},{"name":"Blue Condition","duration":"206"},{"name":"Tales of Brave Ulysses","duration":"167"},{"name":"SWLABR","duration":"151"},{"name":"We're Going Wrong","duration":"205"},{"name":"Outside Woman Blues","duration":"146"},{"name":"Take It Back","duration":"185"},{"name":"Mother's Lament","duration":"107"}]}
+{
+    "name": "disraeli gears",
+    "artist": "cream",
+    "tracks": [
+        {
+            "name": "Strange Brew",
+            "duration": "165",
+            "artist": "Cream"
+        },
+        {
+            "name": "Sunshine of Your Love",
+            "duration": "248",
+            "artist": "Cream"
+        },
+        {
+            "name": "World of Pain",
+            "duration": "182",
+            "artist": "Cream"
+        },
+        {
+            "name": "Dance the Night Away",
+            "duration": "214",
+            "artist": "Cream"
+        },
+        {
+            "name": "Blue Condition",
+            "duration": "206",
+            "artist": "Cream"
+        },
+        {
+            "name": "Tales of Brave Ulysses",
+            "duration": "167",
+            "artist": "Cream"
+        },
+        {
+            "name": "SWLABR",
+            "duration": "151",
+            "artist": "Cream"
+        },
+        {
+            "name": "We're Going Wrong",
+            "duration": "205",
+            "artist": "Cream"
+        },
+        {
+            "name": "Outside Woman Blues",
+            "duration": "146",
+            "artist": "Cream"
+        },
+        {
+            "name": "Take It Back",
+            "duration": "185",
+            "artist": "Cream"
+        },
+        {
+            "name": "Mother's Lament",
+            "duration": "107",
+            "artist": "Cream"
+        }
+    ]
+}

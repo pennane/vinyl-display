@@ -1,1 +1,51 @@
-{"name":"wonderworld","artist":"uriah heep","tracks":[{"name":"Wonderworld","duration":"269"},{"name":"Suicidal Man","duration":"218"},{"name":"The Shadows and the Wind","duration":"267"},{"name":"So Tired","duration":"219"},{"name":"The Easy Road","duration":"163"},{"name":"Something or Nothing","duration":"176"},{"name":"I Won't Mind","duration":"359"},{"name":"We Got We","duration":"219"},{"name":"Dreams","duration":"370"}]}
+{
+    "name": "wonderworld",
+    "artist": "uriah heep",
+    "tracks": [
+        {
+            "name": "Wonderworld",
+            "duration": "269",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Suicidal Man",
+            "duration": "218",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "The Shadows and the Wind",
+            "duration": "267",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "So Tired",
+            "duration": "219",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "The Easy Road",
+            "duration": "163",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Something or Nothing",
+            "duration": "176",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "I Won't Mind",
+            "duration": "359",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "We Got We",
+            "duration": "219",
+            "artist": "Uriah Heep"
+        },
+        {
+            "name": "Dreams",
+            "duration": "370",
+            "artist": "Uriah Heep"
+        }
+    ]
+}

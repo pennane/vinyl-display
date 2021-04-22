@@ -1,1 +1,61 @@
-{"name":"the joshua tree","artist":"u2","tracks":[{"name":"Where the Streets Have No Name","duration":"335"},{"name":"I Still Haven't Found What I'm Looking For","duration":"278"},{"name":"With or Without You","duration":"296"},{"name":"Bullet the Blue Sky","duration":"272"},{"name":"Running to Stand Still","duration":"260"},{"name":"Red Hill Mining Town","duration":"291"},{"name":"In God's Country","duration":"169"},{"name":"Trip Through Your Wires","duration":"212"},{"name":"One Tree Hill","duration":"324"},{"name":"Exit","duration":"254"},{"name":"Mothers of the Disappeared","duration":"314"}]}
+{
+    "name": "the joshua tree",
+    "artist": "u2",
+    "tracks": [
+        {
+            "name": "Where the Streets Have No Name",
+            "duration": "335",
+            "artist": "U2"
+        },
+        {
+            "name": "I Still Haven't Found What I'm Looking For",
+            "duration": "278",
+            "artist": "U2"
+        },
+        {
+            "name": "With or Without You",
+            "duration": "296",
+            "artist": "U2"
+        },
+        {
+            "name": "Bullet the Blue Sky",
+            "duration": "272",
+            "artist": "U2"
+        },
+        {
+            "name": "Running to Stand Still",
+            "duration": "260",
+            "artist": "U2"
+        },
+        {
+            "name": "Red Hill Mining Town",
+            "duration": "291",
+            "artist": "U2"
+        },
+        {
+            "name": "In God's Country",
+            "duration": "169",
+            "artist": "U2"
+        },
+        {
+            "name": "Trip Through Your Wires",
+            "duration": "212",
+            "artist": "U2"
+        },
+        {
+            "name": "One Tree Hill",
+            "duration": "324",
+            "artist": "U2"
+        },
+        {
+            "name": "Exit",
+            "duration": "254",
+            "artist": "U2"
+        },
+        {
+            "name": "Mothers of the Disappeared",
+            "duration": "314",
+            "artist": "U2"
+        }
+    ]
+}
