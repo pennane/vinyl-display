@@ -34,7 +34,13 @@ export async function getVinyls() {
         })
     )
 
-    albums = albums.sort((a, b) => (a.artist || a.name).localeCompare(b.artist || b.name))
+    albums = albums.sort((a, b) => {
+        if (a.artist) {
+            return a.artist.concat(a.name).localeCompare(b.artist ? b.artist.concat(b.name) : b.name)
+        }
+
+        return a.name.localeCompare(b.artist ? b.artist.concat(b.name) : b.name)
+    })
 
     return albums
 }
