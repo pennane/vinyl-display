@@ -330,6 +330,7 @@ img {
 }
 
 .topbar {
+    z-index: 1000;
     display: grid;
     grid-auto-flow: column;
     justify-content: space-between;
