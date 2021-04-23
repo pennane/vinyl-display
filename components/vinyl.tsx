@@ -84,17 +84,11 @@ const Vinyl = ({
                         {album.artist && <h3>{album.artist}</h3>}
                     </div>
                     <div>
-                        <button className="link">
-                            <Link
-                                href={
-                                    album.artist
-                                        ? '/album/' + album.artist + ' - ' + album.name
-                                        : '/album/' + album.name
-                                }
-                            >
-                                Avaa
-                            </Link>
-                        </button>
+                        <Link
+                            href={album.artist ? '/album/' + album.artist + ' - ' + album.name : '/album/' + album.name}
+                        >
+                            <button className="link">Avaa</button>
+                        </Link>
                     </div>
                 </div>
             )}
