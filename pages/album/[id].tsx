@@ -6,16 +6,6 @@ import Image from 'next/image'
 import Layout from '../../components/layout'
 import { useSession } from 'next-auth/client'
 
-const fetcher = async (url) => {
-    const res = await fetch(url)
-    const data = await res.json()
-
-    if (res.status !== 200) {
-        throw new Error(data.message)
-    }
-    return data
-}
-
 export default function SeparatedPost({ album }: { album: Album }) {
     const [session, loading] = useSession()
 
@@ -97,10 +87,10 @@ export default function SeparatedPost({ album }: { album: Album }) {
                                     <span className="naming">
                                         {track.name} {!album.artist && track.artist && <>- {track.artist}</>}
                                     </span>
-                                    <span className="vote">
-                                        {session && (
+                                    <span className="request">
+                                        {!session && (
                                             <button
-                                                className="vote-button"
+                                                className="request-button"
                                                 onClick={() =>
                                                     handleRequest({
                                                         name: track.name,

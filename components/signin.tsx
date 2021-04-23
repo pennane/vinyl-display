@@ -7,11 +7,11 @@ const SignIn = () => {
             {!session && (
                 <>
                     <div className="sign-info">
-                        <span className="signed-status">Not signed in</span>
+                        <span className="signed-status not">Ei kirjauduttuna sisään</span>
                     </div>
                     <div className="sign-modify">
                         <button className="signin-button" onClick={() => signIn()}>
-                            Sign in
+                            Kirjaudu sisään
                         </button>
                     </div>
                 </>

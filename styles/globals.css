@@ -36,7 +36,7 @@ a {
 }
 
 .album-vinyl-container {
-    margin: auto;
+    margin-top: 2em;
     padding: 2em;
 }
 
@@ -176,17 +176,42 @@ button.link {
     color: black;
 }
 
-button.back-link {
+.back-link {
     all: unset;
-    background-color: #3636bb;
     padding: 0.72em 0.89em;
-    border-radius: 0 0 6px 0;
-    font-weight: 700;
+    border-radius: 6px;
+    font-weight: 300;
     text-align: center;
     cursor: pointer;
-    font-size: 0.95em;
+    font-size: 0.9em;
+    color: #a87054;
+    border: 1px solid;
+    border-color: #a87054;
+    display: inline-block;
+    margin: 0.3em 0.4em;
+    cursor: pointer;
+}
+
+.request-button {
+    all: unset;
+    padding: 0.72em 0.89em;
+    border-radius: 6px;
+    font-weight: 300;
+    text-align: center;
+    cursor: pointer;
+    font-size: 0.9em;
+    color: #a87054;
+    border: 1px solid;
+    border-color: #a87054;
+    display: inline-block;
+    margin: 0.1em 0;
+    padding: 0.25em 0.4em;
+    margin-right: 0.5em;
+}
+
+.request-button:hover {
+    background-color: #e4804e;
     color: white;
-    display: block;
 }
 
 img {
@@ -224,6 +249,7 @@ img {
         padding: 0 1.6em;
     }
     .album-vinyl-container {
+        margin: auto;
         padding-top: 0.7em;
         padding-bottom: 1.4em;
     }
@@ -247,8 +273,14 @@ img {
         margin-top: 1.5em;
     }
 }
+
 .signed-status {
     font-size: 0.9em;
+    font-weight: 300;
+}
+
+.signed-status.not {
+    opacity: 0.5;
 }
 
 .user-name {
@@ -267,6 +299,8 @@ img {
     display: flex;
     align-items: center;
     gap: 0.5em;
+    justify-content: flex-end;
+    margin: 0.18em 0.4em;
 }
 
 .sign-modify {
@@ -291,7 +325,13 @@ img {
 .signin {
     display: grid;
     grid-auto-flow: row;
-    position: absolute;
     right: 0;
     top: 0;
+}
+
+.topbar {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: space-between;
+    align-items: flex-start;
 }
