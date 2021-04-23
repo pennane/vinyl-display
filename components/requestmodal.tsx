@@ -12,7 +12,7 @@ const RequestModal = ({ album, track, setShowModal }: { album: Album; track: Tra
     const [customMessage, setCustomMessage] = useState<string>('')
     const [error, setError] = useState('')
 
-    const handleRequest = async ({ name, artist, album }) => {
+    const handleRequest = async ({ name, artist, album, iteration = 0 }) => {
         if (!session || handling) return
         setHandling(true)
         setCustomMessage('')
@@ -25,9 +25,14 @@ const RequestModal = ({ album, track, setShowModal }: { album: Album; track: Tra
                 message: customMessage.length > 1 ? customMessage : undefined
             })
         } catch (e: any) {
+            if (iteration >= 3) {
+                close()
+                return
+            }
+
             if (e.response?.status === 504) {
                 setHandling(false)
-                handleRequest({ name, artist, album })
+                handleRequest({ name, artist, album, iteration: iteration + 1 })
                 return
             }
             if (e.response?.status === 429) {
