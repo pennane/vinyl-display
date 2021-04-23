@@ -17,13 +17,15 @@ const RequestModal = ({ album, track, setShowModal }: { album: Album; track: Tra
         setHandling(true)
         setCustomMessage('')
         try {
-            await axios.post('/api/request', {
+            let requestObject = {
                 name,
                 artist,
                 album,
                 nickname: useNickname,
                 message: customMessage.length > 1 ? customMessage : undefined
-            })
+            }
+
+            await axios.post('/api/request', requestObject)
         } catch (e: any) {
             if (iteration >= 3) {
                 close()
@@ -104,7 +106,7 @@ const RequestModal = ({ album, track, setShowModal }: { album: Album; track: Tra
                                 handleRequest({
                                     name: track.name,
                                     album: album.name,
-                                    artist: track.artist
+                                    artist: track.artist || album.artist
                                 })
                             }
                         >
