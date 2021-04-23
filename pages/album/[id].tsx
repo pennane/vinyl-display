@@ -1,87 +1,39 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { GetStaticPaths, GetStaticProps } from 'next'
-import axios from 'axios'
-import { Album, getAllVinylIds, getVinylById } from '../../lib/vinyls'
-import Image from 'next/image'
+import { Album, getAllVinylIds, getVinylById, Track } from '../../lib/vinyls'
 import Layout from '../../components/layout'
 import { useSession } from 'next-auth/client'
+import RequestModal from '../../components/requestmodal'
+import StructVinyl from '../../components/structvinyl'
+import { durationToReadable } from '../../lib/utils'
 
 export default function SeparatedPost({ album }: { album: Album }) {
     const [session, loading] = useSession()
-
-    const durationToReadable = (duration: string) => {
-        let time = parseInt(duration)
-        let minutes = Math.floor(time / 60)
-        let seconds = Math.floor(time - minutes * 60)
-        return `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`
-    }
-    const handleRequest = async ({ name, artist, album }) => {
-        if (!session) return
-        await axios.post('/api/request', { name, artist, album })
-    }
+    const [showModal, setShowModal] = useState(false)
+    const [currentTrack, setCurrentTrack] = useState<Track>()
+    const [currentAlbum, setCurrentAlbum] = useState<Album>()
 
     return (
         <Layout>
+            {showModal && <RequestModal album={currentAlbum} track={currentTrack} setShowModal={setShowModal} />}
             <div className="album-container">
+                {/* {showModal && <RequestModal setShowModal={setShowModal} album={album} track={track}></RequestModal>} */}
                 <div className="album">
                     <div className="album-vinyl-container">
-                        <div className={'vinyl-container show'}>
-                            <div
-                                className="vinyl"
-                                style={{
-                                    animation: 'spin 10s infinite linear',
-                                    transform: 'perspective(200px)'
-                                }}
-                            >
-                                {album.artist && (
-                                    <>
-                                        <div className="front face">
-                                            <Image
-                                                alt={"Cover image for album '" + album.name + '"'}
-                                                src={`/vinyl/${album.artist}_${album.name}_0.jpg`}
-                                                width="200"
-                                                height="200"
-                                            />
-                                        </div>
-                                        <div className="back face">
-                                            <Image
-                                                alt={"Back cover for album '" + album.name + '"'}
-                                                src={`/vinyl/${album.artist}_${album.name}_1.jpg`}
-                                                width="200"
-                                                height="200"
-                                            />
-                                        </div>
-                                    </>
-                                )}
-                                {!album.artist && (
-                                    <>
-                                        <div className="front face">
-                                            <Image
-                                                alt={"Cover image for album '" + album.name + '"'}
-                                                src={`/vinyl/${album.name}_0.jpg`}
-                                                width="200"
-                                                height="200"
-                                            />
-                                        </div>
-                                        <div className="back face">
-                                            <Image
-                                                alt={"Back cover for album '" + album.name + '"'}
-                                                src={`/vinyl/${album.name}_1.jpg`}
-                                                width="200"
-                                                height="200"
-                                            />
-                                        </div>
-                                    </>
-                                )}
-                            </div>
-                        </div>
+                        <StructVinyl
+                            album={album}
+                            style={{
+                                animation: 'spin 10s infinite linear',
+                                transform: 'perspective(200px)'
+                            }}
+                        />
                     </div>
                     <div className="info">
                         <h1>{album.name}</h1>
                         {album.artist && <h2>{album.artist}</h2>}
                         <h3>Kappaleet</h3>
                         {album.tracks.length !== 0 &&
-                            album.tracks.map((track, i) => (
+                            album.tracks.map((track: Track, i) => (
                                 <div key={i} className="track">
                                     <span className="order">{i + 1}. </span>
                                     <span className="naming">
@@ -91,13 +43,11 @@ export default function SeparatedPost({ album }: { album: Album }) {
                                         {session && (
                                             <button
                                                 className="request-button"
-                                                onClick={() =>
-                                                    handleRequest({
-                                                        name: track.name,
-                                                        album: album.name,
-                                                        artist: track.artist
-                                                    })
-                                                }
+                                                onClick={() => {
+                                                    setShowModal(true)
+                                                    setCurrentAlbum(album)
+                                                    setCurrentTrack(track)
+                                                }}
                                             >
                                                 Pyydä
                                             </button>

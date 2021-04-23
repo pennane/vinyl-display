@@ -1,8 +1,8 @@
-import React, { useRef } from 'react'
+import React, { useRef, useState } from 'react'
 import useMousePosition from '../lib/mouseposition'
 import { Album } from '../lib/vinyls'
-import Image from 'next/image'
 import Link from 'next/link'
+import StructVinyl from './structvinyl'
 
 const Vinyl = ({
     album,
@@ -16,13 +16,18 @@ const Vinyl = ({
     setOpenIndex: any
 }) => {
     const showBackside = index === openIndex
+    const [loading, setLoading] = useState(false)
 
     const ref = useRef(null)
     const { x, y } = useMousePosition(ref)
 
     return (
-        <div className={showBackside ? 'vinyl-container show' : 'vinyl-container'} ref={ref}>
-            <div
+        <div className="vinyl-complex" ref={ref}>
+            {loading && <div className="loading" />}
+            <StructVinyl
+                onClick={() => setOpenIndex(showBackside ? null : index)}
+                album={album}
+                show={showBackside}
                 style={
                     showBackside
                         ? {
@@ -32,50 +37,7 @@ const Vinyl = ({
                               transform: `perspective(200px) rotateX(${y * 5 * -1}deg) rotateY(${x * 5}deg)`
                           }
                 }
-                className={showBackside ? 'vinyl show' : 'vinyl'}
-                onClick={() => setOpenIndex(showBackside ? null : index)}
-            >
-                {album.artist && (
-                    <>
-                        <div className="front face">
-                            <Image
-                                alt={"Cover image for album '" + album.name + '"'}
-                                src={`/vinyl/${album.artist}_${album.name}_0.jpg`}
-                                width="200"
-                                height="200"
-                            />
-                        </div>
-                        <div className="back face">
-                            <Image
-                                alt={"Back cover for album '" + album.name + '"'}
-                                src={`/vinyl/${album.artist}_${album.name}_1.jpg`}
-                                width="200"
-                                height="200"
-                            />
-                        </div>
-                    </>
-                )}
-                {!album.artist && (
-                    <>
-                        <div className="front face">
-                            <Image
-                                alt={"Cover image for album '" + album.name + '"'}
-                                src={`/vinyl/${album.name}_0.jpg`}
-                                width="200"
-                                height="200"
-                            />
-                        </div>
-                        <div className="back face">
-                            <Image
-                                alt={"Back cover for album '" + album.name + '"'}
-                                src={`/vinyl/${album.name}_1.jpg`}
-                                width="200"
-                                height="200"
-                            />
-                        </div>
-                    </>
-                )}
-            </div>
+            />
             {showBackside && (
                 <div className="vinyl-hover">
                     <div>
@@ -87,7 +49,9 @@ const Vinyl = ({
                         <Link
                             href={album.artist ? '/album/' + album.artist + ' - ' + album.name : '/album/' + album.name}
                         >
-                            <button className="link">Avaa</button>
+                            <button onClick={() => setLoading(true)} className="link">
+                                Avaa
+                            </button>
                         </Link>
                     </div>
                 </div>

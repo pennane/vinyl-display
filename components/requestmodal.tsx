@@ -1,0 +1,83 @@
+import axios from 'axios'
+import { useSession } from 'next-auth/client'
+import { useState } from 'react'
+import { durationToReadable } from '../lib/utils'
+import { Album, Track } from '../lib/vinyls'
+
+const RequestModal = ({ album, track, setShowModal }: { album: Album; track: Track; setShowModal: any }) => {
+    const [session, loading] = useSession()
+    const [open, setOpen] = useState(true)
+    const [useNickname, setUseNickname] = useState<boolean>(false)
+    const [customMessage, setCustomMessage] = useState<string>('')
+
+    const handleRequest = async ({ name, artist, album }) => {
+        if (!session) return
+        setCustomMessage('')
+        await axios.post('/api/request', {
+            name,
+            artist,
+            album,
+            nickname: useNickname,
+            message: customMessage.length > 1 ? customMessage : undefined
+        })
+    }
+
+    const close = () => {
+        setOpen(false)
+        setShowModal(false)
+    }
+
+    if (!open) return null
+    return (
+        <div className="request-modal">
+            <div className="request-modal-content">
+                <div className="top">
+                    <h3>Musiikkipyyntö</h3>
+                    <div className="close-request-modal-container">
+                        <button className="close-request-modal" onClick={() => close()}>
+                            ×
+                        </button>
+                    </div>
+                </div>
+                <div className="content">
+                    <div className="info">
+                        <h2>{track.name}</h2>
+                        {track.artist && <h3>{track.artist}</h3>}
+                        {track.duration && <span className="duration">{durationToReadable(track.duration)}</span>}
+                    </div>
+                    <div className="message">
+                        <span>Vapaavalintainen viesti</span>
+                        <textarea
+                            value={customMessage}
+                            onChange={(e) => setCustomMessage(e.target.value.slice(0, 200))}
+                        ></textarea>
+                    </div>
+                    <div className="request">
+                        <div className="show-nickname">
+                            <span>Näytä nimimerkki</span>
+                            <input
+                                type="checkbox"
+                                checked={useNickname}
+                                onChange={(e) => (e.target.checked ? setUseNickname(true) : setUseNickname(false))}
+                            />
+                        </div>
+                        <button
+                            className="request-button"
+                            onClick={() =>
+                                handleRequest({
+                                    name: track.name,
+                                    album: album.name,
+                                    artist: track.artist
+                                })
+                            }
+                        >
+                            Lähetä pyyntö
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    )
+}
+
+export default RequestModal

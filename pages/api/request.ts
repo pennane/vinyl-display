@@ -13,7 +13,8 @@ const handler = async (req, res) => {
                 name: data.name,
                 artist: data.artist,
                 album: data.album,
-                nickname: session.user.name
+                nickname: data.nickname ? session.user.name : undefined,
+                message: data.message?.length > 1 && data.message?.length < 200 ? data.message : undefined
             }
         },
         {

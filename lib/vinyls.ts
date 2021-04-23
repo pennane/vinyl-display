@@ -1,7 +1,7 @@
 import fs from 'fs/promises'
 import fsSync from 'fs'
 
-type Track = {
+export type Track = {
     name: string
     artist?: string
     duration?: string
