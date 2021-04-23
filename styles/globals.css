@@ -31,6 +31,14 @@ a {
     box-sizing: border-box;
 }
 
+.request-modal-error {
+    position: absolute;
+    background: #916668;
+    padding: 0.8em;
+    border-radius: 6px;
+    color: white;
+}
+
 .request-modal {
     position: absolute;
     top: 0;

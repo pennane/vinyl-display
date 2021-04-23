@@ -35,7 +35,6 @@ const fetchTracks = async ({ artist, album }) => {
         return null
     }
     return response.data.album.tracks.track.map((track) => {
-        console.log(track)
         return { name: track.name, duration: track.duration, artist: track.artist.name }
     })
 }

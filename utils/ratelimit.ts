@@ -21,7 +21,6 @@ const ratelimit = (handler) => async (req, res) => {
 
     let rateLimiting = requests[0] + 10_000 > now
     let recentRequests = requests.filter((request) => now - 1800000 < request).length
-    console.log(rateLimiting, recentRequests)
     if (rateLimiting || recentRequests >= 3) {
         res.status(429)
         res.end()

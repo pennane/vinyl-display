@@ -6,30 +6,56 @@ import { Album, Track } from '../lib/vinyls'
 
 const RequestModal = ({ album, track, setShowModal }: { album: Album; track: Track; setShowModal: any }) => {
     const [session, loading] = useSession()
+    const [handling, setHandling] = useState(false)
     const [open, setOpen] = useState(true)
     const [useNickname, setUseNickname] = useState<boolean>(false)
     const [customMessage, setCustomMessage] = useState<string>('')
+    const [error, setError] = useState('')
 
     const handleRequest = async ({ name, artist, album }) => {
-        if (!session) return
+        if (!session || handling) return
+        setHandling(true)
         setCustomMessage('')
-        await axios.post('/api/request', {
-            name,
-            artist,
-            album,
-            nickname: useNickname,
-            message: customMessage.length > 1 ? customMessage : undefined
-        })
+        try {
+            await axios.post('/api/request', {
+                name,
+                artist,
+                album,
+                nickname: useNickname,
+                message: customMessage.length > 1 ? customMessage : undefined
+            })
+            close()
+        } catch (e: any) {
+            console.log(e.response.status)
+            if (e.response?.status === 429) {
+                handleError()
+            }
+        }
+        setHandling(false)
+    }
+
+    const handleError = () => {
+        setError('Voit pyytää vain 3 kappaletta puolessa tunnissa kahden minuutin välein.')
+        setTimeout(() => {
+            setError('')
+        }, 8000)
     }
 
     const close = () => {
         setOpen(false)
         setShowModal(false)
+        setError('')
+        setHandling(false)
     }
 
     if (!open) return null
     return (
         <div className="request-modal">
+            {error && (
+                <div className="request-modal-error">
+                    <span>{error}</span>
+                </div>
+            )}
             <div className="request-modal-content">
                 <div className="top">
                     <h3>Musiikkipyyntö</h3>
