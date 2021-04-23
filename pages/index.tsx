@@ -1,12 +1,13 @@
 import { GetStaticProps } from 'next'
 import { useState } from 'react'
+import Layout from '../components/layout'
 import Vinyl from '../components/vinyl'
 import { Album, getVinyls } from '../lib/vinyls'
 
 export default function Home({ albums }: { albums: Album[] }) {
     const [openIndex, setOpenIndex] = useState(null)
     return (
-        <div className="app">
+        <Layout>
             {/* <div className="top">
                 <nav>nav</nav>
             </div> */}
@@ -26,7 +27,7 @@ export default function Home({ albums }: { albums: Album[] }) {
                     </div>
                 </main>
             </div>
-        </div>
+        </Layout>
     )
 }
 
