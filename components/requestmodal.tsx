@@ -24,14 +24,20 @@ const RequestModal = ({ album, track, setShowModal }: { album: Album; track: Tra
                 nickname: useNickname,
                 message: customMessage.length > 1 ? customMessage : undefined
             })
-            close()
         } catch (e: any) {
-            console.log(e.response.status)
+            if (e.response?.status === 504) {
+                setHandling(false)
+                handleRequest({ name, artist, album })
+                return
+            }
             if (e.response?.status === 429) {
+                setHandling(false)
                 handleError()
+                return
             }
         }
         setHandling(false)
+        close()
     }
 
     const handleError = () => {
