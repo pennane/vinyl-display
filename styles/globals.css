@@ -223,7 +223,7 @@ img {
     margin-bottom: 0.55em;
     font-size: 0.95em;
     display: grid;
-    grid-template-columns: 1em 2fr 1fr;
+    grid-template-columns: 1em 7fr 4fr;
     gap: 0.4em;
 }
 

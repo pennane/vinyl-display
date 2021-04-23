@@ -88,7 +88,7 @@ export default function SeparatedPost({ album }: { album: Album }) {
                                         {track.name} {!album.artist && track.artist && <>- {track.artist}</>}
                                     </span>
                                     <span className="request">
-                                        {!session && (
+                                        {session && (
                                             <button
                                                 className="request-button"
                                                 onClick={() =>
