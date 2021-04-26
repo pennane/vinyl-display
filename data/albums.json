@@ -1592,112 +1592,110 @@
         "name": "Hotline Miami soundtrack",
         "artist": null,
         "tracks": [
-            [
-                {
-                    "artist": "Sun Araw",
-                    "name": "Horse Steppin"
-                },
-                {
-                    "artist": "M|O|O|N*",
-                    "name": "Paris"
-                },
-                {
-                    "artist": "Perturbator",
-                    "name": "Miami Disco"
-                },
-                {
-                    "artist": "Scattle",
-                    "name": "Knock Knock"
-                },
-                {
-                    "artist": "Jasper Byrne",
-                    "name": "Hotline"
-                },
-                {
-                    "artist": "M|O|O|N*",
-                    "name": "Crystals"
-                },
-                {
-                    "artist": "Perturbator",
-                    "name": "Vengeance"
-                },
-                {
-                    "artist": "Elliott Berlin",
-                    "name": "Musikk Per Automatikk"
-                },
-                {
-                    "artist": "Coconuts (3)",
-                    "name": "Silver Lights"
-                },
-                {
-                    "artist": "M|O|O|N*",
-                    "name": "Hydrogen"
-                },
-                {
-                    "artist": "El Huervo",
-                    "name": "Daisuke"
-                },
-                {
-                    "artist": "Scattle",
-                    "name": "It's Safe Now"
-                },
-                {
-                    "artist": "Erik Suhrk",
-                    "name": "A New Morning"
-                },
-                {
-                    "artist": "Scattle",
-                    "name": "Flatline"
-                },
-                {
-                    "artist": "M|O|O|N*",
-                    "name": "Release"
-                },
-                {
-                    "artist": "El Huervo",
-                    "name": "Turf"
-                },
-                {
-                    "artist": "Scattle",
-                    "name": "To The Top"
-                },
-                {
-                    "artist": "Jasper Byrne",
-                    "name": "Miami"
-                },
-                {
-                    "artist": "Sun Araw",
-                    "name": "Deep Cover"
-                },
-                {
-                    "artist": "Scattle",
-                    "name": "Inner Animal"
-                },
-                {
-                    "artist": "El Huervo",
-                    "name": "Crush"
-                },
-                {
-                    "artist": "Perturbator",
-                    "name": "Electric Dreams"
-                },
-                {
-                    "artist": "El Huervo",
-                    "name": "Rust (El Huervo Remix)"
-                },
-                {
-                    "artist": "M|O|O|N*",
-                    "name": "Subbygroove"
-                },
-                {
-                    "artist": "Jasper Byrne",
-                    "name": "Hotline (Analogue Mix)"
-                },
-                {
-                    "artist": "Perturbator",
-                    "name": "Angel Dust"
-                }
-            ]
+            {
+                "artist": "Sun Araw",
+                "name": "Horse Steppin"
+            },
+            {
+                "artist": "M|O|O|N*",
+                "name": "Paris"
+            },
+            {
+                "artist": "Perturbator",
+                "name": "Miami Disco"
+            },
+            {
+                "artist": "Scattle",
+                "name": "Knock Knock"
+            },
+            {
+                "artist": "Jasper Byrne",
+                "name": "Hotline"
+            },
+            {
+                "artist": "M|O|O|N*",
+                "name": "Crystals"
+            },
+            {
+                "artist": "Perturbator",
+                "name": "Vengeance"
+            },
+            {
+                "artist": "Elliott Berlin",
+                "name": "Musikk Per Automatikk"
+            },
+            {
+                "artist": "Coconuts (3)",
+                "name": "Silver Lights"
+            },
+            {
+                "artist": "M|O|O|N*",
+                "name": "Hydrogen"
+            },
+            {
+                "artist": "El Huervo",
+                "name": "Daisuke"
+            },
+            {
+                "artist": "Scattle",
+                "name": "It's Safe Now"
+            },
+            {
+                "artist": "Erik Suhrk",
+                "name": "A New Morning"
+            },
+            {
+                "artist": "Scattle",
+                "name": "Flatline"
+            },
+            {
+                "artist": "M|O|O|N*",
+                "name": "Release"
+            },
+            {
+                "artist": "El Huervo",
+                "name": "Turf"
+            },
+            {
+                "artist": "Scattle",
+                "name": "To The Top"
+            },
+            {
+                "artist": "Jasper Byrne",
+                "name": "Miami"
+            },
+            {
+                "artist": "Sun Araw",
+                "name": "Deep Cover"
+            },
+            {
+                "artist": "Scattle",
+                "name": "Inner Animal"
+            },
+            {
+                "artist": "El Huervo",
+                "name": "Crush"
+            },
+            {
+                "artist": "Perturbator",
+                "name": "Electric Dreams"
+            },
+            {
+                "artist": "El Huervo",
+                "name": "Rust (El Huervo Remix)"
+            },
+            {
+                "artist": "M|O|O|N*",
+                "name": "Subbygroove"
+            },
+            {
+                "artist": "Jasper Byrne",
+                "name": "Hotline (Analogue Mix)"
+            },
+            {
+                "artist": "Perturbator",
+                "name": "Angel Dust"
+            }
         ]
     },
     {
