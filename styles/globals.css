@@ -282,6 +282,8 @@ main {
 .vinyl-hover h3 {
     font-size: 0.9em;
     margin: 0;
+    margin-top: 0.15em;
+    margin-bottom: 0.3em;
     font-weight: 300;
 }
 
@@ -480,9 +482,23 @@ img {
 @media screen and (max-width: 540px) {
     .vinyl,
     .vinyl-container {
-        width: 140px;
-        height: 140px;
+        width: 135px;
+        height: 135px;
     }
+
+    .vinyl-hover {
+        grid-auto-flow: row;
+    }
+
+    .vinyl-hover h3 {
+        margin-top: 0.3em;
+        margin-bottom: 0;
+    }
+
+    .vinyl-link-container {
+        display: grid;
+    }
+
     .albums {
         grid-template-columns: repeat(auto-fill, 140px);
         gap: 2em;

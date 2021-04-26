@@ -45,9 +45,13 @@ const Vinyl = ({
                         <h2>{album.name}</h2>
                         {album.artist && <h3>{album.artist}</h3>}
                     </div>
-                    <div>
+                    <div className="vinyl-link-container">
                         <Link
-                            href={album.artist ? '/album/' + album.artist + ' - ' + album.name : '/album/' + album.name}
+                            href={
+                                album.artist
+                                    ? '/album/' + album.artist.toLowerCase() + '/' + album.name.toLowerCase()
+                                    : '/album/' + album.name.toLowerCase()
+                            }
                         >
                             <button onClick={() => setLoading(true)} className="link">
                                 Avaa
