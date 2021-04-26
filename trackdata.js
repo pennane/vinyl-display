@@ -1,29 +1,10 @@
 const axios = require('axios')
 const fs = require('fs/promises')
 const stringSimilarity = require('string-similarity')
+const apiKey = '98f4d7cfa5d8400d354d735689b9944b'
 
 async function getVinyls() {
-    const allPaths = await fs.readdir('./vinyl')
-    const albumFolders = await allPaths.filter(async (name) => {
-        let stats = await fs.lstat('./vinyl/' + name)
-        if (!stats) throw new Error('no stats for ' + name)
-        return stats.isDirectory() && name !== '.DS_Store'
-    })
-
-    let albums = []
-
-    await Promise.all(
-        albumFolders.map(async (folder) => {
-            if (folder === '.DS_Store') return
-            const rawData = await fs.readFile(`./vinyl/${folder}/album.json`, 'utf8')
-            if (!rawData) throw new Error('no data for ' + folder)
-            const album = JSON.parse(rawData)
-            albums = albums.concat(album)
-        })
-    )
-
-    albums = albums.sort((a, b) => (a.artist || a.name).localeCompare(b.artist || b.name))
-
+    const albums = await JSON.parse(await fs.readFile('./data/albums.json', 'utf8'))
     return albums
 }
 
@@ -42,9 +23,12 @@ const searchAndfetchTracks = async ({ artist, album }) => {
     let searchUrl = `http://ws.audioscrobbler.com/2.0/?method=album.search&album=${album}&api_key=${apiKey}&format=json&limit=10`
     let searchResponse = await axios.get(encodeURI(searchUrl))
     let albummatches = searchResponse.data.results.albummatches.album
+    if (albummatches.length === 0) return null
     let artists = albummatches.map((album) => {
         return album.artist.toLowerCase()
     })
+    if (!artist || !artists || artists.length === 0)
+        return await fetchTracks({ album: albummatches[0].name, artist: albummatches[0].artist })
     let closest = stringSimilarity.findBestMatch(artist, artists).bestMatch.target
 
     let closestAlbum = albummatches.find((album) => album.artist.toLowerCase() === closest)
@@ -56,26 +40,23 @@ const searchAndfetchTracks = async ({ artist, album }) => {
 
 const mergeTracks = async () => {
     let vinyls = await getVinyls()
-    await Promise.all(
-        vinyls.map(async (vinyl) => {
-            if (!vinyl.artist || vinyl.tracks.length !== 0) return
-            console.log('Searching for', vinyl.artist, vinyl.name)
-            let tracks = await fetchTracks({ artist: vinyl.artist, album: vinyl.name })
-            if (!tracks || tracks.length === 0) return
-
-            let updated = { ...vinyl, tracks }
-
-            if (!vinyl.artist) {
-                await fs.writeFile(`./vinyl/${vinyl.name}/album.json`, JSON.stringify(updated), 'utf8')
-                console.log('Succesfully wrote tracks for', vinyl.name)
-                return
-            }
-
-            await fs.writeFile(`./vinyl/${vinyl.artist} - ${vinyl.name}/album.json`, JSON.stringify(updated), 'utf8')
-            console.log('Succesfully wrote tracks for', vinyl.artist, vinyl.name)
-        })
-    )
-    return 'yes'
+    let updatedAlbums = []
+    for await (vinyl of vinyls) {
+        if (vinyl.tracks.length !== 0) continue
+        let tracks = await fetchTracks({ artist: vinyl.artist, album: vinyl.name })
+        if (!tracks || tracks.length === 0) {
+            tracks = await searchAndfetchTracks({ artist: vinyl.artist, album: vinyl.name })
+        }
+        if (!tracks || tracks.length === 0) {
+            console.log('Failed for', vinyl.artist, vinyl.name)
+            updatedAlbums.push(vinyl)
+            continue
+        }
+        updatedAlbums.push({ ...vinyl, tracks })
+        console.log('Succesfully got tracks for', vinyl.artist, vinyl.name)
+    }
+    fs.writeFile('./out.json', JSON.stringify(updatedAlbums))
+    return
 }
 
-mergeTracks().then(console.log)
+mergeTracks()

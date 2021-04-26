@@ -19,13 +19,13 @@
                 "duration": "214"
             },
             {
-                "name": "Tyykikylään Takaisin",
+                "name": "Tyykikylaan Takaisin",
                 "artist": "Mika Ja Turkka Mali",
                 "duration": "207"
             },
             {
                 "name": "Pakoon",
-                "artist": "Päivi",
+                "artist": "Paivi",
                 "duration": "196"
             },
             {
@@ -34,7 +34,7 @@
                 "duration": "273"
             },
             {
-                "name": "Ollaan Kahden Lällällää",
+                "name": "Ollaan Kahden Lallallaa",
                 "artist": "Kake Singers",
                 "duration": "169"
             },
@@ -44,7 +44,7 @@
                 "duration": "138"
             },
             {
-                "name": "Vesilasi, Vessanavain, Heiniä Paali",
+                "name": "Vesilasi, Vessanavain, Heinia Paali",
                 "artist": "Mikko Alatalo",
                 "duration": "172"
             },
@@ -55,11 +55,11 @@
             },
             {
                 "name": "Cuba",
-                "artist": "Pentti Oskari Kankaan 7 Seinähullua Veljestä",
+                "artist": "Pentti Oskari Kankaan 7 Seinahullua Veljesta",
                 "duration": "221"
             },
             {
-                "name": "Jos Sinäkin Tahdot (Tu Sei L'unica Donna Per Me)",
+                "name": "Jos Sinakin Tahdot (Tu Sei L'unica Donna Per Me)",
                 "artist": "Danny & Armi",
                 "duration": "219"
             },
@@ -69,7 +69,7 @@
                 "duration": "204"
             },
             {
-                "name": "Yksinäinen",
+                "name": "Yksinainen",
                 "artist": "Eino Grön",
                 "duration": "213"
             },
@@ -79,25 +79,274 @@
                 "duration": "223"
             },
             {
-                "name": "En Päivääkään Vaihtaisi Pois",
+                "name": "En Paivaakaan Vaihtaisi Pois",
                 "artist": "Tapio Rautavaara",
                 "duration": "198"
             }
         ]
     },
     {
+        "name": "Hard n' Horny",
+        "artist": "Wigwam",
+        "tracks": [
+            {
+                "name": "633 Jesu fåglar",
+                "duration": "7",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "Pidan sinusta",
+                "duration": "338",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "En aio paeta",
+                "duration": "182",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "Neron muistolle; hyvaa yöta",
+                "duration": "190",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "Guardian Angel, The Future",
+                "duration": "296",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "No Pens, ei karsinoita",
+                "duration": "293",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "Henry's Mountain Range or Thereabouts",
+                "duration": "191",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "Henry's Geographical and Astronomical Mistakes",
+                "duration": "121",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "Henry's Highway Code",
+                "duration": "166",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "Henry's Ghastly And Diabolical Mistakes",
+                "duration": "77",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "Henry's Cancelled Holiday Plans",
+                "duration": "98",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "Henry's Concentration Camp Brochure",
+                "duration": "177",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "Henry's Ears, Eyes, Girlfriend And Feet",
+                "duration": "93",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "Henry's Hard and Horny Allniter",
+                "duration": "71",
+                "artist": "Wigwam"
+            },
+            {
+                "name": "Henry's Milk Round in the Morning",
+                "duration": "153",
+                "artist": "Wigwam"
+            }
+        ]
+    },
+    {
+        "artist": "Pohjonen Alanko",
+        "name": "Northern Lowland",
+        "tracks": [
+            {
+                "name": "Tantere",
+                "duration": "233",
+                "artist": "Pohjonen Alanko"
+            },
+            {
+                "name": "Roku Dance",
+                "duration": "236    ",
+                "artist": "Pohjonen Alanko"
+            },
+            {
+                "name": "Northern Lowland",
+                "duration": "431",
+                "artist": "Pohjonen Alanko"
+            },
+            {
+                "name": "Hara Hara",
+                "duration": "295",
+                "artist": "Pohjonen Alanko"
+            }
+        ]
+    },
+    {
         "name": "Gold: Greatest Hits",
         "artist": "ABBA",
-        "tracks": []
+        "tracks": [
+            {
+                "name": "Dancing Queen",
+                "duration": "222",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Knowing Me, Knowing You",
+                "duration": "242",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Take a Chance on Me",
+                "duration": "245",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Mamma Mia",
+                "duration": "212",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Lay All Your Love on Me",
+                "duration": "273",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Super Trouper",
+                "duration": "253",
+                "artist": "ABBA"
+            },
+            {
+                "name": "I Have a Dream",
+                "duration": "284",
+                "artist": "ABBA"
+            },
+            {
+                "name": "The Winner Takes It All",
+                "duration": "296",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Money, Money, Money",
+                "duration": "185",
+                "artist": "ABBA"
+            },
+            {
+                "name": "S.O.S.",
+                "duration": "202",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Chiquitita",
+                "duration": "326",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Fernando",
+                "duration": "255",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Voulez-Vous",
+                "duration": "311",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+                "duration": "286",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Does Your Mother Know",
+                "duration": "193",
+                "artist": "ABBA"
+            },
+            {
+                "name": "One of Us",
+                "duration": "235",
+                "artist": "ABBA"
+            },
+            {
+                "name": "The Name of the Game",
+                "duration": "294",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Thank You for the Music",
+                "duration": "228",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Waterloo",
+                "duration": "166",
+                "artist": "ABBA"
+            }
+        ]
     },
     {
         "name": "Dirty Deeds Done Dirt Cheap",
-        "artist": "ac:dc",
-        "tracks": []
+        "artist": "AC:DC",
+        "tracks": [
+            {
+                "name": "Dirty Deeds Done Dirt Cheap",
+                "duration": "226",
+                "artist": "AC/DC"
+            },
+            {
+                "name": "Love at First Feel",
+                "duration": "185",
+                "artist": "AC/DC"
+            },
+            {
+                "name": "Big Balls",
+                "duration": "159",
+                "artist": "AC/DC"
+            },
+            {
+                "name": "Rocker",
+                "duration": "166",
+                "artist": "AC/DC"
+            },
+            {
+                "name": "Problem Child",
+                "duration": "343",
+                "artist": "AC/DC"
+            },
+            {
+                "name": "There's Gonna Be Some Rockin'",
+                "duration": "194",
+                "artist": "AC/DC"
+            },
+            {
+                "name": "Ain't No Fun (Waiting Round to Be a Millionaire)",
+                "duration": "411",
+                "artist": "AC/DC"
+            },
+            {
+                "name": "Ride On",
+                "duration": "347",
+                "artist": "AC/DC"
+            },
+            {
+                "name": "Squealer",
+                "duration": "312",
+                "artist": "AC/DC"
+            }
+        ]
     },
     {
         "name": "Let There Be Rock",
-        "artist": "ac:dc",
+        "artist": "AC:DC",
         "tracks": [
             {
                 "name": "Go Down",
@@ -143,7 +392,7 @@
     },
     {
         "name": "School's Out",
-        "artist": "alice cooper",
+        "artist": "Alice Cooper",
         "tracks": [
             {
                 "name": "School's Out",
@@ -193,13 +442,14 @@
         ]
     },
     {
-        "name": "nelja vuodenaikaa",
-        "artist": "antonio vivaldi",
-        "tracks": []
+        "name": "Nelja vuodenaikaa",
+        "artist": "Antonio Vivaldi",
+        "tracks": [],
+        "ignore": true
     },
     {
         "name": "one night in birdland",
-        "artist": "charlie parker",
+        "artist": "Charlie Parker",
         "tracks": [
             {
                 "name": "Wahoo",
@@ -269,8 +519,8 @@
         ]
     },
     {
-        "name": "disraeli gears",
-        "artist": "cream",
+        "name": "Disraeli Gears",
+        "artist": "Cream",
         "tracks": [
             {
                 "name": "Strange Brew",
@@ -330,8 +580,8 @@
         ]
     },
     {
-        "name": "discovery",
-        "artist": "daft punk",
+        "name": "Discovery",
+        "artist": "Daft Punk",
         "tracks": [
             {
                 "name": "One More Time",
@@ -406,8 +656,8 @@
         ]
     },
     {
-        "name": "random access memories",
-        "artist": "daft punk",
+        "name": "Random Access Memories",
+        "artist": "Daft Punk",
         "tracks": [
             {
                 "name": "Give Life Back to Music",
@@ -477,8 +727,8 @@
         ]
     },
     {
-        "name": "greatest hits",
-        "artist": "dave brubeck",
+        "name": "Greatest Hits",
+        "artist": "Dave Brubeck",
         "tracks": [
             {
                 "name": "Take Five",
@@ -524,7 +774,7 @@
     },
     {
         "name": "jazz impressions of eurasia",
-        "artist": "dave brubeck",
+        "artist": "Dave Brubeck",
         "tracks": [
             {
                 "name": "Nomad",
@@ -742,14 +992,31 @@
         ]
     },
     {
-        "name": "onko trubaduuri kuollut",
-        "artist": "don huonot",
-        "tracks": []
+        "name": "Aavaa preeriaa",
+        "artist": "Don Huonot",
+        "tracks": [
+            {
+                "name": "Aavaa preeriaa"
+            },
+            {
+                "name": "Onko trubaduuri kuollut?"
+            }
+        ]
     },
     {
-        "name": "pienia sievia sienia",
-        "artist": "don huonot",
-        "tracks": []
+        "name": "Pienia sievia sienia",
+        "artist": "Don Huonot",
+        "tracks": [
+            {
+                "name": "Pienia sievia sienia"
+            },
+            {
+                "name": "Manaajagerin kuolema"
+            },
+            {
+                "name": "D on huono t"
+            }
+        ]
     },
     {
         "name": "rainbow concert",
@@ -859,23 +1126,100 @@
         ]
     },
     {
-        "name": "we're only in it for the money",
-        "artist": "frank zappa",
-        "tracks": []
+        "name": "We're Only in It for the Money",
+        "artist": "Frank Zappa",
+        "tracks": [
+            {
+                "name": "Are You Hung Up?",
+                "duration": "85"
+            },
+            {
+                "name": "Who Needs the Peace Corps?",
+                "duration": "154"
+            },
+            {
+                "name": "Concentration Moon",
+                "duration": "142"
+            },
+            {
+                "name": "Mom and Dad",
+                "duration": "136"
+            },
+            {
+                "name": "Telephone Conversation",
+                "duration": "49"
+            },
+            {
+                "name": "Bow Tie Daddy",
+                "duration": "33"
+            },
+            {
+                "name": "Harry, You're a Beast",
+                "duration": "81"
+            },
+            {
+                "name": "What's the Ugliest Part of Your Body?",
+                "duration": "63"
+            },
+            {
+                "name": "Absolutely Free",
+                "duration": "204"
+            },
+            {
+                "name": "Flower Punk",
+                "duration": "183"
+            },
+            {
+                "name": "Hot Poop",
+                "duration": "26"
+            },
+            {
+                "name": "Nasal Retentive Calliope Music",
+                "duration": "122"
+            },
+            {
+                "name": "Let's Make the Water Turn Black",
+                "duration": "121"
+            },
+            {
+                "name": "The Idiot Bastard Son",
+                "duration": "198"
+            },
+            {
+                "name": "Lonely Little Girl",
+                "duration": "69"
+            },
+            {
+                "name": "Take Your Clothes Off When You Dance",
+                "duration": "92"
+            },
+            {
+                "name": "What's the Ugliest Part of Your Body? (Reprise)",
+                "duration": "62"
+            },
+            {
+                "name": "Mother People",
+                "duration": "146"
+            },
+            {
+                "name": "The Chrome Plated Megaphone of Destiny",
+                "duration": "386"
+            }
+        ]
     },
     {
-        "name": "aina ja iankaiken",
+        "name": "Aina ja Iankaiken",
         "artist": "freud marx engels & jung",
         "tracks": []
     },
     {
-        "name": "takamehtien mekatahtia",
+        "name": "Takamehtien Mekatahtia",
         "artist": "freud marx engels & jung",
         "tracks": []
     },
     {
         "name": "still got the blues",
-        "artist": "gary moore",
+        "artist": "Gary Moore",
         "tracks": [
             {
                 "name": "Moving On",
@@ -941,7 +1285,7 @@
     },
     {
         "name": "wild frontier",
-        "artist": "gary moore",
+        "artist": "Gary Moore",
         "tracks": [
             {
                 "name": "Over the Hills and Far Away",
@@ -1209,7 +1553,7 @@
                 "duration": "305"
             },
             {
-                "name": "Sisämaan retkellä",
+                "name": "Sisamaan retkella",
                 "duration": "168"
             },
             {
@@ -1245,21 +1589,128 @@
         ]
     },
     {
-        "name": "hotline miami soundtrack",
+        "name": "Hotline Miami soundtrack",
         "artist": null,
-        "tracks": []
+        "tracks": [
+            [
+                {
+                    "artist": "Sun Araw",
+                    "name": "Horse Steppin"
+                },
+                {
+                    "artist": "M|O|O|N*",
+                    "name": "Paris"
+                },
+                {
+                    "artist": "Perturbator",
+                    "name": "Miami Disco"
+                },
+                {
+                    "artist": "Scattle",
+                    "name": "Knock Knock"
+                },
+                {
+                    "artist": "Jasper Byrne",
+                    "name": "Hotline"
+                },
+                {
+                    "artist": "M|O|O|N*",
+                    "name": "Crystals"
+                },
+                {
+                    "artist": "Perturbator",
+                    "name": "Vengeance"
+                },
+                {
+                    "artist": "Elliott Berlin",
+                    "name": "Musikk Per Automatikk"
+                },
+                {
+                    "artist": "Coconuts (3)",
+                    "name": "Silver Lights"
+                },
+                {
+                    "artist": "M|O|O|N*",
+                    "name": "Hydrogen"
+                },
+                {
+                    "artist": "El Huervo",
+                    "name": "Daisuke"
+                },
+                {
+                    "artist": "Scattle",
+                    "name": "It's Safe Now"
+                },
+                {
+                    "artist": "Erik Suhrk",
+                    "name": "A New Morning"
+                },
+                {
+                    "artist": "Scattle",
+                    "name": "Flatline"
+                },
+                {
+                    "artist": "M|O|O|N*",
+                    "name": "Release"
+                },
+                {
+                    "artist": "El Huervo",
+                    "name": "Turf"
+                },
+                {
+                    "artist": "Scattle",
+                    "name": "To The Top"
+                },
+                {
+                    "artist": "Jasper Byrne",
+                    "name": "Miami"
+                },
+                {
+                    "artist": "Sun Araw",
+                    "name": "Deep Cover"
+                },
+                {
+                    "artist": "Scattle",
+                    "name": "Inner Animal"
+                },
+                {
+                    "artist": "El Huervo",
+                    "name": "Crush"
+                },
+                {
+                    "artist": "Perturbator",
+                    "name": "Electric Dreams"
+                },
+                {
+                    "artist": "El Huervo",
+                    "name": "Rust (El Huervo Remix)"
+                },
+                {
+                    "artist": "M|O|O|N*",
+                    "name": "Subbygroove"
+                },
+                {
+                    "artist": "Jasper Byrne",
+                    "name": "Hotline (Analogue Mix)"
+                },
+                {
+                    "artist": "Perturbator",
+                    "name": "Angel Dust"
+                }
+            ]
+        ]
     },
     {
         "name": "huipulla 6",
         "artist": null,
         "tracks": [
             {
-                "name": "Päivät kuin unta - Le Moribond",
+                "name": "Paivat kuin unta - Le Moribond",
                 "duration": "218",
                 "artist": "Arto Sotavalta"
             },
             {
-                "name": "Metsämökin Tonttu",
+                "name": "Metsamökin Tonttu",
                 "duration": "154",
                 "artist": "Jussi & The Boys"
             },
@@ -1286,7 +1737,7 @@
             {
                 "name": "Arsene Lupin",
                 "duration": "199",
-                "artist": "Heikki Pietiläinen"
+                "artist": "Heikki Pietilainen"
             },
             {
                 "name": "Supermies - Superman",
@@ -1301,7 +1752,7 @@
             {
                 "name": "Maailman kaunein tyttö - The Most Beautiful Girl",
                 "duration": "164",
-                "artist": "Heikki Pietiläinen"
+                "artist": "Heikki Pietilainen"
             },
             {
                 "name": "Kuin noidat me tanssitaan - Dance Of Love",
@@ -1329,7 +1780,7 @@
                 "artist": "Markku Karjalainen"
             },
             {
-                "name": "Mä jään, sua kutsutaan - Goodbye My Love, Goodbye",
+                "name": "Ma jaan, sua kutsutaan - Goodbye My Love, Goodbye",
                 "duration": "185",
                 "artist": "Leena Karila"
             }
@@ -1345,7 +1796,7 @@
                 "artist": "Ismo Alanko"
             },
             {
-                "name": "Rakas, Rämä Elämä",
+                "name": "Rakas, Rama Elama",
                 "duration": "187",
                 "artist": "Ismo Alanko"
             },
@@ -1370,7 +1821,7 @@
                 "artist": "Ismo Alanko"
             },
             {
-                "name": "Meidän Isä",
+                "name": "Meidan Isa",
                 "duration": "401",
                 "artist": "Ismo Alanko"
             },
@@ -1389,7 +1840,73 @@
     {
         "name": "jazz giants",
         "artist": null,
-        "tracks": []
+        "tracks": [
+            {
+                "artist": "Dizzy Gillespie Quintet",
+                "name": "Be Bop",
+                "duration": "470"
+            },
+            {
+                "artist": "Sarah Vaughan & Dizzy Gillespie Quintet",
+                "name": "Embraceable You",
+                "duration": "180"
+            },
+            {
+                "artist": "Dizzy Gillespie Quintet",
+                "name": "My Heart Belongs To Daddy",
+                "duration": "300"
+            },
+            {
+                "artist": "Dizzy Gillespie Big Band",
+                "name": "Things To Come",
+                "duration": "320"
+            },
+            {
+                "artist": "The Miles Davis Quintet",
+                "name": "Milestone",
+                "duration": "565"
+            },
+            {
+                "artist": "Charlie Mingus And His Sextet*",
+                "name": "Pithecanthropus Erectus",
+                "duration": "575"
+            },
+            {
+                "artist": "Lester Young",
+                "name": "Too Marvellous For Words",
+                "duration": "360"
+            },
+            {
+                "artist": "Lester Young",
+                "name": "Neenah",
+                "duration": "205"
+            },
+            {
+                "artist": "Lester Young",
+                "name": "Up'n Adam",
+                "duration": "300"
+            },
+            {
+                "artist": "Lester Young",
+                "name": "Ghost Of A Chance",
+                "duration": "196"
+            },
+            {
+                "artist": "Dizzy Gillespie",
+                "name": "Soul Sauce",
+                "duration": "705"
+            },
+            {
+                "artist": "Helen Merrill",
+                "name": "The Thrill Is Gone",
+                "duration": "300"
+            },
+            {
+                "artist": "Helen Merrill",
+                "name": "Is Wonderful",
+                "duration": "150"
+            }
+        ]
     },
     {
         "name": "minstrell in the gallery",
@@ -1708,102 +2225,102 @@
             {
                 "name": "Rock Kukko",
                 "duration": "191",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "En Etsi Valtaa Loistoa",
                 "duration": "165",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
-                "name": "Väkivalta ja päihdeongelma",
+                "name": "Vakivalta ja paihdeongelma",
                 "duration": "188",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Hippa",
                 "duration": "126",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Nuori rakkaus",
                 "duration": "161",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Rokkilaulaja",
                 "duration": "170",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
-                "name": "Väkivaltaa",
+                "name": "Vakivaltaa",
                 "duration": "167",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
-                "name": "Pidä huolta",
+                "name": "Pida huolta",
                 "duration": "163",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Tulipunaruusut",
                 "duration": "219",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
-                "name": "Juliet Jonesin Sydän",
+                "name": "Juliet Jonesin Sydan",
                 "duration": "202",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Platon Platon",
                 "duration": "189",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Silti joulu jaksaa naurattaa",
                 "duration": "161",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Skeleton",
                 "duration": "144",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Santa Claus Is Dead",
                 "duration": "143",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Stupid Girl",
                 "duration": "142",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Superman",
                 "duration": "123",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Mony Mony",
                 "duration": "180",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Chewing Gum Rock",
                 "duration": "127",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Too Far Out",
                 "duration": "140",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             },
             {
                 "name": "Bleeding",
                 "duration": "120",
-                "artist": "Juliet Jonesin Sydän"
+                "artist": "Juliet Jonesin Sydan"
             }
         ]
     },
@@ -2012,12 +2529,12 @@
                 "artist": "Katri Helena"
             },
             {
-                "name": "Kesä ja linnut ja lapset",
+                "name": "Kesa ja linnut ja lapset",
                 "duration": "160",
                 "artist": "Katri Helena"
             },
             {
-                "name": "Merkillistä",
+                "name": "Merkillista",
                 "duration": "145",
                 "artist": "Katri Helena"
             },
@@ -2124,7 +2641,7 @@
         "artist": "kirka",
         "tracks": [
             {
-                "name": "Pääsi rinnallein painuu",
+                "name": "Paasi rinnallein painuu",
                 "duration": "150",
                 "artist": "Kirka"
             },
@@ -2134,12 +2651,12 @@
                 "artist": "Kirka"
             },
             {
-                "name": "Ehkä suukon antaa saan",
+                "name": "Ehka suukon antaa saan",
                 "duration": "153",
                 "artist": "Kirka"
             },
             {
-                "name": "Silta yli synkän virran",
+                "name": "Silta yli synkan virran",
                 "duration": "283",
                 "artist": "Kirka"
             },
@@ -2180,17 +2697,17 @@
         "artist": "kolmas nainen",
         "tracks": [
             {
-                "name": "Tästä asti aikaa",
+                "name": "Tasta asti aikaa",
                 "duration": "239",
                 "artist": "Kolmas Nainen"
             },
             {
-                "name": "Hyvää ja kaunista",
+                "name": "Hyvaa ja kaunista",
                 "duration": "189",
                 "artist": "Kolmas Nainen"
             },
             {
-                "name": "Valehtelisin jos väittäisin",
+                "name": "Valehtelisin jos vaittaisin",
                 "duration": "138",
                 "artist": "Kolmas Nainen"
             },
@@ -2200,7 +2717,7 @@
                 "artist": "Kolmas Nainen"
             },
             {
-                "name": "Missä viisaaksi tullaan?",
+                "name": "Missa viisaaksi tullaan?",
                 "duration": "194",
                 "artist": "Kolmas Nainen"
             },
@@ -2210,7 +2727,7 @@
                 "artist": "Kolmas Nainen"
             },
             {
-                "name": "Päivät kuluu hukkaan",
+                "name": "Paivat kuluu hukkaan",
                 "duration": "178",
                 "artist": "Kolmas Nainen"
             },
@@ -2555,7 +3072,7 @@
                 "artist": "Mari Laurila"
             },
             {
-                "name": "Harakanpesä",
+                "name": "Harakanpesa",
                 "duration": "61",
                 "artist": "Mari Laurila"
             },
@@ -2585,7 +3102,7 @@
                 "artist": "Mari Laurila"
             },
             {
-                "name": "Jänön jäljet",
+                "name": "Janön jaljet",
                 "duration": "101",
                 "artist": "Mari Laurila"
             },
@@ -2595,12 +3112,12 @@
                 "artist": "Mari Laurila"
             },
             {
-                "name": "Hyvää yötä Vekara-Veikko",
+                "name": "Hyvaa yöta Vekara-Veikko",
                 "duration": "108",
                 "artist": "Mari Laurila"
             },
             {
-                "name": "Peppi Pitkätossu",
+                "name": "Peppi Pitkatossu",
                 "duration": "135",
                 "artist": "Mari Laurila"
             },
@@ -2615,7 +3132,7 @@
                 "artist": "Mari Laurila"
             },
             {
-                "name": "Reikelit ja reikäpeikot",
+                "name": "Reikelit ja reikapeikot",
                 "duration": "191",
                 "artist": "Mari Laurila"
             },
@@ -2630,7 +3147,7 @@
                 "artist": "Mari Laurila"
             },
             {
-                "name": "Pelko pois (Pikkuoravat hammaslääkärissä)",
+                "name": "Pelko pois (Pikkuoravat hammaslaakarissa)",
                 "duration": "151",
                 "artist": "Mari Laurila"
             }
@@ -2722,7 +3239,7 @@
                 "artist": "Miljoonasade"
             },
             {
-                "name": "Köyhät",
+                "name": "Köyhat",
                 "duration": "181",
                 "artist": "Miljoonasade"
             },
@@ -2752,7 +3269,7 @@
                 "artist": "Miljoonasade"
             },
             {
-                "name": "Lapsuuden sankarille - venäjäksi",
+                "name": "Lapsuuden sankarille - venajaksi",
                 "duration": "263",
                 "artist": "Miljoonasade"
             }
@@ -2783,12 +3300,12 @@
                 "artist": "Miljoonasade"
             },
             {
-                "name": "Ikävän lukitsema",
+                "name": "Ikavan lukitsema",
                 "duration": "202",
                 "artist": "Miljoonasade"
             },
             {
-                "name": "Keltainen metsä",
+                "name": "Keltainen metsa",
                 "duration": "210",
                 "artist": "Miljoonasade"
             },
@@ -2813,7 +3330,7 @@
                 "artist": "Miljoonasade"
             },
             {
-                "name": "Pataässä",
+                "name": "Pataassa",
                 "duration": "210",
                 "artist": "Miljoonasade"
             },
@@ -2892,52 +3409,52 @@
             {
                 "name": "Anarkiaa",
                 "duration": "199",
-                "artist": "Neljä Ruusua"
+                "artist": "Nelja Ruusua"
             },
             {
                 "name": "Huonot tavat",
                 "duration": "241",
-                "artist": "Neljä Ruusua"
+                "artist": "Nelja Ruusua"
             },
             {
                 "name": "Rakkauden Varkaat",
                 "duration": "216",
-                "artist": "Neljä Ruusua"
+                "artist": "Nelja Ruusua"
             },
             {
                 "name": "Vastaa!",
                 "duration": "250",
-                "artist": "Neljä Ruusua"
+                "artist": "Nelja Ruusua"
             },
             {
                 "name": "Matkalla",
                 "duration": "190",
-                "artist": "Neljä Ruusua"
+                "artist": "Nelja Ruusua"
             },
             {
-                "name": "Beibi, sä oot mun",
+                "name": "Beibi, sa oot mun",
                 "duration": "245",
-                "artist": "Neljä Ruusua"
+                "artist": "Nelja Ruusua"
             },
             {
                 "name": "Vaivaistalot",
                 "duration": "249",
-                "artist": "Neljä Ruusua"
+                "artist": "Nelja Ruusua"
             },
             {
                 "name": "Tuttua ja turvallista",
                 "duration": "173",
-                "artist": "Neljä Ruusua"
+                "artist": "Nelja Ruusua"
             },
             {
-                "name": "Hyvää päivää",
+                "name": "Hyvaa paivaa",
                 "duration": "222",
-                "artist": "Neljä Ruusua"
+                "artist": "Nelja Ruusua"
             },
             {
                 "name": "Unikuvia",
                 "duration": "330",
-                "artist": "Neljä Ruusua"
+                "artist": "Nelja Ruusua"
             }
         ]
     },
@@ -3012,7 +3529,7 @@
         "artist": "nuket",
         "tracks": [
             {
-                "name": "On Maantiellä Mittaa",
+                "name": "On Maantiella Mittaa",
                 "duration": "223",
                 "artist": "Nuket"
             },
@@ -3022,12 +3539,12 @@
                 "artist": "Nuket"
             },
             {
-                "name": "Kun Vielä Nuori Olla Voi",
+                "name": "Kun Viela Nuori Olla Voi",
                 "duration": "220",
                 "artist": "Nuket"
             },
             {
-                "name": "Ei Kiirettä Taivaaseen",
+                "name": "Ei Kiiretta Taivaaseen",
                 "duration": "221",
                 "artist": "Nuket"
             },
@@ -3347,9 +3864,34 @@
         ]
     },
     {
-        "name": "a collection of great dance songs",
-        "artist": "pink floyd",
-        "tracks": []
+        "name": "A Collection Of Great Dance Songs",
+        "artist": "Pink Floyd",
+        "tracks": [
+            {
+                "name": "One Of These Days",
+                "duration": "349"
+            },
+            {
+                "name": "Money",
+                "duration": "405"
+            },
+            {
+                "name": "Sheep",
+                "duration": "621"
+            },
+            {
+                "name": "Shine On You Crazy Diamond",
+                "duration": "640"
+            },
+            {
+                "name": "Wish You Were Here",
+                "duration": "326"
+            },
+            {
+                "name": "Another Brick In The Wall (Part 2)",
+                "duration": "234"
+            }
+        ]
     },
     {
         "name": "only you",
@@ -3375,7 +3917,7 @@
                 "artist": "Rajuilma"
             },
             {
-                "name": "Päätä särkee",
+                "name": "Paata sarkee",
                 "duration": "178",
                 "artist": "Rajuilma"
             },
@@ -3424,12 +3966,14 @@
     {
         "name": "rock disko",
         "artist": null,
-        "tracks": []
+        "tracks": [],
+        "ignore": true
     },
     {
         "name": "rock festival",
         "artist": null,
-        "tracks": []
+        "tracks": [],
+        "ignore": true
     },
     {
         "name": "exile on main street",
@@ -3652,7 +4196,48 @@
     {
         "name": "the best of scorpions vol 2",
         "artist": "scorpions",
-        "tracks": []
+        "tracks": [
+            {
+                "name": "Top Of The Bill",
+                "duration": "202"
+            },
+            {
+                "name": "They Need A Million",
+                "duration": "287"
+            },
+            {
+                "name": "Longing For Fire",
+                "duration": "222"
+            },
+            {
+                "name": "Catch Your Train",
+                "duration": "210"
+            },
+            {
+                "name": "Speedy's Coming (Live)",
+                "duration": "201"
+            },
+            {
+                "name": "Crying Days",
+                "duration": "276"
+            },
+            {
+                "name": "All Night Long (Live)",
+                "duration": "175"
+            },
+            {
+                "name": "This Is My Song",
+                "duration": "247"
+            },
+            {
+                "name": "Sun In My Hand",
+                "duration": "260"
+            },
+            {
+                "name": "We'll Burn The Sky (Live)",
+                "duration": "496"
+            }
+        ]
     },
     {
         "name": "shadowplay",
@@ -3703,12 +4288,54 @@
     {
         "name": "sound effects death and horror",
         "artist": null,
-        "tracks": []
+        "tracks": [],
+        "ignore": true
     },
     {
         "name": "sporttihitit",
         "artist": null,
-        "tracks": []
+        "tracks": [
+            {
+                "artist": "Eppu Normaali",
+                "name": "Urheiluhullu"
+            },
+            {
+                "artist": "Popeda",
+                "name": "Verkot Soi"
+            },
+            {
+                "artist": "Juice Leskinen",
+                "name": "Mene Makeen"
+            },
+            {
+                "artist": "Saara Suvanto",
+                "name": "Hiukan Lisaa Rakkautta"
+            },
+            {
+                "artist": "Pave Maijanen",
+                "name": "Ota Viesti Vastaan"
+            },
+            {
+                "artist": "Edu Kettunen",
+                "name": "Juokse Juokse"
+            },
+            {
+                "artist": "Sakari Kuosmanen",
+                "name": "Fairplay"
+            },
+            {
+                "artist": "Paula Koivuniemi",
+                "name": "Sina Ainoastaan"
+            },
+            {
+                "artist": "Kirka",
+                "name": "Sielun Peili"
+            },
+            {
+                "artist": "Pate Mustajarvi & Sporttikuoro",
+                "name": "Elaman Juhlaa"
+            }
+        ]
     },
     {
         "name": "spring royals 76",
@@ -3769,17 +4396,108 @@
     {
         "name": "stars (12\" single)",
         "artist": null,
-        "tracks": []
+        "tracks": [],
+        "ignore": true
     },
     {
         "name": "sunnuntaina sataa aina",
         "artist": null,
-        "tracks": []
+        "tracks": [
+            {
+                "artist": "Dave Lindholm",
+                "name": "Kulkuriveljeni Jan"
+            },
+            {
+                "artist": "Sielun Veljet",
+                "name": "Kulkurin Iltatahti"
+            },
+            {
+                "artist": "Woude",
+                "name": "Kulkuri Ja Joutsen"
+            },
+            {
+                "artist": "Freud Marx Engels & Jung",
+                "name": "Ei Auta Itku Markkinoilla"
+            },
+            {
+                "artist": "Yari",
+                "name": "Lyhty Öisessa Metsassa"
+            },
+            {
+                "artist": "Tuomari Nurmio & Kylmat Todistajat",
+                "name": "Kylmaa Vetta"
+            },
+            {
+                "artist": "Pelle Miljoona (2)",
+                "name": "Huutolaispojan Laulu"
+            },
+            {
+                "artist": "Tommi*, Hombre*, Seppala* & Siitonen*",
+                "name": "Hurjan Pojan Koti"
+            },
+            {
+                "artist": "Badding Rockers",
+                "name": "Kultainen Nuoruus"
+            },
+            {
+                "artist": "Ilkka Alanko & Co",
+                "name": "Sunnuntaina Sataa Aina"
+            }
+        ]
     },
     {
         "name": "suomi rock",
         "artist": null,
-        "tracks": []
+        "tracks": [
+            {
+                "artist": "Leevi And The Leavings",
+                "name": "Pohjois-Karjala"
+            },
+            {
+                "artist": "Tuomari Nurmio",
+                "name": "Ramona"
+            },
+            {
+                "artist": "Juice Leskinen",
+                "name": "Eilen Han Kertoi"
+            },
+            {
+                "artist": "Kauko Röyhka & Narttu",
+                "name": "Matkustaa"
+            },
+            {
+                "artist": "Antero Jakoila Recording Band, Hector (6)",
+                "name": "Mustasukkainen"
+            },
+            {
+                "artist": "Tavaramarkkinat",
+                "name": "Kevat"
+            },
+            {
+                "artist": "Peer Günt",
+                "name": "Years On The Road"
+            },
+            {
+                "artist": "Checkpoint (4)",
+                "name": "Visions In The Dark"
+            },
+            {
+                "artist": "Dirty Damage",
+                "name": "What Am I Here For?"
+            },
+            {
+                "artist": "Backsliders",
+                "name": "National Nightmare"
+            },
+            {
+                "artist": "Antero Jakoila Recording Band, Dave Lindholm",
+                "name": "Don't You Worry 'Bout Me"
+            },
+            {
+                "artist": "Jukebox (4)",
+                "name": "Lihavat Paivat"
+            }
+        ]
     },
     {
         "name": "solitude standing",
@@ -3845,12 +4563,38 @@
     {
         "name": "the adventures of ford fairlane soundtrack",
         "artist": null,
-        "tracks": []
+        "tracks": [],
+        "ignore": true
     },
     {
         "name": "tyranny and mutation",
         "artist": "the blue oyster cult",
-        "tracks": []
+        "tracks": [
+            {
+                "name": "The Red & The Black"
+            },
+            {
+                "name": "O.D.'d On Life Itself"
+            },
+            {
+                "name": "Hot Rails To Hell"
+            },
+            {
+                "name": "7 Screaming Diz-Busters"
+            },
+            {
+                "name": "The Red Baby Ice Dog"
+            },
+            {
+                "name": "Wings Wetted Down"
+            },
+            {
+                "name": "Teen Archer"
+            },
+            {
+                "name": "Mistress Of The Salmon Salt (Quicklime Girl)"
+            }
+        ]
     },
     {
         "name": "the best of the byrds greatest hits volume ii",
@@ -4078,17 +4822,206 @@
     {
         "name": "besame mucho",
         "artist": "topi sorsakoski & agents",
-        "tracks": []
+        "tracks": [],
+        "ignore": true
     },
     {
         "name": "tv trax",
         "artist": null,
-        "tracks": []
+        "tracks": [
+            {
+                "name": "Pink Panther"
+            },
+            {
+                "name": "Love Boat"
+            },
+            {
+                "name": "Hill Street Blues"
+            },
+            {
+                "name": "L.A. Law"
+            },
+            {
+                "name": "Dynasty"
+            },
+            {
+                "name": "Kojak"
+            },
+            {
+                "name": "The A-Team"
+            },
+            {
+                "name": "The Name Of The Game"
+            },
+            {
+                "name": "The Monkees"
+            },
+            {
+                "name": "The Saint"
+            },
+            {
+                "name": "Bat Masterson"
+            },
+            {
+                "name": "Maverick"
+            },
+            {
+                "name": "Wagon Train"
+            },
+            {
+                "name": "The Virginian"
+            },
+            {
+                "name": "Bonanza"
+            },
+            {
+                "name": "The Greatest American Hero"
+            },
+            {
+                "name": "Welcome Back, Kotter"
+            },
+            {
+                "name": "Peter Gunn"
+            },
+            {
+                "name": "The Dick Van Dyke Show"
+            },
+            {
+                "name": "Route 66"
+            },
+            {
+                "name": "Peanuts Theme"
+            },
+            {
+                "name": "Happy Days"
+            },
+            {
+                "name": "St. Elsewhere"
+            },
+            {
+                "name": "Runaway"
+            },
+            {
+                "name": "Batman"
+            },
+            {
+                "name": "Magnum, P.I."
+            },
+            {
+                "name": "Charlie's Angels"
+            },
+            {
+                "name": "All In The Family"
+            },
+            {
+                "name": "Baretta"
+            },
+            {
+                "name": "Simon & Simon"
+            },
+            {
+                "name": "The Rockford Files"
+            },
+            {
+                "name": "Dallas"
+            },
+            {
+                "name": "S.W.A.T."
+            },
+            {
+                "name": "Starsky & Hutch"
+            },
+            {
+                "name": "Rawhide"
+            },
+            {
+                "name": "The Rebel"
+            },
+            {
+                "name": "Little House On The Praire"
+            },
+            {
+                "name": "Alfred Hitchcock Presents"
+            },
+            {
+                "name": "Mission Impossible"
+            },
+            {
+                "name": "The Man From U.N.C.L.E."
+            },
+            {
+                "name": "Perry Mason"
+            },
+            {
+                "name": "Ironside"
+            },
+            {
+                "name": "The Woody Woodpecker Show"
+            },
+            {
+                "name": "Top Cat"
+            },
+            {
+                "name": "Huckleberry Hound"
+            },
+            {
+                "name": "Merrie Melodies"
+            }
+        ]
     },
     {
         "name": "igor",
         "artist": "tyler the creator",
-        "tracks": []
+        "tracks": [
+            {
+                "name": "Igor's Theme",
+                "duration": "201"
+            },
+            {
+                "name": "Earfquake",
+                "duration": "190"
+            },
+            {
+                "name": "I Think",
+                "duration": "212"
+            },
+            {
+                "name": "Boyfriend",
+                "duration": "240"
+            },
+            {
+                "name": "Running Out Of Time",
+                "duration": "177"
+            },
+            {
+                "name": "New Magic Wand",
+                "duration": "195"
+            },
+            {
+                "name": "A Boy Is A Gun*",
+                "duration": "210"
+            },
+            {
+                "name": "Puppet",
+                "duration": "179"
+            },
+            {
+                "name": "What's Good",
+                "duration": "205"
+            },
+            {
+                "name": "Gone, Gone / Thank You",
+                "duration": "375"
+            },
+            {
+                "name": "I Don't Love You Anymore",
+                "duration": "161"
+            },
+            {
+                "name": "Are We Still Friends?",
+                "duration": "265"
+            }
+        ]
     },
     {
         "name": "the joshua tree",
@@ -4153,7 +5086,7 @@
     },
     {
         "name": "conquest",
-        "artist": "uriah heep",
+        "artist": "Uriah Heep",
         "tracks": [
             {
                 "name": "No Return",
@@ -4191,7 +5124,7 @@
     },
     {
         "name": "live in moscow",
-        "artist": "uriah heep",
+        "artist": "Uriah Heep",
         "tracks": [
             {
                 "name": "Bird of Prey",
@@ -4237,7 +5170,7 @@
     },
     {
         "name": "look at yourself",
-        "artist": "uriah heep",
+        "artist": "Uriah Heep",
         "tracks": [
             {
                 "name": "Look at Yourself",
@@ -4278,7 +5211,7 @@
     },
     {
         "name": "return to fantasy",
-        "artist": "uriah heep",
+        "artist": "Uriah Heep",
         "tracks": [
             {
                 "name": "Return to Fantasy",
@@ -4329,7 +5262,7 @@
     },
     {
         "name": "sweet freedom",
-        "artist": "uriah heep",
+        "artist": "Uriah Heep",
         "tracks": [
             {
                 "name": "Dreamer",
@@ -4375,7 +5308,7 @@
     },
     {
         "name": "the magicians birthday",
-        "artist": "uriah heep",
+        "artist": "Uriah Heep",
         "tracks": [
             {
                 "name": "Sunrise",
@@ -4421,12 +5354,37 @@
     },
     {
         "name": "very ’eavy... very ’umble",
-        "artist": "uriah heep",
-        "tracks": []
+        "artist": "Uriah Heep",
+        "tracks": [
+            {
+                "name": "Gypsy"
+            },
+            {
+                "name": "Walking In Your Shadow"
+            },
+            {
+                "name": "Come Away Melinda"
+            },
+            {
+                "name": "Lucy Blues"
+            },
+            {
+                "name": "Dreammare"
+            },
+            {
+                "name": "Real Turned On"
+            },
+            {
+                "name": "I'll Keep On Trying"
+            },
+            {
+                "name": "Wake Up (Set Your Sights)"
+            }
+        ]
     },
     {
         "name": "wonderworld",
-        "artist": "uriah heep",
+        "artist": "Uriah Heep",
         "tracks": [
             {
                 "name": "Wonderworld",
@@ -4476,8 +5434,8 @@
         ]
     },
     {
-        "name": "stella",
-        "artist": "yello",
+        "name": "Stella",
+        "artist": "Yello",
         "tracks": [
             {
                 "name": "Desire",

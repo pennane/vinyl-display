@@ -6,6 +6,7 @@ type Album = {
     artist: string | null
     tracks: string[]
     year: number | undefined
+    ignore?: boolean
 }
 
 const albums: Map<string, Album> = new Map()
