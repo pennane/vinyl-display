@@ -43,7 +43,7 @@ const StructVinyl = ({
                         <div className="front face">
                             <Image
                                 alt={"Cover image for album '" + album.name + '"'}
-                                src={`/vinyl/${album.name}_0.jpg`}
+                                src={`/vinyl/${album.name.toLowerCase()}_0.jpg`}
                                 width="200"
                                 height="200"
                             />
@@ -51,7 +51,7 @@ const StructVinyl = ({
                         <div className="back face">
                             <Image
                                 alt={"Back cover for album '" + album.name + '"'}
-                                src={`/vinyl/${album.name}_1.jpg`}
+                                src={`/vinyl/${album.name.toLowerCase()}_1.jpg`}
                                 width="200"
                                 height="200"
                             />
