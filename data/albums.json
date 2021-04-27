@@ -2,6 +2,7 @@
     {
         "name": "sorry, i'm a lady : yes sir, i can boogie",
         "artist": "Baccara",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Yes Sir, I can Boogie"
@@ -229,6 +230,7 @@
     {
         "name": "80-luvun finnhits",
         "artist": null,
+        "favorite": true,
         "tracks": [
             {
                 "name": "Linda Linda",
@@ -315,6 +317,7 @@
     {
         "name": "Hard n' Horny",
         "artist": "Wigwam",
+        "favorite": true,
         "tracks": [
             {
                 "name": "633 Jesu fåglar",
@@ -396,6 +399,7 @@
     {
         "artist": "Pohjonen Alanko",
         "name": "Northern Lowland",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Tantere",
@@ -422,6 +426,7 @@
     {
         "name": "Gold: Greatest Hits",
         "artist": "ABBA",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Dancing Queen",
@@ -523,6 +528,7 @@
     {
         "name": "Dirty Deeds Done Dirt Cheap",
         "artist": "AC:DC",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Dirty Deeds Done Dirt Cheap",
@@ -574,6 +580,7 @@
     {
         "name": "Let There Be Rock",
         "artist": "AC:DC",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Go Down",
@@ -620,6 +627,7 @@
     {
         "name": "School's Out",
         "artist": "Alice Cooper",
+        "favorite": true,
         "tracks": [
             {
                 "name": "School's Out",
@@ -671,6 +679,7 @@
     {
         "name": "Nelja vuodenaikaa",
         "artist": "Antonio Vivaldi",
+        "favorite": true,
         "tracks": [],
         "ignore": true
     },
@@ -748,6 +757,7 @@
     {
         "name": "Disraeli Gears",
         "artist": "Cream",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Strange Brew",
@@ -809,6 +819,7 @@
     {
         "name": "Discovery",
         "artist": "Daft Punk",
+        "favorite": true,
         "tracks": [
             {
                 "name": "One More Time",
@@ -885,6 +896,7 @@
     {
         "name": "Random Access Memories",
         "artist": "Daft Punk",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Give Life Back to Music",
@@ -956,6 +968,7 @@
     {
         "name": "Greatest Hits",
         "artist": "Dave Brubeck",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Take Five",
@@ -1038,6 +1051,7 @@
     {
         "name": "changesbowie",
         "artist": "david bowie",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Space Oddity",
@@ -1180,6 +1194,7 @@
     {
         "name": "machine head",
         "artist": "deep purple",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Highway Star",
@@ -1233,6 +1248,7 @@
     {
         "name": "Pienia sievia sienia",
         "artist": "Don Huonot",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Pienia sievia sienia"
@@ -1515,6 +1531,7 @@
     {
         "name": "wild frontier",
         "artist": "Gary Moore",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Over the Hills and Far Away",
@@ -1678,6 +1695,7 @@
     {
         "name": "appetite for destruction",
         "artist": "guns n roses",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Welcome to the Jungle",
@@ -1794,6 +1812,7 @@
     {
         "name": "head hunters",
         "artist": "herbie hancock",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Chameleon",
@@ -1820,6 +1839,7 @@
     {
         "name": "Hotline Miami soundtrack",
         "artist": null,
+        "favorite": true,
         "tracks": [
             {
                 "artist": "Sun Araw",
@@ -2016,6 +2036,7 @@
     {
         "name": "kun suomi putos puusta",
         "artist": "ismo alanko",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Kun Suomi Putos Puusta",
@@ -2366,6 +2387,7 @@
     {
         "name": "my favorite things",
         "artist": "john coltrane",
+        "favorite": true,
         "tracks": [
             {
                 "name": "My Favorite Things",
@@ -2780,6 +2802,7 @@
     {
         "name": "to pimp a butterfly",
         "artist": "kendrick lamar",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Wesley's Theory",
@@ -2993,6 +3016,7 @@
     {
         "name": "this is happening",
         "artist": "lcd soundsystem",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Dance Yrself Clean",
@@ -3044,6 +3068,7 @@
     {
         "name": "remasters",
         "artist": "led zeppelin",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Communication Breakdown",
@@ -3180,6 +3205,7 @@
     {
         "name": "the song remains the same",
         "artist": "led zeppelin",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Rock and Roll",
@@ -3383,6 +3409,7 @@
     {
         "name": "master of puppets",
         "artist": "metallica",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Battery",
@@ -3571,6 +3598,7 @@
     {
         "name": "blackholes and revelations",
         "artist": "muse",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Take a Bow",
@@ -3688,6 +3716,7 @@
     {
         "name": "in utero",
         "artist": "nirvana",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Serve the Servants",
@@ -4094,6 +4123,7 @@
     {
         "name": "A Collection Of Great Dance Songs",
         "artist": "Pink Floyd",
+        "favorite": true,
         "tracks": [
             {
                 "name": "One Of These Days",
@@ -4302,6 +4332,7 @@
     {
         "name": "royal blood",
         "artist": "royal blood",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Out Of The Black",
@@ -4516,12 +4547,14 @@
     {
         "name": "sound effects death and horror",
         "artist": null,
+        "favorite": true,
         "tracks": [],
         "ignore": true
     },
     {
         "name": "sporttihitit",
         "artist": null,
+        "favorite": true,
         "tracks": [
             {
                 "artist": "Eppu Normaali",
@@ -4888,6 +4921,7 @@
     {
         "name": "the doors",
         "artist": "the doors",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Break on Through (to the Other Side)",
@@ -4949,6 +4983,7 @@
     {
         "name": "rain dogs",
         "artist": "tom waits",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Singapore",
@@ -5200,6 +5235,7 @@
     {
         "name": "igor",
         "artist": "tyler the creator",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Igor's Theme",
@@ -5664,6 +5700,7 @@
     {
         "name": "Stella",
         "artist": "Yello",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Desire",
