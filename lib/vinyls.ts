@@ -12,6 +12,8 @@ export type Album = {
     artist: string | null
     tracks: Track[]
     year: number | undefined
+    ignore?: boolean
+    favorite?: boolean
 }
 
 export async function getVinyls() {

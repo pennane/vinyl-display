@@ -410,6 +410,33 @@ img {
     justify-content: flex-end;
 }
 
+nav {
+    display: flex;
+    align-items: baseline;
+}
+
+.nav-link {
+    color: #95f4b7;
+    border: 1px solid #95f4b7;
+    padding: 0.25em 0.5em;
+    margin: 0.2em 0.4em;
+    border-radius: 6px;
+    font-weight: 400;
+    text-align: center;
+    cursor: pointer;
+    font-size: 0.9em;
+    /* color: #0e1015; */
+    display: block;
+}
+
+/* .current.nav-link  */
+
+.nav-link:hover,
+.current.nav-link {
+    background-color: #95f4b7;
+    color: black;
+}
+
 .signin-button {
     all: unset;
     background-color: #95f4b7;

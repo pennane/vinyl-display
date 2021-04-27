@@ -8,9 +8,6 @@ export default function Home({ albums }: { albums: Album[] }) {
     const [openIndex, setOpenIndex] = useState(null)
     return (
         <Layout>
-            {/* <div className="top">
-                <nav>nav</nav>
-            </div> */}
             <div className="content">
                 <main>
                     <div className="albums">
