@@ -42,7 +42,7 @@ const mergeTracks = async () => {
     let vinyls = await getVinyls()
     let updatedAlbums = []
     for await (vinyl of vinyls) {
-        if (vinyl.tracks.length !== 0) continue
+        if (vinyl.tracks.length !== 0 || vinyl.ignore) continue
         let tracks = await fetchTracks({ artist: vinyl.artist, album: vinyl.name })
         if (!tracks || tracks.length === 0) {
             tracks = await searchAndfetchTracks({ artist: vinyl.artist, album: vinyl.name })

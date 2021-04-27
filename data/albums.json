@@ -1,5 +1,232 @@
 [
     {
+        "name": "sorry, i'm a lady : yes sir, i can boogie",
+        "artist": "Baccara",
+        "tracks": [
+            {
+                "name": "Yes Sir, I can Boogie"
+            },
+            {
+                "name": "Love You Till I Die"
+            },
+            {
+                "name": "Granada"
+            },
+            {
+                "name": "Gimme More"
+            },
+            {
+                "name": "Koochie-Koo"
+            },
+            {
+                "name": "Sorry, I’m a Lady"
+            },
+            {
+                "name": "Cara Mia"
+            },
+            {
+                "name": "Feel Me"
+            },
+            {
+                "name": "Can’t Help Falling in Love"
+            },
+            {
+                "name": "Number One"
+            },
+            {
+                "name": "Don’t Play Me a Symphonie"
+            }
+        ]
+    },
+    {
+        "name": "Fur Elise",
+        "artist": "Beethoven",
+        "tracks": [
+            {
+                "artist": "Beethoven",
+                "name": "Für Elise Op. 59 A-molli",
+                "duration": "177"
+            },
+            {
+                "artist": "Dvorak",
+                "name": "Slaavilainen Tanssi Op. 72 E-molli",
+                "duration": "386"
+            },
+            {
+                "artist": "Mendelssohn",
+                "name": "Kesäyön Unelma Op. 61 Osa VII Nocturne",
+                "duration": "415"
+            },
+            {
+                "artist": "Waldteufel",
+                "name": "Ylioppilasvalssi Op. 191",
+                "duration": "310"
+            },
+            {
+                "artist": "Mozart",
+                "name": "Sinfonia No. 40 G-molli KV 550, Allegro Moderato",
+                "duration": "8:02"
+            },
+            {
+                "artist": "Stamitz",
+                "name": "Klarinettikonsertto No. 3 B-duuri, Romanze",
+                "duration": "194"
+            },
+            {
+                "artist": "Chopin",
+                "name": "Pianokonsertto No. 2 Op. 21 F-molli, Larghetto",
+                "duration": "514"
+            }
+        ]
+    },
+    {
+        "name": "King of Swing",
+        "artist": "Benny Goodman",
+        "tracks": [
+            {
+                "name": "One O'Clock Jump",
+                "duration": "408",
+                "artist": "Benny Goodman"
+            },
+            {
+                "name": "Balkan Mixed Grill",
+                "duration": "215",
+                "artist": "Benny Goodman"
+            },
+            {
+                "name": "Avalon",
+                "duration": "253",
+                "artist": "Benny Goodman"
+            },
+            {
+                "name": "Poor Butterfly",
+                "duration": "184",
+                "artist": "Benny Goodman"
+            },
+            {
+                "name": "You're Driving Me Crazy",
+                "duration": "381",
+                "artist": "Benny Goodman"
+            },
+            {
+                "name": "Bugle Call Rag",
+                "duration": "156",
+                "artist": "Benny Goodman"
+            },
+            {
+                "name": "Mean to Me",
+                "duration": "179",
+                "artist": "Benny Goodman"
+            },
+            {
+                "name": "King Porter Stomp",
+                "duration": "154",
+                "artist": "Benny Goodman"
+            },
+            {
+                "name": "Sing, Sing, Sing",
+                "duration": "520",
+                "artist": "Benny Goodman"
+            }
+        ]
+    },
+    {
+        "name": "Greatest Hits",
+        "artist": "Chopin",
+        "tracks": [],
+        "ignore": true
+    },
+    {
+        "name": "The Neil Diamond Sound",
+        "artist": "Pete Symonds",
+        "tracks": [
+            {
+                "name": "Cracklin' Rosie"
+            },
+            {
+                "name": "I Am, I Said"
+            },
+            {
+                "name": "I'm A Believer"
+            },
+            {
+                "name": "Sweet Caroline"
+            },
+            {
+                "name": "Girl You'll Be A Women"
+            },
+            {
+                "name": "Shilo"
+            },
+            {
+                "name": "Solitary Man"
+            },
+            {
+                "name": "Brother Love Travelling Salvation Show"
+            },
+            {
+                "name": "Play Me"
+            },
+            {
+                "name": "Holly Holy"
+            },
+            {
+                "name": "The Boat That I Row"
+            },
+            {
+                "name": "Cherry Cherry"
+            }
+        ]
+    },
+    {
+        "name": "Der Nussknacker",
+        "artist": "Tsaikovski",
+        "tracks": [
+            {
+                "name": "Miniature Overture"
+            },
+            {
+                "name": "The Christmas Tree March"
+            },
+            {
+                "name": "Dance Of The Grandfather"
+            },
+            {
+                "name": "The Nutcracker And The Mouse King"
+            },
+            {
+                "name": "Spanish Dance"
+            },
+            {
+                "name": "Arabian Dance"
+            },
+            {
+                "name": "Chinese Dance"
+            },
+            {
+                "name": "Russian Dance"
+            },
+            {
+                "name": "Dance Of The Reed-Pipes"
+            },
+            {
+                "name": "Mother Gigogne And The Clowns"
+            },
+            {
+                "name": "Waltz Of The Flowers"
+            },
+            {
+                "name": "Intrada"
+            },
+            {
+                "name": "Dance Of The Sugar-Plum Fairy"
+            },
+            {
+                "name": "Waltz Finale And Apotheosis"
+            }
+        ]
+    },
+    {
         "name": "80-luvun finnhits",
         "artist": null,
         "tracks": [
@@ -1210,12 +1437,14 @@
     {
         "name": "Aina ja Iankaiken",
         "artist": "freud marx engels & jung",
-        "tracks": []
+        "tracks": [],
+        "ignore": true
     },
     {
         "name": "Takamehtien Mekatahtia",
         "artist": "freud marx engels & jung",
-        "tracks": []
+        "tracks": [],
+        "ignore": true
     },
     {
         "name": "still got the blues",
@@ -3581,7 +3810,8 @@
     {
         "name": "nyt joulu on",
         "artist": null,
-        "tracks": []
+        "tracks": [],
+        "ignore": true
     },
     {
         "name": "bad boys are here",
