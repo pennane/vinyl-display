@@ -1,6 +1,6 @@
 import { GetStaticProps } from 'next'
 import { useSession } from 'next-auth/client'
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import Layout from '../components/layout'
 import RequestModal from '../components/requestmodal'
 import useMediaQuery from '../lib/mediaquery'
@@ -12,10 +12,43 @@ interface ListTrack extends Track {
     albumArtist?: string | null
 }
 
-const ListHeading = ({ sortBy, sortDirection, setSortDirection, title, name, updateSortBy }) => {
+const ListHeading = ({
+    ignore,
+    sortBy,
+    sortDirection,
+    setSortDirection,
+    title,
+    name,
+    updateSortBy
+}: {
+    ignore?: boolean
+    sortBy: string
+    sortDirection: number
+    setSortDirection: any
+    title: string
+    name: string
+    updateSortBy: any
+}) => {
+    let top
+
+    if (process.browser) {
+        top = document.querySelector<HTMLElement>('.topbar').offsetHeight
+    }
+
+    useEffect(() => {
+        if (process.browser) {
+            top = document.querySelector<HTMLElement>('.topbar').offsetHeight
+        }
+    }, [top, process.browser])
+
+    if (ignore) {
+        return <th style={{ top }} />
+    }
     let active = sortBy === name
+
     return (
         <th
+            style={{ top }}
             onClick={() => {
                 if (active && sortDirection === 1) {
                     setSortDirection(() => sortDirection * -1)
@@ -140,7 +173,17 @@ export default function Tracks({ tracks }: { tracks: ListTrack[] }) {
                                         setSortDirection={setSortDirection}
                                     />
                                 )}
-                                <th></th>
+                                {session && (
+                                    <ListHeading
+                                        ignore
+                                        title="Pyydä"
+                                        name="ask"
+                                        sortBy={sortBy}
+                                        updateSortBy={updateSortBy}
+                                        sortDirection={sortDirection}
+                                        setSortDirection={setSortDirection}
+                                    />
+                                )}
                                 {showDuration && (
                                     <ListHeading
                                         title="Kesto"
