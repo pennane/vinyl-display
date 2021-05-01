@@ -529,6 +529,7 @@ tr.list-track td {
     text-overflow: ellipsis;
     font-weight: 300;
     text-transform: capitalize;
+    height: 1.95rem;
 }
 
 tr.list-track,
