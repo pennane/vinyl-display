@@ -469,6 +469,9 @@ nav {
     grid-auto-flow: column;
     justify-content: space-between;
     align-items: flex-start;
+    position: sticky;
+    top: 0;
+    background: #0e1015;
 }
 
 .loading {
@@ -508,6 +511,9 @@ nav {
     letter-spacing: -0.02em;
     font-size: 0.88em;
     cursor: pointer;
+    position: sticky;
+    top: 60px;
+    background: #0e1015;
 }
 
 tr.list-track td {
