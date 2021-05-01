@@ -102,7 +102,11 @@ const RequestModal = ({
                         <div className="cover-image">
                             <Image
                                 alt={"Cover image for album '" + album.name + '"'}
-                                src={`/vinyl/${album.artist.toLowerCase()}_${album.name.toLowerCase()}_0.jpg`}
+                                src={
+                                    album.artist
+                                        ? `/vinyl/${album.artist.toLowerCase()}_${album.name.toLowerCase()}_0.jpg`
+                                        : `/vinyl/${album.name.toLowerCase()}_0.jpg`
+                                }
                                 width="64"
                                 height="64"
                             />
