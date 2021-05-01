@@ -15,7 +15,7 @@ const Topbar = ({ router }: WithRouterProps) => {
                     <a className={router.pathname === '/' ? 'current nav-link' : 'nav-link'}>Kaikki</a>
                 </Link>
                 <Link href="/popular">
-                    <a className={router.pathname === '/popular' ? 'current nav-link' : 'nav-link'}>Suosituimmat</a>
+                    <a className={router.pathname === '/popular' ? 'current nav-link' : 'nav-link'}>Parhaimmat</a>
                 </Link>
                 <Link href="/tracks">
                     <a className={router.pathname === '/tracks' ? 'current nav-link' : 'nav-link'}>Kappaleet</a>
