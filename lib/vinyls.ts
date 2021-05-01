@@ -67,7 +67,7 @@ export async function getVinylById({
     const albums = await getVinyls()
     let album: Album = artistName
         ? albums.find((a) => a.artist && a.artist.toLowerCase() === artistName && a.name.toLowerCase() === albumName)
-        : albums.find((a) => a.name.toLowerCase() === albumName)
+        : albums.find((a) => !a.artist && a.name.toLowerCase() === albumName)
 
     if (!album) return null
 
