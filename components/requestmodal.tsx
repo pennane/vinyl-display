@@ -3,8 +3,22 @@ import { useSession } from 'next-auth/client'
 import { useState } from 'react'
 import { durationToReadable } from '../lib/utils'
 import { Album, Track } from '../lib/vinyls'
+import Image from 'next/image'
 
-const RequestModal = ({ album, track, setShowModal }: { album: Album; track: Track; setShowModal: any }) => {
+interface ReducedAlbum {
+    name: string
+    artist?: string
+}
+
+const RequestModal = ({
+    album,
+    track,
+    setShowModal
+}: {
+    album: Album | ReducedAlbum
+    track: Track
+    setShowModal: any
+}) => {
     const [session, loading] = useSession()
     const [handling, setHandling] = useState(false)
     const [open, setOpen] = useState(true)
@@ -80,9 +94,19 @@ const RequestModal = ({ album, track, setShowModal }: { album: Album; track: Tra
                 </div>
                 <div className="content">
                     <div className="info">
-                        <h2>{track.name}</h2>
-                        {track.artist && <h3>{track.artist}</h3>}
-                        {track.duration && <span className="duration">{durationToReadable(track.duration)}</span>}
+                        <div className="info-details">
+                            <h2>{track.name}</h2>
+                            {track.artist && <h3>{track.artist}</h3>}
+                            {track.duration && <span className="duration">{durationToReadable(track.duration)}</span>}
+                        </div>
+                        <div className="cover-image">
+                            <Image
+                                alt={"Cover image for album '" + album.name + '"'}
+                                src={`/vinyl/${album.artist.toLowerCase()}_${album.name.toLowerCase()}_0.jpg`}
+                                width="64"
+                                height="64"
+                            />
+                        </div>
                     </div>
                     <div className="message">
                         <span>Vapaavalintainen viesti</span>

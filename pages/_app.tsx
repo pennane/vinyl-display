@@ -11,7 +11,7 @@ const description = 'Vinyyliradio wip'
 export default function App({ Component, pageProps }: AppProps) {
     return (
         <Provider session={pageProps.session}>
-            <GoogleFonts href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;700&display=swap" />
+            <GoogleFonts href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap" />
             <Head>
                 <meta name="theme-color" content="#ffdd00" />
                 <meta name="apple-mobile-web-app-status-bar" content="#ffdd00" />

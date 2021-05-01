@@ -40,7 +40,7 @@ a {
 }
 
 .request-modal {
-    position: absolute;
+    position: fixed;
     top: 0;
     right: 0;
     left: 0;
@@ -55,7 +55,7 @@ a {
 .request-modal-content {
     width: 450px;
     display: grid;
-    grid-auto-rows: 65px 1fr;
+    grid-auto-rows: 57px 1fr;
     background: linear-gradient(180deg, hsl(240deg 55% 47%), #3143b2);
     border-radius: 1rem 1rem;
     margin: 1em;
@@ -144,6 +144,10 @@ a {
     align-items: baseline;
 }
 
+.request-modal-content .top h3 {
+    margin-bottom: 0;
+}
+
 button.close-request-modal {
     all: unset;
     padding: 0.5em;
@@ -171,10 +175,8 @@ button.close-request-modal {
 .request-modal-content .content {
     display: grid;
     grid-template-areas:
-        'a a c c'
-        'a a c c'
-        'b b c c'
-        'b b c c';
+        'a d'
+        'b c';
     padding: 1em;
     gap: 1em;
     margin-bottom: 1.8em;
@@ -182,6 +184,12 @@ button.close-request-modal {
 
 .request-modal-content .content .info {
     grid-area: a;
+    display: grid;
+    grid-auto-flow: column;
+    margin-bottom: 1em;
+}
+
+.request-modal-content .content .info .info-details {
     display: flex;
     flex-direction: column;
     margin-bottom: 1em;
@@ -230,7 +238,7 @@ button.close-request-modal {
     grid-area: c;
     display: flex;
     flex-direction: column;
-    justify-content: flex-end;
+    justify-content: space-between;
 }
 
 .track .request .request-button {
@@ -425,11 +433,8 @@ nav {
     text-align: center;
     cursor: pointer;
     font-size: 0.9em;
-    /* color: #0e1015; */
     display: block;
 }
-
-/* .current.nav-link  */
 
 .nav-link:hover,
 .current.nav-link {
@@ -488,7 +493,68 @@ nav {
 .album-container {
     margin-bottom: 4em;
 }
-@media screen and (max-width: 690px) {
+
+.tracks-table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+.tracks-table th {
+    font-weight: 300;
+    text-align: left;
+    padding: 0.4em 0.3rem;
+    color: #afb1b6;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    font-size: 0.88em;
+    cursor: pointer;
+}
+
+tr.list-track td {
+    padding: 0.13em 0.3rem;
+    font-weight: 300;
+    font-size: 0.9em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-weight: 300;
+    text-transform: capitalize;
+}
+
+tr.list-track,
+.tracks-table th {
+    border-bottom: 1px solid #22252a;
+}
+
+td.list-track-name {
+    max-width: 300px;
+}
+
+td.list-track-artist {
+    max-width: 210px;
+}
+
+td.list-track-album {
+    max-width: 195px;
+}
+
+td.list-track-duration {
+    color: #afb1b6;
+}
+
+.sort-indicator {
+    width: 1rem;
+    height: 1rem;
+    display: inline-block;
+    visibility: hidden;
+    color: #95f4b7;
+}
+
+.sort-indicator.active {
+    visibility: visible;
+}
+
+@media screen and (max-width: 700px) {
     .album {
         grid-auto-flow: row;
         gap: 0;
@@ -504,9 +570,24 @@ nav {
         padding-top: 0.7em;
         padding-bottom: 1.4em;
     }
+
+    td.list-track-name {
+        max-width: 250px;
+    }
+
+    td.list-track-artist {
+        max-width: 150px;
+    }
 }
 
-@media screen and (max-width: 540px) {
+@media screen and (max-width: 550px) {
+    td.list-track-name {
+        max-width: 200px;
+    }
+
+    td.list-track-artist {
+        max-width: 140px;
+    }
     .vinyl,
     .vinyl-container {
         width: 135px;
@@ -547,7 +628,14 @@ nav {
         margin-top: 0.5em;
     }
 }
-@media screen and (max-width: 400px) {
+@media screen and (max-width: 430px) {
+    td.list-track-name {
+        max-width: 140px;
+    }
+
+    td.list-track-artist {
+        max-width: 100px;
+    }
     .albums {
         gap: 1.2em;
         margin: 0.5em;

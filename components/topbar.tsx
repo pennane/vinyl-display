@@ -12,10 +12,13 @@ const Topbar = ({ router }: WithRouterProps) => {
         <div className="topbar">
             <nav>
                 <Link href="/">
-                    <a className={router.pathname === '/' ? 'current nav-link' : 'nav-link'}>Koti</a>
+                    <a className={router.pathname === '/' ? 'current nav-link' : 'nav-link'}>Kaikki</a>
                 </Link>
                 <Link href="/popular">
                     <a className={router.pathname === '/popular' ? 'current nav-link' : 'nav-link'}>Suosituimmat</a>
+                </Link>
+                <Link href="/tracks">
+                    <a className={router.pathname === '/tracks' ? 'current nav-link' : 'nav-link'}>Kappaleet</a>
                 </Link>
             </nav>
             <SignIn />

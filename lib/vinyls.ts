@@ -9,7 +9,7 @@ export type Track = {
 
 export type Album = {
     name: string
-    artist: string | null
+    artist?: string | null
     tracks: Track[]
     year: number | undefined
     ignore?: boolean

@@ -1,0 +1,222 @@
+import { GetStaticProps } from 'next'
+import { useSession } from 'next-auth/client'
+import React, { useState } from 'react'
+import Layout from '../components/layout'
+import RequestModal from '../components/requestmodal'
+import useMediaQuery from '../lib/mediaquery'
+import { durationToReadable } from '../lib/utils'
+import { Track, getVinyls, Album } from '../lib/vinyls'
+
+interface ListTrack extends Track {
+    albumName: string
+    albumArtist?: string | null
+}
+
+const ListHeading = ({ sortBy, sortDirection, setSortDirection, title, name, updateSortBy }) => {
+    let active = sortBy === name
+    return (
+        <th
+            onClick={() => {
+                if (active && sortDirection === 1) {
+                    setSortDirection(() => sortDirection * -1)
+                } else if (active && sortDirection === -1) {
+                    updateSortBy('albumName')
+                } else {
+                    updateSortBy(name)
+                }
+            }}
+        >
+            {title}
+            <div
+                className={`sort-indicator ${active ? 'active' : ''} ${
+                    sortDirection === -1 ? 'descending' : 'ascending'
+                }`}
+            >
+                {sortDirection === -1 && <>&#8595;</>}
+                {sortDirection === 1 && <>&#8593;</>}
+            </div>
+        </th>
+    )
+}
+
+export default function Tracks({ tracks }: { tracks: ListTrack[] }) {
+    const [width] = useMediaQuery()
+    const [session, loading] = useSession()
+    const [showModal, setShowModal] = useState(false)
+    const [currentTrack, setCurrentTrack] = useState<ListTrack>()
+    const [sortBy, setSortBy] = useState('albumName')
+    const [sortDirection, setSortDirection] = useState<number>(1)
+
+    const updateSortBy = (name) => {
+        setSortBy(name)
+        setSortDirection(1)
+    }
+
+    switch (sortBy) {
+        case 'albumName':
+            tracks.sort((a, b) => (a.albumName ? a.albumName.localeCompare(b.albumName) : -1))
+
+            break
+
+        case 'albumArtist':
+            tracks.sort((a, b) => (a.albumArtist ? a.albumArtist.localeCompare(b.albumArtist) : -1))
+
+            break
+        case 'albumName':
+            tracks.sort((a, b) => (a.albumName ? a.albumName.localeCompare(b.albumName) : -1))
+
+            break
+
+        case 'artist':
+            tracks.sort((a, b) => (a.artist ? a.artist.localeCompare(b.artist) : -1))
+
+            break
+        case 'name':
+            tracks.sort((a, b) => (a.name ? a.name.localeCompare(b.name) : -1))
+
+            break
+        case 'duration':
+            tracks.sort((a, b) => {
+                if (!a.duration && !b.duration) {
+                    return 0
+                } else if (!a.duration) {
+                    return -1
+                } else if (!b.duration) {
+                    return 1
+                }
+
+                return parseInt(a.duration) - parseInt(b.duration)
+            })
+            break
+        default:
+            break
+    }
+
+    if (sortDirection === -1) {
+        tracks.reverse()
+    }
+
+    const showDuration = width > 800
+    const showAlbumName = width > 990
+
+    return (
+        <Layout>
+            {showModal && (
+                <RequestModal
+                    album={{ name: currentTrack.albumName, artist: currentTrack.albumArtist }}
+                    track={currentTrack}
+                    setShowModal={setShowModal}
+                />
+            )}
+            <div className="content">
+                <main>
+                    <table className="tracks-table">
+                        <thead>
+                            <tr>
+                                <ListHeading
+                                    title="Nimi"
+                                    name="name"
+                                    sortBy={sortBy}
+                                    updateSortBy={updateSortBy}
+                                    sortDirection={sortDirection}
+                                    setSortDirection={setSortDirection}
+                                />
+                                <ListHeading
+                                    title="Artisti"
+                                    name="artist"
+                                    sortBy={sortBy}
+                                    updateSortBy={updateSortBy}
+                                    sortDirection={sortDirection}
+                                    setSortDirection={setSortDirection}
+                                />
+
+                                {showAlbumName && (
+                                    <ListHeading
+                                        title="Albumi"
+                                        name="albumName"
+                                        sortBy={sortBy}
+                                        updateSortBy={updateSortBy}
+                                        sortDirection={sortDirection}
+                                        setSortDirection={setSortDirection}
+                                    />
+                                )}
+                                <th></th>
+                                {showDuration && (
+                                    <ListHeading
+                                        title="Kesto"
+                                        name="duration"
+                                        sortBy={sortBy}
+                                        updateSortBy={updateSortBy}
+                                        sortDirection={sortDirection}
+                                        setSortDirection={setSortDirection}
+                                    />
+                                )}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {tracks &&
+                                tracks.map((track, i) => (
+                                    <tr
+                                        className="list-track"
+                                        key={
+                                            track.albumArtist
+                                                ? `${track.albumArtist}-${track.albumName}-${track.name}`
+                                                : `${track.albumName}-${track.name}`
+                                        }
+                                    >
+                                        <td className="list-track-name" title={track.name}>
+                                            {track.name}
+                                        </td>
+                                        <td
+                                            className="list-track-artist"
+                                            title={track.artist || track.albumArtist || ''}
+                                        >
+                                            {track.artist || track.albumArtist || ''}
+                                        </td>
+                                        {showAlbumName && (
+                                            <td className="list-track-album" title={track.albumName || ''}>
+                                                {track.albumName || ''}
+                                            </td>
+                                        )}
+                                        {session && (
+                                            <td>
+                                                <button
+                                                    className="request-button"
+                                                    onClick={() => {
+                                                        setShowModal(true)
+                                                        setCurrentTrack(track)
+                                                    }}
+                                                >
+                                                    Pyydä
+                                                </button>
+                                            </td>
+                                        )}
+                                        {showDuration && (
+                                            <td className="list-track-duration">
+                                                {track.duration ? durationToReadable(track.duration) : ''}
+                                            </td>
+                                        )}
+                                    </tr>
+                                ))}
+                        </tbody>
+                    </table>
+                </main>
+            </div>
+        </Layout>
+    )
+}
+
+export const getStaticProps: GetStaticProps = async () => {
+    const albums = await getVinyls()
+    const tracks = albums.flatMap((album) =>
+        album.tracks.map((track) => {
+            return { ...track, albumName: album.name, albumArtist: album.artist }
+        })
+    )
+
+    return {
+        props: {
+            tracks
+        }
+    }
+}

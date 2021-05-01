@@ -1,5 +1,149 @@
 [
     {
+        "name": "Oceans of fantasy",
+        "artist": "Boney M.",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Rivers Of Babylon - Single Version",
+                "duration": "238",
+                "artist": "Boney M."
+            },
+            {
+                "name": "Daddy Cool",
+                "duration": "206",
+                "artist": "Boney M."
+            },
+            {
+                "name": "Sunny",
+                "duration": "230",
+                "artist": "Boney M."
+            },
+            {
+                "name": "Belfast",
+                "duration": "209",
+                "artist": "Boney M."
+            },
+            {
+                "name": "Rasputin - 7\" Version",
+                "duration": "282",
+                "artist": "Boney M."
+            },
+            {
+                "name": "Mary's Boy Child",
+                "duration": "269",
+                "artist": "Boney M."
+            },
+            {
+                "name": "El Lute",
+                "duration": "238",
+                "artist": "Boney M."
+            },
+            {
+                "name": "Hooray! Hooray! It's a Holi-Holiday",
+                "duration": "235",
+                "artist": "Boney M."
+            },
+            {
+                "name": "Kalimba De Luna",
+                "duration": "222",
+                "artist": "Boney M."
+            },
+            {
+                "name": "Somewhere in the World",
+                "duration": "279",
+                "artist": "Boney M."
+            },
+            {
+                "name": "I'm Born Again",
+                "duration": "262",
+                "artist": "Boney M."
+            },
+            {
+                "name": "I See a Boat on the River",
+                "duration": "189",
+                "artist": "Boney M."
+            },
+            {
+                "name": "Felicidad (Margherita)",
+                "duration": "274",
+                "artist": "Boney M."
+            },
+            {
+                "name": "We Kill the World (Don't Kill the World)",
+                "duration": "393",
+                "artist": "Boney M."
+            },
+            {
+                "name": "Jambo - Hakuna Matata (No Problems)",
+                "duration": "219",
+                "artist": "Boney M."
+            },
+            {
+                "name": "Ma Baker",
+                "duration": "250",
+                "artist": "Boney M."
+            }
+        ]
+    },
+    {
+        "name": "Super Trouper",
+        "artist": "ABBA",
+        "favorite": false,
+        "tracks": [
+            {
+                "name": "Super Trouper",
+                "duration": "253",
+                "artist": "ABBA"
+            },
+            {
+                "name": "The Winner Takes It All",
+                "duration": "296",
+                "artist": "ABBA"
+            },
+            {
+                "name": "On and On and On",
+                "duration": "221",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Andante, Andante",
+                "duration": "278",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Me and I",
+                "duration": "294",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Happy New Year",
+                "duration": "277",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Our Last Summer",
+                "duration": "298",
+                "artist": "ABBA"
+            },
+            {
+                "name": "The Piper",
+                "duration": "280",
+                "artist": "ABBA"
+            },
+            {
+                "name": "Lay All Your Love on Me",
+                "duration": "273",
+                "artist": "ABBA"
+            },
+            {
+                "name": "The Way Old Friends Do",
+                "duration": "173",
+                "artist": "ABBA"
+            }
+        ]
+    },
+    {
         "name": "sorry, i'm a lady : yes sir, i can boogie",
         "artist": "Baccara",
         "favorite": true,
@@ -408,7 +552,7 @@
             },
             {
                 "name": "Roku Dance",
-                "duration": "236    ",
+                "duration": "236",
                 "artist": "Pohjonen Alanko"
             },
             {
@@ -757,7 +901,7 @@
     {
         "name": "Disraeli Gears",
         "artist": "Cream",
-        "favorite": true,
+        "favorite": false,
         "tracks": [
             {
                 "name": "Strange Brew",
@@ -1529,7 +1673,7 @@
         ]
     },
     {
-        "name": "wild frontier",
+        "name": "Wild Frontier",
         "artist": "Gary Moore",
         "favorite": true,
         "tracks": [
@@ -1622,8 +1766,8 @@
         ]
     },
     {
-        "name": "three sides live",
-        "artist": "genesis",
+        "name": "Three Sides Live",
+        "artist": "Genesis",
         "tracks": [
             {
                 "name": "Turn It On Again - Live Version From Three Sides Live",
@@ -1837,7 +1981,7 @@
         ]
     },
     {
-        "name": "Hotline Miami soundtrack",
+        "name": "Hotline Miami Soundtrack",
         "artist": null,
         "favorite": true,
         "tracks": [
@@ -1846,7 +1990,7 @@
                 "name": "Horse Steppin"
             },
             {
-                "artist": "M|O|O|N*",
+                "artist": "M|O|O|N",
                 "name": "Paris"
             },
             {
@@ -1862,7 +2006,7 @@
                 "name": "Hotline"
             },
             {
-                "artist": "M|O|O|N*",
+                "artist": "M|O|O|N",
                 "name": "Crystals"
             },
             {
@@ -1874,11 +2018,11 @@
                 "name": "Musikk Per Automatikk"
             },
             {
-                "artist": "Coconuts (3)",
+                "artist": "Coconuts",
                 "name": "Silver Lights"
             },
             {
-                "artist": "M|O|O|N*",
+                "artist": "M|O|O|N",
                 "name": "Hydrogen"
             },
             {
@@ -1898,7 +2042,7 @@
                 "name": "Flatline"
             },
             {
-                "artist": "M|O|O|N*",
+                "artist": "M|O|O|N",
                 "name": "Release"
             },
             {
@@ -1934,7 +2078,7 @@
                 "name": "Rust (El Huervo Remix)"
             },
             {
-                "artist": "M|O|O|N*",
+                "artist": "M|O|O|N",
                 "name": "Subbygroove"
             },
             {
@@ -2157,8 +2301,8 @@
         ]
     },
     {
-        "name": "minstrell in the gallery",
-        "artist": "jethro tull",
+        "name": "Minstrell in the gallery",
+        "artist": "Jethro Tull",
         "tracks": [
             {
                 "name": "Minstrel in the Gallery",
@@ -2225,7 +2369,7 @@
                 "duration": "507"
             },
             {
-                "name": "Cold Wind To Valhalla (Bbc Version)",
+                "name": "Cold Wind To Valhalla (BBC Version)",
                 "duration": "261"
             },
             {
@@ -2287,8 +2431,8 @@
         ]
     },
     {
-        "name": "the singles album",
-        "artist": "jimi hendrix",
+        "name": "The Singles Album",
+        "artist": "Jimi Hendrix",
         "tracks": [
             {
                 "name": "Hey Joe",
@@ -2385,8 +2529,8 @@
         ]
     },
     {
-        "name": "my favorite things",
-        "artist": "john coltrane",
+        "name": "My Favorite Things",
+        "artist": "John Coltrane",
         "favorite": true,
         "tracks": [
             {
@@ -2412,7 +2556,7 @@
         ]
     },
     {
-        "name": "usa union",
+        "name": "USA Union",
         "artist": "john mayal",
         "tracks": [
             {
@@ -2574,105 +2718,16 @@
         ]
     },
     {
-        "name": "greatest hits",
-        "artist": "kari peitsamo",
-        "tracks": [
-            {
-                "name": "My Prerogative",
-                "duration": "213"
-            },
-            {
-                "name": "Toxic",
-                "duration": "199"
-            },
-            {
-                "name": "I'm a Slave 4 U",
-                "duration": "203"
-            },
-            {
-                "name": "Oops!...I Did It Again",
-                "duration": "210"
-            },
-            {
-                "name": "Me Against The Music (LP Version / Video Mix)",
-                "duration": "224"
-            },
-            {
-                "name": "Stronger",
-                "duration": "203"
-            },
-            {
-                "name": "Everytime",
-                "duration": "230"
-            },
-            {
-                "name": "...Baby One More Time",
-                "duration": "210"
-            },
-            {
-                "name": "(You Drive Me) Crazy - The Stop Remix!",
-                "duration": "196"
-            },
-            {
-                "name": "Boys - Co-Ed Remix",
-                "duration": "224"
-            },
-            {
-                "name": "Sometimes",
-                "duration": "245"
-            },
-            {
-                "name": "Overprotected - Darkchild Remix Edit",
-                "duration": "186"
-            },
-            {
-                "name": "Lucky",
-                "duration": "205"
-            },
-            {
-                "name": "Outrageous",
-                "duration": "201"
-            },
-            {
-                "name": "I'm Not a Girl, Not Yet a Woman",
-                "duration": "231"
-            },
-            {
-                "name": "(I've Just Begun) Having My Fun - Non-Album Bonus Track",
-                "duration": "202"
-            },
-            {
-                "name": "Do Somethin'",
-                "duration": "202"
-            },
-            {
-                "name": "Toxic (Armand Van Helden Remix)",
-                "duration": "385"
-            },
-            {
-                "name": "Everytime (Hi-Bias Radio Remix)",
-                "duration": "206"
-            },
-            {
-                "name": "Breathe On Me (Jacques Lu Cont Mix)",
-                "duration": "488"
-            },
-            {
-                "name": "Outrageous (Junkie XL's Dancehall Mix)",
-                "duration": "180"
-            },
-            {
-                "name": "Chris Cox Megamix",
-                "duration": "297"
-            }
-        ]
+        "name": "Greatest Hits",
+        "artist": "Kari Peitsamo",
+        "tracks": []
     },
     {
-        "name": "the whole story",
-        "artist": "kate bush",
+        "name": "The Whole Story",
+        "artist": "Kate Bush",
         "tracks": [
             {
-                "name": "Wuthering Heights (New Vocal)",
+                "name": "Wuthering Heights",
                 "duration": "297",
                 "artist": "Kate Bush"
             },
@@ -2800,7 +2855,7 @@
         ]
     },
     {
-        "name": "to pimp a butterfly",
+        "name": "To Pimp a Butterfly",
         "artist": "kendrick lamar",
         "favorite": true,
         "tracks": [
@@ -3034,8 +3089,8 @@
                 "artist": "LCD Soundsystem"
             },
             {
-                "name": "All I Want [Explicit]",
-                "duration": "0",
+                "name": "All I Want",
+                "duration": "401",
                 "artist": "LCD Soundsystem"
             },
             {
@@ -3049,8 +3104,8 @@
                 "artist": "LCD Soundsystem"
             },
             {
-                "name": "Pow Pow [Explicit]",
-                "duration": "0",
+                "name": "Pow Pow ",
+                "duration": "503",
                 "artist": "LCD Soundsystem"
             },
             {
@@ -3066,8 +3121,8 @@
         ]
     },
     {
-        "name": "remasters",
-        "artist": "led zeppelin",
+        "name": "Remasters",
+        "artist": "Led Zeppelin",
         "favorite": true,
         "tracks": [
             {
@@ -3203,8 +3258,8 @@
         ]
     },
     {
-        "name": "the song remains the same",
-        "artist": "led zeppelin",
+        "name": "The Song Remains The sSme",
+        "artist": "Led Zeppelin",
         "favorite": true,
         "tracks": [
             {
@@ -3316,8 +3371,8 @@
         ]
     },
     {
-        "name": "mari laurila",
-        "artist": "mari laurila",
+        "name": "Mari Laurila",
+        "artist": "Mari Laurila",
         "tracks": [
             {
                 "name": "Vanha Krokotiili",
@@ -3407,8 +3462,8 @@
         ]
     },
     {
-        "name": "master of puppets",
-        "artist": "metallica",
+        "name": "Master of Puppets",
+        "artist": "Metallica",
         "favorite": true,
         "tracks": [
             {
@@ -3816,7 +3871,6 @@
             },
             {
                 "name": "Viimeinen Rock'n'Roll",
-                "duration": "0",
                 "artist": "Nuket"
             },
             {
@@ -4049,8 +4103,8 @@
         ]
     },
     {
-        "name": "sledgehammer",
-        "artist": "peter gabriel",
+        "name": "Sledgehammer",
+        "artist": "Peter Gabriel",
         "tracks": [
             {
                 "name": "Sledgehammer",
@@ -4067,8 +4121,8 @@
         ]
     },
     {
-        "name": "pink fairies",
-        "artist": "pink fairies",
+        "name": "Pink Fairies",
+        "artist": "Pink Fairies",
         "tracks": [
             {
                 "name": "The Snake",
@@ -4152,8 +4206,8 @@
         ]
     },
     {
-        "name": "only you",
-        "artist": "praise",
+        "name": "Only You",
+        "artist": "Praise",
         "tracks": [
             {
                 "name": "Only You (Laker Boy Mix Radio Edit)",
@@ -4330,13 +4384,13 @@
         ]
     },
     {
-        "name": "royal blood",
-        "artist": "royal blood",
+        "name": "Royal Blood",
+        "artist": "Royal Blood",
         "favorite": true,
         "tracks": [
             {
                 "name": "Out Of The Black",
-                "duration": "0",
+                "duration": "241",
                 "artist": "Royal Blood"
             },
             {
@@ -4387,7 +4441,7 @@
         ]
     },
     {
-        "name": "april moon",
+        "name": "April Moon",
         "artist": "sam brown",
         "tracks": [
             {
@@ -4453,8 +4507,8 @@
         ]
     },
     {
-        "name": "the best of scorpions vol 2",
-        "artist": "scorpions",
+        "name": "The Best of Scorpions vol 2",
+        "artist": "Scorpions",
         "tracks": [
             {
                 "name": "Top Of The Bill",
@@ -4499,8 +4553,8 @@
         ]
     },
     {
-        "name": "shadowplay",
-        "artist": "shadowplay",
+        "name": "Shadowplay",
+        "artist": "Shadowplay",
         "tracks": [
             {
                 "name": "Faded",
@@ -4661,7 +4715,7 @@
         "ignore": true
     },
     {
-        "name": "sunnuntaina sataa aina",
+        "name": "Sunnuntaina Sataa Aina",
         "artist": null,
         "tracks": [
             {
@@ -4689,7 +4743,7 @@
                 "name": "Kylmaa Vetta"
             },
             {
-                "artist": "Pelle Miljoona (2)",
+                "artist": "Pelle Miljoona",
                 "name": "Huutolaispojan Laulu"
             },
             {
@@ -4727,7 +4781,7 @@
                 "name": "Matkustaa"
             },
             {
-                "artist": "Antero Jakoila Recording Band, Hector (6)",
+                "artist": "Antero Jakoila Recording Band, Hector",
                 "name": "Mustasukkainen"
             },
             {
@@ -4739,7 +4793,7 @@
                 "name": "Years On The Road"
             },
             {
-                "artist": "Checkpoint (4)",
+                "artist": "Checkpoint",
                 "name": "Visions In The Dark"
             },
             {
@@ -4755,14 +4809,14 @@
                 "name": "Don't You Worry 'Bout Me"
             },
             {
-                "artist": "Jukebox (4)",
+                "artist": "Jukebox",
                 "name": "Lihavat Paivat"
             }
         ]
     },
     {
-        "name": "solitude standing",
-        "artist": "suzanne vega",
+        "name": "Solitude Standing",
+        "artist": "Suzanne Vega",
         "tracks": [
             {
                 "name": "Tom's Diner",
@@ -4813,11 +4867,6 @@
                 "name": "Wooden Horse (Caspar Hauser's Song)",
                 "duration": "309",
                 "artist": "Suzanne Vega"
-            },
-            {
-                "name": "Tom's Diner",
-                "duration": "228",
-                "artist": "Suzanne Vega"
             }
         ]
     },
@@ -4828,8 +4877,8 @@
         "ignore": true
     },
     {
-        "name": "tyranny and mutation",
-        "artist": "the blue oyster cult",
+        "name": "Tyranny and Mutation",
+        "artist": "The Blue Oyster Cult",
         "tracks": [
             {
                 "name": "The Red & The Black"
@@ -4858,8 +4907,8 @@
         ]
     },
     {
-        "name": "the best of the byrds greatest hits volume ii",
-        "artist": "the byrds",
+        "name": "The Best of the Byrds Greatest Hits volume ii",
+        "artist": "The Byrds",
         "tracks": [
             {
                 "name": "Ballad of Easy Rider",
@@ -4919,8 +4968,8 @@
         ]
     },
     {
-        "name": "the doors",
-        "artist": "the doors",
+        "name": "The Doors",
+        "artist": "The Doors",
         "favorite": true,
         "tracks": [
             {
@@ -4981,8 +5030,8 @@
         ]
     },
     {
-        "name": "rain dogs",
-        "artist": "tom waits",
+        "name": "Rain Dogs",
+        "artist": "Tom Waits",
         "favorite": true,
         "tracks": [
             {
@@ -5233,8 +5282,8 @@
         ]
     },
     {
-        "name": "igor",
-        "artist": "tyler the creator",
+        "name": "IGOR",
+        "artist": "Tyler The Creator",
         "favorite": true,
         "tracks": [
             {
@@ -5288,7 +5337,7 @@
         ]
     },
     {
-        "name": "the joshua tree",
+        "name": "The Joshua Tree",
         "artist": "u2",
         "tracks": [
             {
@@ -5349,7 +5398,7 @@
         ]
     },
     {
-        "name": "conquest",
+        "name": "Conquest",
         "artist": "Uriah Heep",
         "tracks": [
             {
@@ -5387,7 +5436,7 @@
         ]
     },
     {
-        "name": "live in moscow",
+        "name": "Live in Moscow",
         "artist": "Uriah Heep",
         "tracks": [
             {
@@ -5433,7 +5482,7 @@
         ]
     },
     {
-        "name": "look at yourself",
+        "name": "Look at Yourself",
         "artist": "Uriah Heep",
         "tracks": [
             {
@@ -5474,7 +5523,7 @@
         ]
     },
     {
-        "name": "return to fantasy",
+        "name": "Return to Fantasy",
         "artist": "Uriah Heep",
         "tracks": [
             {
@@ -5525,7 +5574,7 @@
         ]
     },
     {
-        "name": "sweet freedom",
+        "name": "Sweet Freedom",
         "artist": "Uriah Heep",
         "tracks": [
             {
@@ -5571,7 +5620,7 @@
         ]
     },
     {
-        "name": "the magicians birthday",
+        "name": "The Magicians Birthday",
         "artist": "Uriah Heep",
         "tracks": [
             {
@@ -5617,7 +5666,7 @@
         ]
     },
     {
-        "name": "very ’eavy... very ’umble",
+        "name": "Very ’eavy... very ’umble",
         "artist": "Uriah Heep",
         "tracks": [
             {
@@ -5647,7 +5696,7 @@
         ]
     },
     {
-        "name": "wonderworld",
+        "name": "Wonderworld",
         "artist": "Uriah Heep",
         "tracks": [
             {
