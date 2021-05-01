@@ -100,7 +100,7 @@ export default function Tracks({ tracks }: { tracks: ListTrack[] }) {
     const showAlbumName = width > 990
 
     return (
-        <Layout>
+        <Layout className="tracks">
             {showModal && (
                 <RequestModal
                     album={{ name: currentTrack.albumName, artist: currentTrack.albumArtist }}

@@ -135,6 +135,10 @@ a {
     flex-direction: column;
 }
 
+.app.tracks .topbar {
+    background: #0e1015;
+}
+
 .request-modal-content .top {
     display: grid;
     grid-auto-flow: column;

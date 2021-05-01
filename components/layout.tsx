@@ -1,8 +1,8 @@
-import React from 'react'
+import React, { ReactNode } from 'react'
 import Topbar from './topbar'
-const Layout = ({ children }) => {
+const Layout = ({ children, className }: { children: ReactNode; className?: string }) => {
     return (
-        <div className="app">
+        <div className={'app ' + className}>
             <Topbar />
             {children}
         </div>
