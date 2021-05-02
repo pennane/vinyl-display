@@ -6,6 +6,12 @@ import { Album, getVinyls } from '../lib/vinyls'
 
 export default function Home({ albums }: { albums: Album[] }) {
     const [openIndex, setOpenIndex] = useState(null)
+    albums = albums.sort((a, b) => {
+        if (a.artist) {
+            return a.artist.concat(a.name).localeCompare(b.artist ? b.artist.concat(b.name) : b.name)
+        }
+        return a.name.localeCompare(b.artist ? b.artist.concat(b.name) : b.name)
+    })
     return (
         <Layout>
             <div className="content">

@@ -82,6 +82,16 @@ export const getStaticProps: GetStaticProps = async ({ params }) => {
         albumName: params.albumName,
         artistName: params.artistName
     })
+
+    if (!album) {
+        return {
+            redirect: {
+                destination: '/',
+                permanent: false
+            }
+        }
+    }
+
     return {
         props: {
             album

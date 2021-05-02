@@ -1,9 +1,10 @@
-import { useLayoutEffect, useState } from 'react'
+import { useState } from 'react'
+import useIsomorphicLayoutEffect from '../lib/isomorphicLayoutEffect'
 
 const useMediaQuery = () => {
     const [screenSize, setScreenSize] = useState([0, 0])
 
-    useLayoutEffect(() => {
+    useIsomorphicLayoutEffect(() => {
         function updateScreenSize() {
             setScreenSize([window.innerWidth, window.innerHeight])
         }

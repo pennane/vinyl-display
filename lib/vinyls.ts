@@ -1,5 +1,4 @@
 import fs from 'fs/promises'
-import fsSync from 'fs'
 
 export type Track = {
     name: string
@@ -16,23 +15,14 @@ export type Album = {
     favorite?: boolean
 }
 
-export async function getVinyls() {
+export async function getVinyls(): Promise<Album[]> {
     const raw = await fs.readFile('./data/albums.json', { encoding: 'utf8' })
     let albums: Album[] = JSON.parse(raw)
-
-    albums = albums.sort((a, b) => {
-        if (a.artist) {
-            return a.artist.concat(a.name).localeCompare(b.artist ? b.artist.concat(b.name) : b.name)
-        }
-        return a.name.localeCompare(b.artist ? b.artist.concat(b.name) : b.name)
-    })
-
     return albums
 }
 
 export async function getAllVinylIds() {
-    const raw = await fs.readFile('./data/albums.json', { encoding: 'utf8' })
-    let albums: Album[] = JSON.parse(raw)
+    let albums = await getVinyls()
     return albums.map((album) => {
         return {
             params: {
@@ -61,15 +51,14 @@ export async function getVinylById({
     artistName,
     albumName
 }: {
-    artistName?: string | string[]
-    albumName: string | string[]
+    artistName?: string
+    albumName: string
 }): Promise<Album | null> {
     const albums = await getVinyls()
-    let album: Album = artistName
-        ? albums.find((a) => a.artist && a.artist.toLowerCase() === artistName && a.name.toLowerCase() === albumName)
-        : albums.find((a) => !a.artist && a.name.toLowerCase() === albumName)
-
-    if (!album) return null
-
-    return album
+    if (artistName) {
+        return albums.find(
+            (a) => a.artist && a.artist.toLowerCase() === artistName && a.name.toLowerCase() === albumName
+        )
+    }
+    return albums.find((a) => !a.artist && a.name.toLowerCase() === albumName)
 }

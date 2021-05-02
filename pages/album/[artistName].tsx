@@ -78,6 +78,15 @@ export const getStaticPaths: GetStaticPaths = async () => {
 export const getStaticProps: GetStaticProps = async ({ params }) => {
     if (Array.isArray(params.artistName)) params.artistName = params.artistName[0]
     const album = await getVinylById({ albumName: params.artistName })
+    if (!album) {
+        return {
+            redirect: {
+                destination: '/',
+                permanent: false
+            }
+        }
+    }
+
     return {
         props: {
             album
