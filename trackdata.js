@@ -1,7 +1,9 @@
+const path = require('path')
+require('dotenv').config(path.resolve(process.cwd(), '.env.local'))
 const axios = require('axios')
 const fs = require('fs/promises')
 const stringSimilarity = require('string-similarity')
-const apiKey = '98f4d7cfa5d8400d354d735689b9944b'
+const apiKey = process.env.LASTFM_ID
 
 async function getVinyls() {
     const albums = await JSON.parse(await fs.readFile('./data/albums.json', 'utf8'))
