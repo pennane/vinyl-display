@@ -11,7 +11,7 @@ const handler = async (req, res) => {
     }
     try {
         await axios.post(
-            'http://46.101.114.132:3010/api/request',
+            `${process.env.GATEWAY_URL}/api/request`,
             {
                 request: {
                     type: 'song',
