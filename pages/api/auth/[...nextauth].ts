@@ -9,8 +9,5 @@ export default NextAuth({
             scope: 'identify guilds email'
         })
     ],
-    callbacks: {},
-    jwt: {
-        signingKey: process.env.JWT_SIGNING_PRIVATE_KEY
-    }
+    callbacks: {}
 })

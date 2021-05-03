@@ -27,8 +27,13 @@ const handler = async (req, res) => {
             }
         )
     } catch (error) {
-        console.log(error.status.code)
-        console.log(error.status)
+        if (error.response) {
+            console.log(error.response.data)
+            console.log(error.response.status)
+            console.log(error.response.headers)
+        } else {
+            console.log(error)
+        }
         res.status(503)
         res.end()
         return
