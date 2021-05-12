@@ -101,7 +101,16 @@ export default function Tracks({ tracks }: { tracks: ListTrack[] }) {
             break
 
         case 'artist':
-            tracks.sort((a, b) => (a.artist ? a.artist.localeCompare(b.artist) : -1))
+            tracks.sort((a, b) => {
+                if (!b.artist && !b.albumArtist) {
+                    return 1
+                } else if (!a.artist && a.albumArtist) {
+                    return a.albumArtist.localeCompare(b.artist || b.albumArtist)
+                } else if (a.artist) {
+                    return a.artist.localeCompare(b.artist || b.albumArtist)
+                }
+                return -1
+            })
 
             break
         case 'name':

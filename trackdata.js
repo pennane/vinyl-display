@@ -1,5 +1,5 @@
 const path = require('path')
-require('dotenv').config(path.resolve(process.cwd(), '.env.local'))
+require('dotenv').config()
 const axios = require('axios')
 const fs = require('fs/promises')
 const stringSimilarity = require('string-similarity')
