@@ -26,7 +26,7 @@ const RequestModal = ({
     const [customMessage, setCustomMessage] = useState<string>('')
     const [error, setError] = useState('')
 
-    const handleRequest = async ({ name, artist, album, iteration = 0 }) => {
+    const handleRequest = async ({ name, artist, album, albumArtist, iteration = 0 }) => {
         if (!session || handling) return
         setHandling(true)
         setCustomMessage('')
@@ -34,6 +34,7 @@ const RequestModal = ({
             let requestObject = {
                 name,
                 artist,
+                albumArtist,
                 album,
                 nickname: useNickname,
                 message: customMessage.length > 1 ? customMessage : undefined
@@ -48,7 +49,7 @@ const RequestModal = ({
 
             if (e.response?.status === 504) {
                 setHandling(false)
-                handleRequest({ name, artist, album, iteration: iteration + 1 })
+                handleRequest({ name, artist, album, albumArtist, iteration: iteration + 1 })
                 return
             }
             if (e.response?.status === 429) {
@@ -134,7 +135,8 @@ const RequestModal = ({
                                 handleRequest({
                                     name: track.name,
                                     album: album.name,
-                                    artist: track.artist || album.artist
+                                    artist: track.artist,
+                                    albumArtist: album.artist
                                 })
                             }
                         >

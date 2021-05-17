@@ -17,6 +17,7 @@ const handler = async (req, res) => {
                     type: 'song',
                     name: data.name,
                     artist: data.artist,
+                    albumArtist: data.albumArtist,
                     album: data.album,
                     nickname: data.nickname ? session.user.name : undefined,
                     message: data.message?.length > 1 && data.message?.length < 200 ? data.message : undefined
