@@ -1,5 +1,122 @@
 [
     {
+        "name": "Astroworld",
+        "artist": "Travis Scott",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Stargazing",
+                "duration": "271"
+            },
+            {
+                "name": "Carousel",
+                "duration": "180"
+            },
+            {
+                "name": "Sicko Mode",
+                "duration": "313"
+            },
+            {
+                "name": "R.I.P Screw",
+                "duration": "186"
+            },
+            {
+                "name": "Stop Trying To Be God",
+                "duration": "338"
+            },
+            {
+                "name": "No Bystanders",
+                "duration": "218"
+            },
+            {
+                "name": "Skeletons",
+                "duration": "146"
+            },
+            {
+                "name": "Wake Up",
+                "duration": "232"
+            },
+            {
+                "name": "5% Tint",
+                "duration": "196"
+            },
+            {
+                "name": "NC-17",
+                "duration": "157"
+            },
+            {
+                "name": "Astrothunder",
+                "duration": "143"
+            },
+            {
+                "name": "Yosemite",
+                "duration": "150"
+            },
+            {
+                "name": "Can't Say",
+                "duration": "198"
+            },
+            {
+                "name": "Who? What!",
+                "duration": "177"
+            },
+            {
+                "name": "Butterfly Effect",
+                "duration": "191"
+            },
+            {
+                "name": "Houstonfornication",
+                "duration": "218"
+            },
+            {
+                "name": "Coffee Bean",
+                "duration": "209"
+            }
+        ]
+    },
+    {
+        "name": "KIDS SEE GHOSTS",
+        "artist": "KIDS SEE GHOSTS",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Feel the Love",
+                "duration": 165,
+                "artist": "Kids See Ghosts"
+            },
+            {
+                "name": "Fire",
+                "duration": 140,
+                "artist": "Kids See Ghosts"
+            },
+            {
+                "name": "4th Dimension",
+                "duration": 153,
+                "artist": "Kids See Ghosts"
+            },
+            {
+                "name": "Freeee (Ghost Town Pt. 2)",
+                "duration": 207,
+                "artist": "Kids See Ghosts"
+            },
+            {
+                "name": "Reborn",
+                "duration": 325,
+                "artist": "Kids See Ghosts"
+            },
+            {
+                "name": "Kids See Ghosts",
+                "duration": 245,
+                "artist": "Kids See Ghosts"
+            },
+            {
+                "name": "Cudi Montage",
+                "duration": 197,
+                "artist": "Kids See Ghosts"
+            }
+        ]
+    },
+    {
         "name": "Luulosairas",
         "artist": "Wigwam",
         "tracks": [
@@ -16,6 +133,7 @@
     {
         "name": "Led Zeppelin III",
         "artist": "Led Zeppelin",
+        "favorite": true,
         "tracks": [
             {
                 "name": "Immigrant Song",
