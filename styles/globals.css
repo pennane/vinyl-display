@@ -414,7 +414,7 @@ img {
     align-items: center;
     gap: 0.5em;
     justify-content: flex-end;
-    margin: 0.18em 0.4em;
+    /* margin: 0.18em 0.4em; */
 }
 
 .sign-modify {
@@ -425,13 +425,14 @@ img {
 nav {
     display: flex;
     align-items: baseline;
+    row-gap: 0.4em;
+    column-gap: 0.7em;
 }
 
 .nav-link {
     color: #95f4b7;
     border: 1px solid #95f4b7;
     padding: 0.25em 0.5em;
-    margin: 0.2em 0.4em;
     border-radius: 6px;
     font-weight: 400;
     text-align: center;
@@ -451,7 +452,6 @@ nav {
     all: unset;
     background-color: #95f4b7;
     padding: 0.25em 0.5em;
-    margin: 0.2em 0.4em;
     border-radius: 6px;
     font-weight: 400;
     text-align: center;
@@ -466,6 +466,7 @@ nav {
     grid-auto-flow: row;
     right: 0;
     top: 0;
+    gap: 0.4em;
 }
 
 .topbar {
@@ -476,6 +477,8 @@ nav {
     align-items: flex-start;
     position: sticky;
     top: 0;
+    gap: 0.4em;
+    padding: 0.25em 0.5em;
 }
 
 .loading {
@@ -591,6 +594,10 @@ td.list-track-duration {
 }
 
 @media screen and (max-width: 550px) {
+    .user-image {
+        display: none;
+    }
+
     td.list-track-name {
         max-width: 200px;
     }
@@ -650,6 +657,9 @@ td.list-track-duration {
         gap: 1.2em;
         margin: 0.5em;
         margin-top: 1.5em;
+    }
+    nav {
+        flex-wrap: wrap;
     }
 }
 

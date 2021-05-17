@@ -4811,7 +4811,7 @@
     {
         "name": "sound effects death and horror",
         "artist": null,
-        "favorite": true,
+        "favorite": false,
         "tracks": [],
         "ignore": true
     },

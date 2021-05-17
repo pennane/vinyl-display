@@ -1,5 +1,6 @@
 import axios from 'axios'
 import { useSession } from 'next-auth/client'
+import { useToasts } from 'react-toast-notifications'
 import { useState } from 'react'
 import { durationToReadable } from '../lib/utils'
 import { Album, Track } from '../lib/vinyls'
@@ -19,12 +20,13 @@ const RequestModal = ({
     track: Track
     setShowModal: any
 }) => {
+    const { addToast } = useToasts()
+
     const [session, loading] = useSession()
     const [handling, setHandling] = useState(false)
     const [open, setOpen] = useState(true)
     const [useNickname, setUseNickname] = useState<boolean>(false)
     const [customMessage, setCustomMessage] = useState<string>('')
-    const [error, setError] = useState('')
 
     const handleRequest = async ({ name, artist, album, albumArtist, iteration = 0 }) => {
         if (!session || handling) return
@@ -54,36 +56,31 @@ const RequestModal = ({
             }
             if (e.response?.status === 429) {
                 setHandling(false)
-                handleError()
+                addToast('Voit pyytää 3 kappaletta puolessa tunnissa kahden minuutin välein.', {
+                    appearance: 'error'
+                })
                 return
             }
+            addToast(e.message || e, { appearance: 'error' })
+            setHandling(false)
+            close()
+            return
         }
+
+        addToast('Pyyntö lähetetty', { appearance: 'success', autoDismiss: true })
         setHandling(false)
         close()
-    }
-
-    const handleError = () => {
-        setError('Voit pyytää vain 3 kappaletta puolessa tunnissa kahden minuutin välein.')
-        setTimeout(() => {
-            setError('')
-        }, 8000)
     }
 
     const close = () => {
         setOpen(false)
         setShowModal(false)
-        setError('')
         setHandling(false)
     }
 
     if (!open) return null
     return (
         <div className="request-modal">
-            {error && (
-                <div className="request-modal-error">
-                    <span>{error}</span>
-                </div>
-            )}
             <div className="request-modal-content">
                 <div className="top">
                     <h3>Musiikkipyyntö</h3>

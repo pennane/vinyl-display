@@ -4,7 +4,8 @@ import ratelimit from '../../utils/ratelimit'
 const handler = async (req, res) => {
     const session = req.session
     const data = req.body
-    if (!data.name || !data.artist || !session.user.name) {
+    if (!data.name || !data.albumArtist || !session.user.name) {
+        console.log(data, session)
         res.status(400)
         res.end()
         return
