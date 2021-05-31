@@ -1,5 +1,554 @@
 [
     {
+        "name": "Scenery",
+        "artist": "Ryo Fukui",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "It Could Happen To You",
+                "duration": "256",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "I Want To Talk About You",
+                "duration": "392",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Early Summer",
+                "duration": "639",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Willow Weep For Me",
+                "duration": "466",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Autumn Leaves",
+                "duration": "390",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Scenery",
+                "duration": "231",
+                "artist": "Ryo Fukui"
+            }
+        ]
+    },
+    {
+        "name": "A Letter From Slowboat",
+        "artist": "Ryo Fukui",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Sonora",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Old Country",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Stella By Starlight",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Chasin' The Bird",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Soultrane",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Speak Low",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Nobody Knows The Trouble I've Seen",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Be My Love",
+                "artist": "Ryo Fukui"
+            }
+        ]
+    },
+    {
+        "name": "Mellow Dream",
+        "artist": "Ryo Fukui",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Mellow Dream",
+                "duration": "588",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "My Foolish Heart",
+                "duration": "414",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Baron Potato Blues",
+                "duration": "422",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "What's New",
+                "duration": "355",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "Horizon",
+                "duration": "567",
+                "artist": "Ryo Fukui"
+            },
+            {
+                "name": "My Funny Valentine",
+                "duration": "196",
+                "artist": "Ryo Fukui"
+            }
+        ]
+    },
+    {
+        "name": "Funky Stuff",
+        "artist": "Soul Media",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Painted Paradise",
+                "artist": "Soul Media"
+            },
+            {
+                "name": "Funky Motion",
+                "artist": "Soul Media"
+            },
+            {
+                "name": "Breeze",
+                "artist": "Soul Media"
+            },
+            {
+                "name": "Scratch",
+                "artist": "Soul Media"
+            },
+            {
+                "name": "Funky Stuff",
+                "artist": "Soul Media"
+            },
+            {
+                "name": "One For Jiro",
+                "artist": "Soul Media"
+            },
+            {
+                "name": "Gentle Wave",
+                "artist": "Soul Media"
+            },
+            {
+                "name": "Four Up",
+                "artist": "Soul Media"
+            }
+        ]
+    },
+    {
+        "name": "LCD Soundsystem",
+        "artist": "LCD Soundsystem",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Daft Punk Is Playing at My House",
+                "duration": "201",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Too Much Love",
+                "duration": "342",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Tribulations",
+                "duration": "299",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Movement",
+                "duration": "184",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Never As Tired As When I'm Waking Up",
+                "duration": "289",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "On Repeat",
+                "duration": "481",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Thrills",
+                "duration": "222",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Disco Infiltrator",
+                "duration": "296",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Great Release",
+                "duration": "395",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Losing My Edge",
+                "duration": "473",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Beat Connection",
+                "duration": "487",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Give It Up",
+                "duration": "235",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Tired",
+                "duration": "214",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Yeah (Crass Version)",
+                "duration": "561",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Yeah (Pretentious version)",
+                "duration": "666",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Yr City's a Sucker (full version)",
+                "duration": "564",
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Daft Punk Is Playing At My House (Soulwax Shibuya Mix)",
+                "duration": "393",
+                "artist": "LCD Soundsystem"
+            }
+        ]
+    },
+    {
+        "name": "Insomniac",
+        "artist": "Green Day",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Armatage Shanks",
+                "duration": "136",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Brat",
+                "duration": "103",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Stuck With Me",
+                "duration": "135",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Geek Stink Breath",
+                "duration": "135",
+                "artist": "Green Day"
+            },
+            {
+                "name": "No Pride",
+                "duration": "139",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Bab's Uvula Who?",
+                "duration": "128",
+                "artist": "Green Day"
+            },
+            {
+                "name": "86",
+                "duration": "167",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Panic Song",
+                "duration": "215",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Stuart and the Ave.",
+                "duration": "123",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Brain Stew",
+                "duration": "192",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Jaded",
+                "duration": "90",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Westbound Sign",
+                "duration": "133",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Tight Wad Hill",
+                "duration": "121",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Walking Contradiction",
+                "duration": "151",
+                "artist": "Green Day"
+            }
+        ]
+    },
+    {
+        "name": "Eivat Enkelitkaan Ilman Siipia Lenna",
+        "artist": "Maustetytot",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Eivät enkelitkään ilman siipiä lennä",
+                "duration": "195",
+                "artist": "Maustetytöt"
+            },
+            {
+                "name": "Ne tulivat isäni maalle",
+                "duration": "166",
+                "artist": "Maustetytöt"
+            },
+            {
+                "name": "Taksilla Vaalaan",
+                "duration": "212",
+                "artist": "Maustetytöt"
+            },
+            {
+                "name": "Syntynyt suruun ja puettu pettymyksin",
+                "duration": "233",
+                "artist": "Maustetytöt"
+            },
+            {
+                "name": "Jos jäisin Onnibussin alle",
+                "duration": "250",
+                "artist": "Maustetytöt"
+            },
+            {
+                "name": "Jos mulla ei ois sua, mulla ei ois mitään",
+                "duration": "236",
+                "artist": "Maustetytöt"
+            },
+            {
+                "name": "Äiti älä huoli",
+                "duration": "207",
+                "artist": "Maustetytöt"
+            },
+            {
+                "name": "Tee se itse",
+                "duration": "209",
+                "artist": "Maustetytöt"
+            },
+            {
+                "name": "Jos vain pääsisin pääsi sisälle",
+                "duration": "211",
+                "artist": "Maustetytöt"
+            },
+            {
+                "name": "Vuoden pimein yö",
+                "duration": "204",
+                "artist": "Maustetytöt"
+            }
+        ]
+    },
+    {
+        "name": "Toto IV",
+        "artist": "Toto",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Rosanna",
+                "duration": "330",
+                "artist": "Toto"
+            },
+            {
+                "name": "Make Believe",
+                "duration": "223",
+                "artist": "Toto"
+            },
+            {
+                "name": "I Won't Hold You Back",
+                "duration": "296",
+                "artist": "Toto"
+            },
+            {
+                "name": "Good for You",
+                "duration": "198",
+                "artist": "Toto"
+            },
+            {
+                "name": "It's a Feeling",
+                "duration": "186",
+                "artist": "Toto"
+            },
+            {
+                "name": "Afraid of Love",
+                "duration": "232",
+                "artist": "Toto"
+            },
+            {
+                "name": "Lovers in the Night",
+                "duration": "267",
+                "artist": "Toto"
+            },
+            {
+                "name": "We Made It",
+                "duration": "236",
+                "artist": "Toto"
+            },
+            {
+                "name": "Waiting for Your Love",
+                "duration": "253",
+                "artist": "Toto"
+            },
+            {
+                "name": "Africa",
+                "duration": "263",
+                "artist": "Toto"
+            }
+        ]
+    },
+    {
+        "name": "The Dark Side Of The Moon",
+        "artist": "Pink Floyd",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Speak To Me",
+                "artist": "Pink Floyd"
+            },
+            {
+                "name": "Breathe",
+                "artist": "Pink Floyd"
+            },
+            {
+                "name": "On The Run",
+                "artist": "Pink Floyd"
+            },
+            {
+                "name": "Time",
+                "artist": "Pink Floyd"
+            },
+            {
+                "name": "The Great Gig In The Sky",
+                "artist": "Pink Floyd"
+            },
+            {
+                "name": "Money",
+                "artist": "Pink Floyd"
+            },
+            {
+                "name": "Us And Them",
+                "artist": "Pink Floyd"
+            },
+            {
+                "name": "Any Colour You Like",
+                "artist": "Pink Floyd"
+            },
+            {
+                "name": "Brain Damage",
+                "artist": "Pink Floyd"
+            },
+            {
+                "name": "Eclipse",
+                "artist": "Pink Floyd"
+            }
+        ]
+    },
+    {
+        "name": "Good Kid Maad City",
+        "artist": "Kendrick Lamar",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Sherane a.k.a Master Splinter’s Daughter",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "Bitch, Don’t Kill My Vibe",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "Backseat Freestyle",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "The Art Of Peer Pressure",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "Money Trees",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "Poetic Justice",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "Good Kid",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "M.A.A.d City",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "Swimming Pools (Drank) (Extended Version)",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "Sing About Me, I'm Dying Of Thirst",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "Real",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "Compton",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "The Recipe",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "Black Boy Fly",
+                "artist": "Kendick Lamar"
+            },
+            {
+                "name": "Now Or Never",
+                "artist": "Kendick Lamar"
+            }
+        ]
+    },
+    {
         "name": "Astroworld",
         "artist": "Travis Scott",
         "favorite": true,
@@ -1033,7 +1582,7 @@
     {
         "name": "Nelja vuodenaikaa",
         "artist": "Antonio Vivaldi",
-        "favorite": true,
+        "favorite": false,
         "tracks": [],
         "ignore": true
     },
@@ -1602,10 +2151,10 @@
     {
         "name": "Pienia sievia sienia",
         "artist": "Don Huonot",
-        "favorite": true,
+        "favorite": false,
         "tracks": [
             {
-                "name": "Pienia sievia sienia"
+                "name": "Pieniä sieviä sieniä"
             },
             {
                 "name": "Manaajagerin kuolema"
@@ -1885,7 +2434,7 @@
     {
         "name": "Wild Frontier",
         "artist": "Gary Moore",
-        "favorite": true,
+        "favorite": false,
         "tracks": [
             {
                 "name": "Over the Hills and Far Away",
