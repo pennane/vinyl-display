@@ -1,5 +1,238 @@
 [
     {
+        "name": "Dookie",
+        "artist": "Green Day",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Burnout",
+                "duration": "127",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Having a Blast",
+                "duration": "164",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Chump",
+                "duration": "174",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Longview",
+                "duration": "217",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Welcome to Paradise",
+                "duration": "224",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Pulling Teeth",
+                "duration": "150",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Basket Case",
+                "duration": "181",
+                "artist": "Green Day"
+            },
+            {
+                "name": "She",
+                "duration": "134",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Sassafras Roots",
+                "duration": "157",
+                "artist": "Green Day"
+            },
+            {
+                "name": "When I Come Around",
+                "duration": "178",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Coming Clean",
+                "duration": "95",
+                "artist": "Green Day"
+            },
+            {
+                "name": "Emenius Sleepus",
+                "duration": "103",
+                "artist": "Green Day"
+            },
+            {
+                "name": "In the End",
+                "duration": "106",
+                "artist": "Green Day"
+            },
+            {
+                "name": "F.O.D.",
+                "duration": "248",
+                "artist": "Green Day"
+            },
+            {
+                "name": "All by Myself",
+                "duration": "98",
+                "artist": "Green Day"
+            }
+        ]
+    },
+    {
+        "name": "Forever Changes",
+        "artist": "Love",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Alone Again Or",
+                "duration": "195",
+                "artist": "Love"
+            },
+            {
+                "name": "A House Is Not a Motel",
+                "duration": "205",
+                "artist": "Love"
+            },
+            {
+                "name": "Andmoreagain",
+                "duration": "195",
+                "artist": "Love"
+            },
+            {
+                "name": "The Daily Planet",
+                "duration": "205",
+                "artist": "Love"
+            },
+            {
+                "name": "Old Man",
+                "duration": "177",
+                "artist": "Love"
+            },
+            {
+                "name": "The Red Telephone",
+                "duration": "285",
+                "artist": "Love"
+            },
+            {
+                "name": "Maybe the People Would Be the Times or Between Clark and Hilldale",
+                "duration": "210",
+                "artist": "Love"
+            },
+            {
+                "name": "Live and Let Live",
+                "duration": "324",
+                "artist": "Love"
+            },
+            {
+                "name": "The Good Humor Man He Sees Everything Like This",
+                "duration": "180",
+                "artist": "Love"
+            },
+            {
+                "name": "Bummer in the Summer",
+                "duration": "140",
+                "artist": "Love"
+            },
+            {
+                "name": "You Set the Scene",
+                "duration": "409",
+                "artist": "Love"
+            }
+        ]
+    },
+    {
+        "name": "Led Zeppelin IV",
+        "artist": "Led Zeppelin",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Black Dog",
+                "duration": "295",
+                "artist": "Led Zeppelin"
+            },
+            {
+                "name": "Rock and Roll",
+                "duration": "220",
+                "artist": "Led Zeppelin"
+            },
+            {
+                "name": "The Battle of Evermore",
+                "duration": "338",
+                "artist": "Led Zeppelin"
+            },
+            {
+                "name": "Stairway to Heaven",
+                "duration": "475",
+                "artist": "Led Zeppelin"
+            },
+            {
+                "name": "Misty Mountain Hop",
+                "duration": "279",
+                "artist": "Led Zeppelin"
+            },
+            {
+                "name": "Four Sticks",
+                "duration": "289",
+                "artist": "Led Zeppelin"
+            },
+            {
+                "name": "Going to California",
+                "duration": "216",
+                "artist": "Led Zeppelin"
+            },
+            {
+                "name": "When the Levee Breaks",
+                "duration": "428",
+                "artist": "Led Zeppelin"
+            }
+        ]
+    },
+    {
+        "name": "Suosituimmat",
+        "artist": "MA Numminen",
+        "tracks": [
+            {
+                "name": "Hevoset Ja Minä"
+            },
+            {
+                "name": "Nuoren Aviomiehen On Syytä Tietää"
+            },
+            {
+                "name": "Haluan Eronneen Rouvan"
+            },
+            {
+                "name": "Naiseni Kanssa Edeskuntatalon Puistossa"
+            },
+            {
+                "name": "Minä Ja Vakituiseni"
+            },
+            {
+                "name": "Jenkka Hevosen Puhdistamisesta"
+            },
+            {
+                "name": "Gramofoni"
+            },
+            {
+                "name": "Kotiharjun Päällä"
+            },
+            {
+                "name": "Missä Yösi Vietitkään"
+            },
+            {
+                "name": "Kissa Vieköön"
+            },
+            {
+                "name": "Jatzi"
+            },
+            {
+                "name": "Helga-Neiti Kylvyssä"
+            }
+        ]
+    },
+    {
         "name": "Scenery",
         "artist": "Ryo Fukui",
         "favorite": true,
