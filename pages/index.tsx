@@ -18,15 +18,17 @@ export default function Home({ albums }: { albums: Album[] }) {
                 <main>
                     <div className="albums">
                         {albums &&
-                            albums.map((album, i) => (
-                                <Vinyl
-                                    index={i}
-                                    openIndex={openIndex}
-                                    setOpenIndex={setOpenIndex}
-                                    key={album.artist ? album.artist + ' - ' + album.name : album.name}
-                                    album={album}
-                                />
-                            ))}
+                            albums
+                                // .filter((album) => (album as any).reduced)
+                                .map((album, i) => (
+                                    <Vinyl
+                                        index={i}
+                                        openIndex={openIndex}
+                                        setOpenIndex={setOpenIndex}
+                                        key={album.artist ? album.artist + ' - ' + album.name : album.name}
+                                        album={album}
+                                    />
+                                ))}
                     </div>
                 </main>
             </div>

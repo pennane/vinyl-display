@@ -1,5 +1,209 @@
 [
     {
+        "name": "Cat",
+        "artist": "Hiroshi Suzuki",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Shrimp Dance"
+            },
+            {
+                "name": "Kuro To Shiro"
+            },
+            {
+                "name": "Walk Tall"
+            },
+            {
+                "name": "Cat"
+            },
+            {
+                "name": "Romance"
+            }
+        ]
+    },
+    {
+        "name": "In Rainbows",
+        "artist": "Radiohead",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "15 Step",
+                "duration": 237,
+                "artist": "Radiohead"
+            },
+            {
+                "name": "Bodysnatchers",
+                "duration": 242,
+                "artist": "Radiohead"
+            },
+            {
+                "name": "Nude",
+                "duration": 283,
+                "artist": "Radiohead"
+            },
+            {
+                "name": "Weird Fishes/Arpeggi",
+                "duration": 318,
+                "artist": "Radiohead"
+            },
+            {
+                "name": "All I Need",
+                "duration": 229,
+                "artist": "Radiohead"
+            },
+            {
+                "name": "Faust Arp",
+                "duration": 130,
+                "artist": "Radiohead"
+            },
+            {
+                "name": "Reckoner",
+                "duration": 374,
+                "artist": "Radiohead"
+            },
+            {
+                "name": "House of Cards",
+                "duration": 328,
+                "artist": "Radiohead"
+            },
+            {
+                "name": "Jigsaw Falling Into Place",
+                "duration": 249,
+                "artist": "Radiohead"
+            },
+            {
+                "name": "Videotape",
+                "duration": 280,
+                "artist": "Radiohead"
+            }
+        ]
+    },
+    {
+        "name": "Sound of Silver",
+        "artist": "LCD Soundsystem",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "Get Innocuous!",
+                "duration": 431,
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Time to Get Away",
+                "duration": 251,
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "North American Scum",
+                "duration": 325,
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Someone Great",
+                "duration": 385,
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "All My Friends",
+                "duration": 462,
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Us v Them",
+                "duration": 509,
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Watch the Tapes",
+                "duration": 235,
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "Sound of Silver",
+                "duration": 427,
+                "artist": "LCD Soundsystem"
+            },
+            {
+                "name": "New York, I Love You But You're Bringing Me Down",
+                "duration": 335,
+                "artist": "LCD Soundsystem"
+            }
+        ]
+    },
+    {
+        "name": "In the court of the crimson king",
+        "artist": "King Crimson",
+        "favorite": true,
+        "tracks": [
+            {
+                "name": "21st Century Schizoid Man (including Mirrors)",
+                "duration": 412,
+                "artist": "King Crimson"
+            },
+            {
+                "name": "I Talk to the Wind",
+                "duration": 340,
+                "artist": "King Crimson"
+            },
+            {
+                "name": "Epitaph (including March for No Reason and Tomorrow and Tomorrow)",
+                "duration": 527,
+                "artist": "King Crimson"
+            },
+            {
+                "name": "Moonchild (including The Dream and the Illusion)",
+                "duration": 729,
+                "artist": "King Crimson"
+            },
+            {
+                "name": "The Court of the Crimson King including The Return of the Fire Witch and The Dance of the Puppets",
+                "duration": 562,
+                "artist": "King Crimson"
+            }
+        ]
+    },
+    {
+        "name": "Giant Steps",
+        "artist": "John Coltrane",
+        "tracks": [
+            {
+                "name": "Giant Steps",
+                "duration": 283,
+                "artist": "John Coltrane"
+            },
+            {
+                "name": "Cousin Mary",
+                "duration": 349,
+                "artist": "John Coltrane"
+            },
+            {
+                "name": "Countdown",
+                "duration": 141,
+                "artist": "John Coltrane"
+            },
+            {
+                "name": "Spiral",
+                "duration": 357,
+                "artist": "John Coltrane"
+            },
+            {
+                "name": "Syeeda's Song Flute",
+                "duration": 420,
+                "artist": "John Coltrane"
+            },
+            {
+                "name": "Naima",
+                "duration": 324,
+                "artist": "John Coltrane"
+            },
+            {
+                "name": "Mr. P.C.",
+                "duration": 418,
+                "artist": "John Coltrane"
+            }
+        ]
+    },
+    {
         "name": "Dookie",
         "artist": "Green Day",
         "favorite": true,
@@ -84,6 +288,7 @@
     {
         "name": "Forever Changes",
         "artist": "Love",
+        "reduced": true,
         "favorite": true,
         "tracks": [
             {
@@ -146,6 +351,7 @@
     {
         "name": "Led Zeppelin IV",
         "artist": "Led Zeppelin",
+        "reduced": true,
         "favorite": true,
         "tracks": [
             {
@@ -235,6 +441,7 @@
     {
         "name": "Scenery",
         "artist": "Ryo Fukui",
+        "reduced": true,
         "favorite": true,
         "tracks": [
             {
@@ -348,6 +555,7 @@
     {
         "name": "Funky Stuff",
         "artist": "Soul Media",
+        "reduced": true,
         "favorite": true,
         "tracks": [
             {
@@ -387,6 +595,7 @@
     {
         "name": "LCD Soundsystem",
         "artist": "LCD Soundsystem",
+        "reduced": true,
         "favorite": true,
         "tracks": [
             {
@@ -785,6 +994,7 @@
         "name": "Astroworld",
         "artist": "Travis Scott",
         "favorite": true,
+        "reduced": true,
         "tracks": [
             {
                 "name": "Stargazing",
@@ -859,6 +1069,7 @@
     {
         "name": "KIDS SEE GHOSTS",
         "artist": "KIDS SEE GHOSTS",
+        "reduced": true,
         "favorite": true,
         "tracks": [
             {
@@ -901,6 +1112,7 @@
     {
         "name": "Luulosairas",
         "artist": "Wigwam",
+        "reduced": true,
         "favorite": true,
         "tracks": [
             {
@@ -916,6 +1128,7 @@
     {
         "name": "Led Zeppelin III",
         "artist": "Led Zeppelin",
+        "reduced": true,
         "favorite": true,
         "tracks": [
             {
@@ -994,7 +1207,7 @@
     {
         "name": "Oceans of fantasy",
         "artist": "Boney M.",
-        "favorite": true,
+        "favorite": false,
         "tracks": [
             {
                 "name": "Rivers Of Babylon - Single Version",
@@ -1138,7 +1351,7 @@
     {
         "name": "sorry, i'm a lady : yes sir, i can boogie",
         "artist": "Baccara",
-        "favorite": true,
+        "favorite": false,
         "tracks": [
             {
                 "name": "Yes Sir, I can Boogie"
@@ -1454,6 +1667,7 @@
         "name": "Hard n' Horny",
         "artist": "Wigwam",
         "favorite": true,
+        "reduced": true,
         "tracks": [
             {
                 "name": "633 Jesu fåglar",
@@ -1956,6 +2170,7 @@
         "name": "Discovery",
         "artist": "Daft Punk",
         "favorite": true,
+        "reduced": true,
         "tracks": [
             {
                 "name": "One More Time",
@@ -2105,6 +2320,7 @@
         "name": "Greatest Hits",
         "artist": "Dave Brubeck",
         "favorite": true,
+        "reduced": true,
         "tracks": [
             {
                 "name": "Take Five",
@@ -2187,7 +2403,7 @@
     {
         "name": "changesbowie",
         "artist": "david bowie",
-        "favorite": true,
+        "favorite": false,
         "tracks": [
             {
                 "name": "Space Oddity",
@@ -2949,6 +3165,7 @@
         "name": "head hunters",
         "artist": "herbie hancock",
         "favorite": true,
+        "reduced": true,
         "tracks": [
             {
                 "name": "Chameleon",
@@ -2974,6 +3191,7 @@
     },
     {
         "name": "Hotline Miami Soundtrack",
+        "reduced": true,
         "artist": null,
         "favorite": true,
         "tracks": [
@@ -3173,6 +3391,7 @@
         "name": "kun suomi putos puusta",
         "artist": "ismo alanko",
         "favorite": true,
+        "reduced": true,
         "tracks": [
             {
                 "name": "Kun Suomi Putos Puusta",
@@ -3851,6 +4070,7 @@
         "name": "To Pimp a Butterfly",
         "artist": "kendrick lamar",
         "favorite": true,
+        "reduced": true,
         "tracks": [
             {
                 "name": "Wesley's Theory",
@@ -4064,6 +4284,7 @@
     {
         "name": "this is happening",
         "artist": "lcd soundsystem",
+        "reduced": true,
         "favorite": true,
         "tracks": [
             {
@@ -4458,6 +4679,7 @@
         "name": "Master of Puppets",
         "artist": "Metallica",
         "favorite": true,
+        "reduced": true,
         "tracks": [
             {
                 "name": "Battery",
@@ -6026,6 +6248,7 @@
         "name": "Rain Dogs",
         "artist": "Tom Waits",
         "favorite": true,
+        "reduced": true,
         "tracks": [
             {
                 "name": "Singapore",
@@ -6278,6 +6501,7 @@
         "name": "IGOR",
         "artist": "Tyler The Creator",
         "favorite": true,
+        "reduced": true,
         "tracks": [
             {
                 "name": "Igor's Theme",
@@ -6743,6 +6967,7 @@
         "name": "Stella",
         "artist": "Yello",
         "favorite": true,
+        "reduced": true,
         "tracks": [
             {
                 "name": "Desire",
